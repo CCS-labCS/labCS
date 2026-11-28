@@ -42,20 +42,6 @@
     "institution": "CIC / UnB"
   },
   {
-    "id": "erasmo-lima",
-    "name": "Erasmo Ribeiro de Lima",
-    "status": "active",
-    "level": "msc",
-    "advisorId": "marcos-caetano",
-    "advisorName": "Marcos Fagundes Caetano",
-    "topic": {
-      "pt": "Avaliação de Performance de Plataforma para Detecção de Tráfego Anômalo em Rede",
-      "en": "Performance Evaluation of a Platform for Anomalous Network Traffic Detection"
-    },
-    "since": 2019,
-    "institution": "PPCA / UnB"
-  },
-  {
     "id": "joao-batista-fonseca",
     "name": "João Batista Rodrigues Fonseca",
     "status": "active",

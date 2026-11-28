@@ -7,8 +7,8 @@
       "en": "Prof. Marcelo Antonio Marotta, Ph.D."
     },
     "role": {
-      "pt": "Professor Adjunto · Chefe do Departamento (CIC/UnB)",
-      "en": "Assistant Professor · Department Head (CIC/UnB)"
+      "pt": "Professor Adjunto (CIC/UnB)",
+      "en": "Assistant Professor (CIC/UnB)"
     },
     "degree": {
       "pt": "Doutor em Ciência da Computação (UFRGS / Trinity College Dublin)",
@@ -18,8 +18,8 @@
     "initials": "MM",
     "email": "marcelo.marotta@unb.br",
     "bio": {
-      "pt": "Professor Adjunto e Chefe do Departamento de Ciência da Computação da UnB, ex-coordenador de P&D no CTIC/RNP e doutor pela UFRGS com período sanduíche no centro CONNECT do Trinity College Dublin. Lidera pesquisas em Inteligência Artificial aplicada à cibersegurança — incluindo o classificador baseado em energia e Modelo de Potts Inverso (EFC) para detecção de ataques zero-day e botnets —, arquiteturas de SOC distribuídos para redes Open RAN (5G/6G) e segurança em redes programáveis (SDN/P4).",
-      "en": "Assistant Professor and Head of the Department of Computer Science at UnB, former R&D Coordinator at RNP/CTIC, holding a Ph.D. from UFRGS with a visiting research period at Trinity College Dublin (CONNECT). Leads research on AI for cybersecurity—including the Energy-based Flow Classifier (EFC) based on the Inverse Potts Model for zero-day and botnet detection—distributed SOC architectures for Open RAN (5G/6G), and secure programmable networks (SDN/P4)."
+      "pt": "Professor Adjunto do Departamento de Ciência da Computação da UnB, ex-coordenador de P&D no CTIC/RNP e doutor pela UFRGS com período sanduíche no centro CONNECT do Trinity College Dublin. Lidera pesquisas em Inteligência Artificial aplicada à cibersegurança — incluindo o classificador baseado em energia e Modelo de Potts Inverso (EFC) para detecção de ataques zero-day e botnets —, arquiteturas de SOC distribuídos para redes Open RAN (5G/6G) e segurança em redes programáveis (SDN/P4).",
+      "en": "Assistant Professor at the Department of Computer Science at UnB, former R&D Coordinator at RNP/CTIC, holding a Ph.D. from UFRGS with a visiting research period at Trinity College Dublin (CONNECT). Leads research on AI for cybersecurity—including the Energy-based Flow Classifier (EFC) based on the Inverse Potts Model for zero-day and botnet detection—distributed SOC architectures for Open RAN (5G/6G), and secure programmable networks (SDN/P4)."
     },
     "cyberAreas": {
       "pt": [
@@ -56,14 +56,15 @@
       "en": "Associate Professor · Deputy Head (CIC/UnB)"
     },
     "degree": {
-      "pt": "Doutor em Informática (UnB)",
-      "en": "Ph.D. in Computer Science (UnB)"
+      "pt": "Doutor em Informática (UnB · Doutorado Sanduíche na Università di Bologna — UniBO)",
+      "en": "Ph.D. in Computer Science (UnB · Doctoral Sandwich at Università di Bologna — UniBO)"
     },
     "photo": "images/members/caetano.jpg",
     "initials": "MC",
+    "email": "mfcaetano@unb.br",
     "bio": {
-      "pt": "Professor Associado I, Subchefe do Departamento de Ciência da Computação da UnB e docente permanente do PPCA/UnB, além de atuar em parceria com a Associação GigaCandanga. Em cibersegurança, coordena e colabora em pesquisas sobre Centros de Operações de Segurança (Giga-SOC e SOC-O-RAN), detecção de anomalias em logs e tráfego de rede com aprendizado de máquina, testes de intrusão em IoT, integridade de dados e conformidade/resposta a incidentes (ETIR). Atua no Comitê de Programa do IEEE GLOBECOM CISS.",
-      "en": "Associate Professor, Deputy Head of the Department of Computer Science at UnB, and faculty member of PPCA/UnB, collaborating closely with GigaCandanga. His cybersecurity research focuses on Security Operations Centers (Giga-SOC and SOC-O-RAN), machine learning for network traffic and log anomaly detection, IoT penetration testing, data integrity, and incident response (CSIRT/ETIR). Serves on the Technical Program Committee of IEEE GLOBECOM CISS."
+      "pt": "Professor Associado I, Subchefe do Departamento de Ciência da Computação da UnB e docente permanente do PPCA/UnB, doutor em Informática pela UnB com período de doutorado sanduíche na Università di Bologna (UniBO), além de atuar em parceria com a Associação GigaCandanga. Em cibersegurança, coordena e colabora em pesquisas sobre Centros de Operações de Segurança (Giga-SOC e SOC-O-RAN), detecção de anomalias em logs e tráfego de rede com aprendizado de máquina, testes de intrusão em IoT, integridade de dados e conformidade/resposta a incidentes (ETIR). Atua no Comitê de Programa do IEEE GLOBECOM CISS.",
+      "en": "Associate Professor, Deputy Head of the Department of Computer Science at UnB, and faculty member of PPCA/UnB, holding a Ph.D. in Computer Science from UnB with a doctoral sandwich period at the Università di Bologna (UniBO), collaborating closely with GigaCandanga. His cybersecurity research focuses on Security Operations Centers (Giga-SOC and SOC-O-RAN), machine learning for network traffic and log anomaly detection, IoT penetration testing, data integrity, and incident response (CSIRT/ETIR). Serves on the Technical Program Committee of IEEE GLOBECOM CISS."
     },
     "cyberAreas": {
       "pt": [

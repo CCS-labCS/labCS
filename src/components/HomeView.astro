@@ -83,47 +83,63 @@ const unbreakableLinks = [
   ></div>
 
   <div class="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
-    <div class="max-w-3xl">
-      <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-unb-green-soft/35 bg-unb-green-deep/45 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-white backdrop-blur-xs">
-        <span class="h-2 w-2 rounded-full bg-unb-green-soft" aria-hidden="true"></span>
-        <span>{t.home.eyebrow}</span>
+    <div class="grid items-center gap-10 lg:grid-cols-12">
+      <div class="lg:col-span-8">
+        <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-unb-green-soft/35 bg-unb-green-deep/45 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-white backdrop-blur-xs">
+          <span class="h-2 w-2 rounded-full bg-unb-green-soft" aria-hidden="true"></span>
+          <span>{t.home.eyebrow}</span>
+        </div>
+
+        <h1
+          id="main-content"
+          tabindex="-1"
+          class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl"
+        >
+          {t.home.heroTitle}
+          <span class="mt-2 block font-mono text-2xl font-bold text-unb-green-soft sm:text-3xl">
+            labCS <span class="text-lab-yellow-soft">·</span> CIC/UnB
+          </span>
+        </h1>
+
+        <p class="mt-6 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
+          {t.home.heroSubtitle}
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a
+            href={getLocalizedPath(locale, 'projects')}
+            class="inline-flex min-h-11 items-center gap-2 rounded-lg bg-lab-yellow px-5 py-2.5 text-sm font-bold text-[#0A0F1C] shadow-md transition-colors hover:bg-lab-yellow-hover"
+          >
+            <span>{t.home.ctaProjects}</span>
+            <ArrowRight class="h-4 w-4" aria-hidden="true" />
+          </a>
+          <a
+            href={getLocalizedPath(locale, 'publications')}
+            class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-unb-green-soft/45 bg-unb-green-deep/50 px-5 py-2.5 text-sm font-semibold text-white backdrop-blur-xs transition-colors hover:bg-unb-green/60"
+          >
+            <span>{t.home.ctaPublications}</span>
+          </a>
+          <a
+            href={getLocalizedPath(locale, 'members')}
+            class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-white/20 px-4 py-2.5 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10 hover:text-white"
+          >
+            <span>{t.home.ctaMembers}</span>
+          </a>
+        </div>
       </div>
 
-      <h1
-        id="main-content"
-        tabindex="-1"
-        class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl"
-      >
-        {t.home.heroTitle}
-        <span class="mt-2 block font-mono text-2xl font-bold text-unb-green-soft sm:text-3xl">
-          labCS <span class="text-lab-yellow-soft">·</span> CIC/UnB
-        </span>
-      </h1>
-
-      <p class="mt-6 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
-        {t.home.heroSubtitle}
-      </p>
-
-      <div class="mt-8 flex flex-wrap items-center gap-3">
-        <a
-          href={getLocalizedPath(locale, 'projects')}
-          class="inline-flex min-h-11 items-center gap-2 rounded-lg bg-lab-yellow px-5 py-2.5 text-sm font-bold text-[#0A0F1C] shadow-md transition-colors hover:bg-lab-yellow-hover"
-        >
-          <span>{t.home.ctaProjects}</span>
-          <ArrowRight class="h-4 w-4" aria-hidden="true" />
-        </a>
-        <a
-          href={getLocalizedPath(locale, 'publications')}
-          class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-unb-green-soft/45 bg-unb-green-deep/50 px-5 py-2.5 text-sm font-semibold text-white backdrop-blur-xs transition-colors hover:bg-unb-green/60"
-        >
-          <span>{t.home.ctaPublications}</span>
-        </a>
-        <a
-          href={getLocalizedPath(locale, 'members')}
-          class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-white/20 px-4 py-2.5 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10 hover:text-white"
-        >
-          <span>{t.home.ctaMembers}</span>
-        </a>
+      <div class="flex justify-center lg:col-span-4 lg:justify-end">
+        <div class="rounded-3xl border border-white/20 bg-unb-blue/85 p-3 shadow-2xl ring-1 ring-lab-yellow-soft/30 backdrop-blur-xs">
+          <img
+            src={withBase('images/logo/labCS_fundo_escuro.svg')}
+            alt={locale === 'pt'
+              ? 'Logotipo oficial do labCS — Laboratório de Cibersegurança CIC-UnB'
+              : 'Official labCS logo — Cybersecurity Laboratory CIC-UnB'}
+            width="280"
+            height="280"
+            class="h-52 w-52 rounded-2xl object-contain sm:h-64 sm:w-64 lg:h-72 lg:w-72"
+          />
+        </div>
       </div>
     </div>
 

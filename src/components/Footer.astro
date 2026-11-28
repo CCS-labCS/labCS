@@ -25,12 +25,12 @@ const navLinks: { label: string; href: string }[] = [
       <div class="space-y-4 lg:col-span-1">
         <div class="flex items-center gap-3">
           <img
-            src={withBase('favicon.svg')}
-            alt=""
-            width="40"
-            height="40"
-            aria-hidden="true"
-            class="h-10 w-10 rounded-lg ring-1 ring-unb-green-soft/35"
+            src={withBase('images/logo/labCS_fundo_escuro.svg')}
+            alt={locale === 'pt' ? 'Logotipo labCS — CIC/UnB' : 'labCS logo — CIC/UnB'}
+            width="64"
+            height="64"
+            loading="lazy"
+            class="h-16 w-16 shrink-0 rounded-xl ring-1 ring-white/25"
           />
           <div>
             <p class="font-mono text-lg font-bold tracking-tight text-white">
