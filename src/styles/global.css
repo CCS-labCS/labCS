@@ -412,3 +412,41 @@ main {
     linear-gradient(to bottom, rgb(234 179 8 / 0.06) 1px, transparent 1px);
   background-size: 36px 36px;
 }
+
+/* Horizontal Hero Gradient: Deep UnB Blue -> UnB Green -> Light Green -> White */
+.hero-horizontal-gradient {
+  background: linear-gradient(
+    180deg,
+    #001833 0%,
+    #002B5C 34%,
+    #006633 54%,
+    #4ADE80 68%,
+    #DCFCE7 77%,
+    #FFFFFF 86%
+  );
+}
+
+.hero-grid-fade {
+  -webkit-mask-image: linear-gradient(180deg, black 0%, black 48%, transparent 72%);
+  mask-image: linear-gradient(180deg, black 0%, black 48%, transparent 72%);
+}
+
+@media (min-width: 1024px) {
+  .hero-horizontal-gradient {
+    background: linear-gradient(
+      90deg,
+      #001833 0%,
+      #002B5C 32%,
+      #005A32 52%,
+      #16A34A 63%,
+      #86EFAC 72%,
+      #E6FAEE 79%,
+      #FFFFFF 86%
+    );
+  }
+
+  .hero-grid-fade {
+    -webkit-mask-image: linear-gradient(90deg, black 0%, black 52%, transparent 76%);
+    mask-image: linear-gradient(90deg, black 0%, black 52%, transparent 76%);
+  }
+}
