@@ -46,7 +46,7 @@ const completedCount = projects.filter((p) => p.data.status === 'completed').len
         type="button"
         data-project-filter="all"
         aria-pressed="true"
-        class="project-filter-btn min-h-10 rounded-lg border border-lab-purple bg-lab-purple px-4 py-2 text-sm font-semibold text-white transition-colors"
+        class="project-filter-btn min-h-10 rounded-lg border border-lab-yellow bg-lab-yellow px-4 py-2 text-sm font-bold text-[#0A0F1C] transition-colors"
       >
         {t.projects.filterAll} ({projects.length})
       </button>
@@ -182,8 +182,8 @@ const completedCount = projects.filter((p) => p.data.status === 'completed').len
   const cards = document.querySelectorAll<HTMLLIElement>('.project-card');
   const countEl = document.getElementById('projects-count');
 
-  const activeClasses = ['border-lab-purple', 'bg-lab-purple', 'text-white'];
-  const inactiveClasses = ['border-line', 'bg-surface', 'text-ink', 'hover:border-line-strong'];
+  const activeClasses = ['border-lab-yellow', 'bg-lab-yellow', 'font-bold', 'text-[#0A0F1C]'];
+  const inactiveClasses = ['border-line', 'bg-surface', 'font-semibold', 'text-ink', 'hover:border-line-strong'];
 
   buttons.forEach((btn) => {
     btn.addEventListener('click', () => {

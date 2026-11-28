@@ -70,11 +70,11 @@ const unbreakableLinks = [
 ];
 ---
 
-<!-- Hero Section (Deep Dark UnB Blue + Rich Emerald Green + Purple Accent) -->
+<!-- Hero Section (Deep Dark UnB Blue + Rich UnB Green + Golden Yellow Accent) -->
 <section class="relative overflow-hidden bg-gradient-to-br from-unb-blue-abyss via-unb-blue-deep to-unb-green-deep text-white">
   <div class="cyber-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
   <div
-    class="pointer-events-none absolute -top-24 -right-24 h-96 w-96 rounded-full bg-lab-purple/22 blur-3xl"
+    class="pointer-events-none absolute -top-24 -right-24 h-96 w-96 rounded-full bg-lab-yellow/18 blur-3xl"
     aria-hidden="true"
   ></div>
   <div
@@ -96,7 +96,7 @@ const unbreakableLinks = [
       >
         {t.home.heroTitle}
         <span class="mt-2 block font-mono text-2xl font-bold text-unb-green-soft sm:text-3xl">
-          labCS <span class="text-lab-purple-soft">·</span> CIC/UnB
+          labCS <span class="text-lab-yellow-soft">·</span> CIC/UnB
         </span>
       </h1>
 
@@ -107,7 +107,7 @@ const unbreakableLinks = [
       <div class="mt-8 flex flex-wrap items-center gap-3">
         <a
           href={getLocalizedPath(locale, 'projects')}
-          class="inline-flex min-h-11 items-center gap-2 rounded-lg bg-lab-purple px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-colors hover:bg-lab-purple-hover"
+          class="inline-flex min-h-11 items-center gap-2 rounded-lg bg-lab-yellow px-5 py-2.5 text-sm font-bold text-[#0A0F1C] shadow-md transition-colors hover:bg-lab-yellow-hover"
         >
           <span>{t.home.ctaProjects}</span>
           <ArrowRight class="h-4 w-4" aria-hidden="true" />
@@ -135,7 +135,7 @@ const unbreakableLinks = [
           <li>
             <a
               href={metric.href}
-              class="group block rounded-xl border border-unb-green-soft/25 bg-unb-blue-abyss/45 p-4 backdrop-blur-xs transition-colors hover:border-lab-purple-soft/55 hover:bg-unb-blue-abyss/65 sm:p-5"
+              class="group block rounded-xl border border-unb-green-soft/25 bg-unb-blue-abyss/45 p-4 backdrop-blur-xs transition-colors hover:border-lab-yellow-soft/60 hover:bg-unb-blue-abyss/65 sm:p-5"
             >
               <div class="flex items-center justify-between">
                 <span class="font-mono text-3xl font-bold text-white sm:text-4xl">
@@ -189,15 +189,15 @@ const unbreakableLinks = [
       </p>
     </article>
 
-    <article class="flex flex-col rounded-2xl border border-line border-t-4 border-t-lab-purple bg-surface p-6 shadow-xs lg:col-span-1">
-      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-lab-purple/12 text-accent">
+    <article class="flex flex-col rounded-2xl border border-line border-t-4 border-t-lab-yellow bg-surface p-6 shadow-xs lg:col-span-1">
+      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-lab-yellow/18 text-accent">
         <Target class="h-5 w-5" aria-hidden="true" />
       </div>
       <h3 class="mt-4 text-lg font-bold text-ink">{t.home.objectivesTitle}</h3>
       <ul role="list" class="mt-3 space-y-2.5 text-sm leading-relaxed text-ink-muted">
         {t.home.objectives.map((objective) => (
           <li class="flex items-start gap-2.5">
-            <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-lab-purple" aria-hidden="true"></span>
+            <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-lab-yellow-hover" aria-hidden="true"></span>
             <span>{objective}</span>
           </li>
         ))}
@@ -245,7 +245,7 @@ const unbreakableLinks = [
             <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-unb-green/12 text-brand-accent">
               <Icon class="h-5 w-5" aria-hidden="true" />
             </div>
-            <span class="h-1 w-8 rounded-full bg-lab-purple/75 transition-all group-hover:w-12 group-hover:bg-lab-purple" aria-hidden="true"></span>
+            <span class="h-1 w-8 rounded-full bg-lab-yellow/80 transition-all group-hover:w-12 group-hover:bg-lab-yellow" aria-hidden="true"></span>
           </div>
           <h3 class="mt-5 text-lg font-bold leading-snug text-ink">
             {line.title}
@@ -264,13 +264,13 @@ const unbreakableLinks = [
   <div class="relative overflow-hidden rounded-2xl border border-unb-green-bright/30 bg-gradient-to-br from-unb-blue-abyss via-[#051B34] to-unb-green-deep p-6 text-white shadow-lg sm:p-10">
     <div class="cyber-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
     <div
-      class="pointer-events-none absolute -right-20 -bottom-20 h-72 w-72 rounded-full bg-lab-purple/25 blur-3xl"
+      class="pointer-events-none absolute -right-20 -bottom-20 h-72 w-72 rounded-full bg-lab-yellow/18 blur-3xl"
       aria-hidden="true"
     ></div>
 
     <div class="relative grid items-center gap-8 lg:grid-cols-12">
       <div class="space-y-4 lg:col-span-8">
-        <div class="inline-flex items-center gap-2 rounded-full border border-lab-purple-soft/35 bg-lab-purple/25 px-3 py-1 text-xs font-semibold tracking-wide text-lab-purple-soft">
+        <div class="inline-flex items-center gap-2 rounded-full border border-lab-yellow-soft/40 bg-lab-yellow/18 px-3 py-1 text-xs font-semibold tracking-wide text-lab-yellow-soft">
           <Terminal class="h-3.5 w-3.5" aria-hidden="true" />
           <span>{t.home.unbreakable.eyebrow}</span>
         </div>
@@ -288,7 +288,7 @@ const unbreakableLinks = [
         </p>
 
         <p class="text-xs text-white/80">
-          <span class="font-semibold uppercase tracking-wider text-lab-purple-soft">
+          <span class="font-semibold uppercase tracking-wider text-lab-yellow-soft">
             {t.home.unbreakable.coordinatorLabel}:
           </span>{' '}
           <span class="font-medium text-white">{t.home.unbreakable.coordinatorValue}</span>
@@ -315,10 +315,10 @@ const unbreakableLinks = [
               target="_blank"
               rel="noopener noreferrer"
               class:list={[
-                'inline-flex min-h-10 items-center gap-1.5 rounded-lg px-4 py-2 text-xs font-semibold transition-colors',
+                'inline-flex min-h-10 items-center gap-1.5 rounded-lg px-4 py-2 text-xs transition-colors',
                 index === 0
-                  ? 'bg-lab-purple text-white hover:bg-lab-purple-hover'
-                  : 'border border-white/25 bg-white/10 text-white hover:border-unb-green-soft/60 hover:bg-white/15',
+                  ? 'bg-lab-yellow font-bold text-[#0A0F1C] hover:bg-lab-yellow-hover'
+                  : 'border border-white/25 bg-white/10 font-semibold text-white hover:border-unb-green-soft/60 hover:bg-white/15',
               ]}
             >
               <span>{link.label}</span>
@@ -511,7 +511,7 @@ const unbreakableLinks = [
               </span>
             </p>
             <p class="flex items-center gap-2.5">
-              <ExternalLink class="h-4 w-4 shrink-0 text-lab-purple-soft" aria-hidden="true" />
+              <ExternalLink class="h-4 w-4 shrink-0 text-lab-yellow-soft" aria-hidden="true" />
               <a
                 href="https://cic.unb.br/"
                 target="_blank"
@@ -528,7 +528,7 @@ const unbreakableLinks = [
           href="https://www.google.com/maps/search/?api=1&query=Pr%C3%A9dio+CIC+EST+Universidade+de+Bras%C3%ADlia+Asa+Norte+Bras%C3%ADlia+DF"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-lab-purple px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-lab-purple-hover"
+          class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-lab-yellow px-4 py-2.5 text-sm font-bold text-[#0A0F1C] transition-colors hover:bg-lab-yellow-hover"
         >
           <MapPin class="h-4 w-4" aria-hidden="true" />
           <span>{t.home.openMapLabel}</span>

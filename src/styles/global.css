@@ -1,25 +1,25 @@
 @import "tailwindcss";
 
 @theme {
-  /* Institutional UnB Deep Blue + Rich Green + labCS Purple Accent */
+  /* Institutional UnB Deep Blue + UnB Green + labCS Golden Yellow Accent */
   --color-unb-blue-abyss: #001833;
   --color-unb-blue-deep: #002247;
   --color-unb-blue: #003366;
-  --color-unb-blue-mid: #004080;
+  --color-unb-blue-mid: #003A7A;
   --color-unb-blue-bright: #3B82F6;
 
   --color-unb-green-deep: #004D25;
-  --color-unb-green: #007A33;
+  --color-unb-green: #006633;
   --color-unb-green-bright: #10B981;
   --color-unb-green-soft: #34D399;
 
-  --color-lab-purple: #7C3AED;
-  --color-lab-purple-hover: #6D28D9;
-  --color-lab-purple-soft: #C4B5FD;
-  --color-lab-purple-vivid: #A78BFA;
+  --color-lab-yellow: #EAB308;
+  --color-lab-yellow-hover: #CA8A04;
+  --color-lab-yellow-deep: #A16207;
+  --color-lab-yellow-soft: #FACC15;
 
-  --color-surface-dark: #060D1A;
-  --color-surface-card-dark: #0C172B;
+  --color-surface-dark: #0A0F1C;
+  --color-surface-card-dark: #111827;
 
   /* Adaptive semantic surface & typography tokens */
   --color-canvas: var(--bg-canvas);
@@ -33,7 +33,7 @@
   --color-line-strong: var(--border-strong);
   --color-brand: var(--brand-primary);
   --color-brand-accent: var(--brand-green);
-  --color-accent: var(--accent-purple);
+  --color-accent: var(--accent-yellow);
 
   --font-sans: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -45,39 +45,39 @@
 :root {
   color-scheme: light dark;
 
-  /* Raw light & dark palette tokens (Deep Navy + Emerald Green + Purple) */
-  --bg-canvas-light: #F2F6FA;
-  --bg-canvas-dark: #060D1A;
+  /* Raw light & dark palette tokens (UnB Blue + UnB Green + Golden Yellow) */
+  --bg-canvas-light: #F8FAFC;
+  --bg-canvas-dark: #0A0F1C;
   --bg-surface-light: #FFFFFF;
-  --bg-surface-dark: #0C172B;
-  --bg-surface-subtle-light: #E8F1F5;
-  --bg-surface-subtle-dark: #11223D;
+  --bg-surface-dark: #111827;
+  --bg-surface-subtle-light: #EEF3F8;
+  --bg-surface-subtle-dark: #162135;
   --bg-surface-elevated-light: #FFFFFF;
-  --bg-surface-elevated-dark: #162B4D;
+  --bg-surface-elevated-dark: #1C2B45;
 
-  --text-primary-light: #07192E;
-  --text-primary-dark: #EEF4FA;
+  --text-primary-light: #0A0F1C;
+  --text-primary-dark: #F1F5F9;
   --text-secondary-light: #274059;
-  --text-secondary-dark: #C2D4E6;
+  --text-secondary-dark: #CBD5E1;
   --text-tertiary-light: #435E78;
-  --text-tertiary-dark: #8EA8C3;
+  --text-tertiary-dark: #94A3B8;
 
   --border-subtle-light: #D5E3EE;
-  --border-subtle-dark: #193152;
+  --border-subtle-dark: #1E2D45;
   --border-strong-light: #B3C9DB;
-  --border-strong-dark: #254672;
+  --border-strong-dark: #2C4161;
 
-  --brand-primary-light: #002B5C;
+  --brand-primary-light: #003366;
   --brand-primary-dark: #60A5FA;
-  --brand-green-light: #006B2E;
+  --brand-green-light: #006633;
   --brand-green-dark: #34D399;
-  --accent-purple-light: #7C3AED;
-  --accent-purple-dark: #C4B5FD;
+  --accent-yellow-light: #A16207;
+  --accent-yellow-dark: #FACC15;
 
-  --scrollbar-track-light: #E8F1F5;
-  --scrollbar-track-dark: #071224;
+  --scrollbar-track-light: #EEF3F8;
+  --scrollbar-track-dark: #0A0F1C;
   --scrollbar-thumb-light: #435E78;
-  --scrollbar-thumb-dark: #2A4C78;
+  --scrollbar-thumb-dark: #334866;
 
   /* Fallback assignments for browsers without light-dark() */
   --bg-canvas: var(--bg-canvas-light);
@@ -91,7 +91,7 @@
   --border-strong: var(--border-strong-light);
   --brand-primary: var(--brand-primary-light);
   --brand-green: var(--brand-green-light);
-  --accent-purple: var(--accent-purple-light);
+  --accent-yellow: var(--accent-yellow-light);
   --scrollbar-track: var(--scrollbar-track-light);
   --scrollbar-thumb: var(--scrollbar-thumb-light);
 
@@ -107,7 +107,7 @@
     --border-strong: var(--border-strong-dark);
     --brand-primary: var(--brand-primary-dark);
     --brand-green: var(--brand-green-dark);
-    --accent-purple: var(--accent-purple-dark);
+    --accent-yellow: var(--accent-yellow-dark);
     --scrollbar-track: var(--scrollbar-track-dark);
     --scrollbar-thumb: var(--scrollbar-thumb-dark);
   }
@@ -124,7 +124,7 @@
     --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
     --brand-primary: light-dark(var(--brand-primary-light), var(--brand-primary-dark));
     --brand-green: light-dark(var(--brand-green-light), var(--brand-green-dark));
-    --accent-purple: light-dark(var(--accent-purple-light), var(--accent-purple-dark));
+    --accent-yellow: light-dark(var(--accent-yellow-light), var(--accent-yellow-dark));
     --scrollbar-track: light-dark(var(--scrollbar-track-light), var(--scrollbar-track-dark));
     --scrollbar-thumb: light-dark(var(--scrollbar-thumb-light), var(--scrollbar-thumb-dark));
   }
@@ -138,7 +138,7 @@
     color-scheme: light;
   }
 
-  accent-color: var(--accent-purple);
+  accent-color: var(--accent-yellow);
   scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
 }
 
@@ -213,7 +213,7 @@ main {
 
 /* Accessible high-contrast focus indicator */
 :where(a:any-link, button, input, select, textarea, summary, [tabindex]):focus-visible {
-  outline: 3px solid var(--accent-purple);
+  outline: 3px solid var(--accent-yellow);
   outline-offset: 2px;
   border-radius: 4px;
 }
@@ -333,7 +333,7 @@ main {
 
 .site-header.is-wide .site-menu .nav-link[aria-current="page"] {
   color: #ffffff;
-  background-color: rgb(124 58 237 / 0.28);
+  background-color: rgb(234 179 8 / 0.22);
 }
 
 .site-header.is-wide .site-menu::backdrop {
@@ -344,7 +344,7 @@ main {
 .nav-link[aria-current="page"] {
   font-weight: 700;
   text-decoration: underline;
-  text-decoration-color: #34D399;
+  text-decoration-color: #FACC15;
   text-decoration-thickness: 2px;
   text-underline-offset: 6px;
 }
@@ -402,13 +402,13 @@ main {
 
 .copy-button[data-failed] + .copy-tip {
   opacity: 1;
-  color: var(--accent-purple);
+  color: var(--accent-yellow);
 }
 
 /* Subtle cyber grid pattern for hero & banners */
 .cyber-grid {
   background-image:
     linear-gradient(to right, rgb(52 211 153 / 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(167 139 250 / 0.06) 1px, transparent 1px);
+    linear-gradient(to bottom, rgb(234 179 8 / 0.06) 1px, transparent 1px);
   background-size: 36px 36px;
 }
