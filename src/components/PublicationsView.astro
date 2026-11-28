@@ -15,7 +15,9 @@ const [pubsRaw, membersRaw] = await Promise.all([
   getCollection('members'),
 ]);
 
-const members = [...membersRaw].sort((a, b) => a.data.order - b.data.order);
+const members = [...membersRaw].sort((a, b) =>
+  a.data.name.localeCompare(b.data.name, 'pt-BR', { sensitivity: 'base' })
+);
 const publications = [...pubsRaw].sort(
   (a, b) => b.data.year - a.data.year || a.data.title.localeCompare(b.data.title)
 );

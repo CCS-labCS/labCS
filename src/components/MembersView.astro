@@ -22,33 +22,18 @@ const [membersRaw, studentsRaw] = await Promise.all([
   getCollection('students'),
 ]);
 
-const members = [...membersRaw].sort((a, b) => a.data.order - b.data.order);
+const byName = (a: { data: { name: string } }, b: { data: { name: string } }) =>
+  a.data.name.localeCompare(b.data.name, 'pt-BR', { sensitivity: 'base' });
 
-const levelOrder: Record<string, number> = {
-  phd: 1,
-  msc: 2,
-  specialization: 3,
-  ic: 4,
-  undergrad: 5,
-  extension: 6,
-};
+const members = [...membersRaw].sort(byName);
 
 const activeStudents = studentsRaw
   .filter((s) => s.data.status === 'active')
-  .sort(
-    (a, b) =>
-      (levelOrder[a.data.level] ?? 99) - (levelOrder[b.data.level] ?? 99) ||
-      a.data.name.localeCompare(b.data.name)
-  );
+  .sort(byName);
 
 const alumniStudents = studentsRaw
   .filter((s) => s.data.status === 'alumni')
-  .sort(
-    (a, b) =>
-      (b.data.year ?? 0) - (a.data.year ?? 0) ||
-      (levelOrder[a.data.level] ?? 99) - (levelOrder[b.data.level] ?? 99) ||
-      a.data.name.localeCompare(b.data.name)
-  );
+  .sort(byName);
 
 const linkOrder = ['lattes', 'scholar', 'orcid', 'homepage', 'dblp', 'github', 'linkedin'] as const;
 ---
