@@ -23,7 +23,7 @@ pnpm-debug.log*
 *.code-workspace
 
 # Local reference & source material (kept local, not published to GitHub)
-lattes/
-suporte/
-site_cic/
-logo/
+/lattes/
+/suporte/
+/site_cic/
+/logo/
