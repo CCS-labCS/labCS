@@ -1,5 +1,16 @@
 [
   {
+    "id": "souza-sbseg-2026",
+    "title": "Detecção de botnets utilizando Aprendizado Federado com o classificador baseado no fluxo de energia",
+    "authors": "Souza, J. V. P. de; Rincon, A. G. M.; Ferreira, F. A. B.; Abreu, J. V. F.; Gondim, J. J. C.; Caetano, M. F.; Rodrigues-Filho, R.; Marotta, M. A.",
+    "venue": "Simpósio Brasileiro de Cibersegurança (SBSeg 2026), SBC",
+    "year": 2026,
+    "type": "conference",
+    "memberIds": ["marcelo-marotta", "marcos-caetano", "roberto-rodrigues-filho"],
+    "keywords": ["Botnet", "Aprendizado Federado", "EFC", "Adaptação de Domínio", "NIDS"],
+    "bibtex": "@inproceedings{souza2026sbseg,\n  author = {Souza, Jo{\\~a}o Victor P. de and Rincon, Andrey G. M. and Ferreira, Felipe A. B. and Abreu, Jefferson V. F. and Gondim, Jo{\\~a}o J. C. and Caetano, Marcos F. and Rodrigues-Filho, Roberto and Marotta, Marcelo A.},\n  title = {Detec{\\c{c}}{\\~a}o de botnets utilizando Aprendizado Federado com o classificador baseado no fluxo de energia},\n  booktitle = {Simp{\\'o}sio Brasileiro de Ciberseguran{\\c{c}}a (SBSeg 2026)},\n  year = {2026},\n  publisher = {SBC}\n}"
+  },
+  {
     "id": "holanda-wit-2026",
     "title": "Segurança Cibernética para Alunas do Ensino Médio: Um Relato de Experiência",
     "authors": "Holanda, M.; Oliveira, C. S.; Martins, O. H. G.; Carvalho, G. C. R. de; Lima, A. B. G.; Mattos, M. F.; Borges, L. S. B.; Gondim, J.; Rodrigues-Filho, R.; Araujo, A.; Koike, C. C.; Leite, L. L.; Walter, M. E. M. T.",

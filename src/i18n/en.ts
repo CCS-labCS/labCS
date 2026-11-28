@@ -20,11 +20,11 @@ export const en = {
   home: {
     pageTitle: 'Home | labCS — Cybersecurity Laboratory (CIC/UnB)',
     metaDescription:
-      'Cybersecurity Laboratory (labCS) at the Department of Computer Science, University of Brasília (CIC/UnB): research on intrusion detection, AI in cybersecurity, distributed SOC for O-RAN/6G, privacy, governance, and offensive security.',
+      'Cybersecurity Laboratory (labCS) at the Department of Computer Science, University of Brasília (CIC/UnB): applied research, hands-on CTF training (UnBreakable), distributed SOC for O-RAN/6G, AI in cybersecurity, privacy, and critical infrastructure resilience.',
     eyebrow: 'CIC / IE / University of Brasília',
     heroTitle: 'Cybersecurity Laboratory',
     heroSubtitle:
-      'Scientific research, technological innovation, and talent development in cyber defense, AI-driven threat detection, 5G/6G and O-RAN security, digital governance, and offensive security.',
+      'Integrating teaching, scientific research, outreach, and innovation in cybersecurity and privacy from the heart of Brasília—connecting the University of Brasília to the needs of the Federal District, public institutions, and Brazilian society.',
     ctaProjects: 'Explore Projects',
     ctaPublications: 'Browse Publications',
     ctaMembers: 'Meet the Team',
@@ -34,64 +34,116 @@ export const en = {
       projects: 'Cybersecurity Projects',
       publications: 'Selected Publications',
     },
-    aboutSectionEyebrow: 'Institutional Identity',
+    aboutSectionEyebrow: 'Identity & Purpose',
     aboutSectionTitle: 'Mission, Vision & Strategic Objectives',
     aboutSectionLead:
-      'Embedded in the CIC/UnB research ecosystem and collaborating with CENIA, GigaCandanga, RNP, and Brazilian public institutions, labCS combines rigorous theory with real-world testbed experimentation.',
+      'Amidst escalating cyber threats—including over 18,000 incident notifications reported to Brazil’s CTIR.Gov in 2025 (+21.3%) and growing impacts on public administration and essential services—labCS combines rigorous science, open tools, and real-world testbeds in partnership with CENIA, GigaCandanga, RNP, and public institutions.',
     missionTitle: 'Mission',
     missionText:
-      'To advance science, open technologies, and cybersecurity solutions grounded in Artificial Intelligence, programmable networks, and human-centered engineering, while training researchers and specialists to protect critical infrastructures and digital services.',
+      'To advance science, open methods, and technological solutions in cybersecurity and privacy—bringing together Artificial Intelligence, programmable networks, secure systems engineering, and human factors—to strengthen public services, critical infrastructures, and specialized talent.',
     visionTitle: 'Vision',
     visionText:
-      'To stand as a national and international reference in autonomous, distributed Security Operations Centers (SOC) for next-generation networks (5G/6G and O-RAN), AI privacy and governance, and applied cyber defense.',
+      'To stand as a national and international reference in applied research, practical training, and technology transfer in cybersecurity, leading in distributed SOCs for 5G/6G and O-RAN, AI privacy, cyber defense, and digital security culture.',
     objectivesTitle: 'Strategic Objectives',
     objectives: [
-      'Design low-complexity, domain-adaptable algorithms for real-time detection of zero-day attacks, botnets, and DDoS threats (such as the Energy-based Flow Classifier — EFC).',
-      'Architect multi-tiered, end-to-end distributed 4th-generation SOC frameworks for O-RAN, SDN/P4 programmable networks, and metropolitan research networks.',
-      'Contribute to national cybersecurity governance, privacy-preserving AI, data protection, and critical infrastructure resilience.',
-      'Investigate human factors, Cognitive Digital Twins, and hands-on offensive security (CTFs and penetration testing), supporting the launch of the Bachelor in Cybersecurity at CIC/UnB.',
+      'Develop interpretable, federated, low-complexity algorithms for real-time detection of zero-day attacks, botnets, and DDoS threats (such as the Energy-based Flow Classifier — EFC).',
+      'Architect multi-tiered autonomous distributed SOC frameworks for O-RAN, SDN/P4 programmable networks, and metropolitan research networks.',
+      'Advance cybersecurity governance, privacy-preserving AI, risk management, and protection of critical infrastructures and digital public services.',
+      'Foster hands-on training, CTF competitions (UnBreakable team), tabletop exercises, and community outreach for students, schools, and society.',
+    ],
+    pillarsTitle: 'Action Pillars',
+    pillars: [
+      {
+        title: 'Research, R&D & Open Tools',
+        description:
+          'Building methods, open-source software, and prototypes to prevent risks, detect emerging threats, and transfer technology to institutions and society.',
+      },
+      {
+        title: 'Experimentation & Safe Simulation',
+        description:
+          'Real and emulated testbeds, Capture the Flag competitions, tabletop exercises, attack simulations, and practical cyber defense demonstrations.',
+      },
+      {
+        title: 'Continuous Training & Talent',
+        description:
+          'Specialized courses, workshops, practical tracks, undergraduate research, and graduate advising preparing specialists for real-world threats.',
+      },
+      {
+        title: 'Science, Society & Cooperation',
+        description:
+          'Collaboration with public agencies, research networks, schools, and industry—bridging Brasília’s strategic ecosystem with national reach.',
+      },
     ],
     linesEyebrow: 'Scientific Frontiers',
-    linesTitle: 'Research Lines',
+    linesTitle: 'Research & Action Lines',
     linesLead:
-      'Our research combines mathematical foundations, experimentation on realistic testbeds, and public-sector cybersecurity policy.',
+      'Six complementary tracks combining mathematical foundations, systems engineering, public policy, and offensive/defensive practice.',
     researchLines: [
       {
         id: 'ids-ai',
         icon: 'shield-alert',
-        title: 'Intrusion Detection, Anomalies & AI in Cybersecurity',
+        title: 'Threats, Intrusion Detection & AI in Cybersecurity',
         description:
-          'Inverse-statistics and Potts-model classifiers (EFC), open-set line-rate zero-day detection, unsupervised log anomaly detection, federated-learning botnet detection, and hybrid entropy/ML DDoS detection in SDN.',
+          'White-box and open-set classifiers based on the Inverse Potts Model (EFC), cross-domain federated botnet detection, unsupervised log anomaly analysis, threat intelligence, and incident response.',
       },
       {
         id: 'soc-oran',
         icon: 'network',
-        title: 'Distributed SOC, 5G/6G, O-RAN & Programmable Networks',
+        title: 'Distributed SOC, 5G/6G, O-RAN & Systems Security',
         description:
-          'End-to-end Security Operations Center architectures (SOC-O-RAN and Giga-SOC) integrating people, process, and technology; multi-tiered defense; secure software engineering for P4/SDN data planes and container-based security testbeds.',
+          'End-to-end 4th-generation SOC architectures (SOC-O-RAN and Giga-SOC), secure software engineering for programmable networks (P4/SDN), cloud/device security, code auditing, and container testbeds.',
       },
       {
         id: 'governance-privacy',
         icon: 'scale',
-        title: 'Governance, AI Privacy & Critical Infrastructures',
+        title: 'Privacy, Data Protection & AI Governance',
         description:
-          'Privacy and cybersecurity technologies for public-sector AI (INSPIRE), Privacy by Design in mobile health systems, identity management (Keycloak/PPSI), and national cybersecurity maturity and legal frameworks with CNCiber.',
+          'Privacy and cybersecurity technologies for public-sector AI (INSPIRE), Privacy by Design, cryptography, identity management (Keycloak/PPSI), maturity frameworks, and public policy.',
+      },
+      {
+        id: 'critical-infra',
+        icon: 'server',
+        title: 'Critical Infrastructures, Resilience & Cyber Defense',
+        description:
+          'Protection of essential services and cyber-physical systems, risk and crisis management, hybrid entropy/ML DDoS detection in SDN, digital sovereignty, and national cyber defense ecosystems.',
       },
       {
         id: 'human-factors',
         icon: 'brain',
-        title: 'Human Factors, Cyber Defense & Cognitive Digital Twins',
+        title: 'Human Factors & Cognitive Digital Twins',
         description:
-          'Cognitive modeling of individuals, communities, and organizations via Digital Twins and Multi-Agent Systems, graphical semantic authentication, source-code auditing, and national cyber defense ecosystems.',
+          'Cognitive modeling of individuals, communities, and organizations via Digital Twins and Multi-Agent Systems, graphical semantic authentication, and human-centered security engineering.',
       },
       {
         id: 'offsec-education',
         icon: 'terminal',
-        title: 'Offensive Security, Penetration Testing & Practical Training',
+        title: 'Offensive Security, CTFs (UnBreakable) & Practical Training',
         description:
-          'IoT device penetration testing, attack simulation and vulnerability management, hands-on Capture the Flag (CTF/OFFSEC) competitive training, and diversity-focused cybersecurity education initiatives.',
+          'Hands-on reconnaissance, exploitation, and technical write-ups with the UnBreakable team, IoT penetration testing, CTF competitions, and inclusion initiatives such as Meninas.comp and CTF Pink Hat.',
       },
     ],
+    unbreakable: {
+      eyebrow: 'Offensive Security & CTF · CIC/UnB',
+      title: 'UnBreakable Team',
+      tagline: '“Going beyond theory — every attack ends with a write-up.”',
+      description:
+        'Coordinated by Prof. Roberto Rodrigues-Filho, Ph.D., and linked to the Advanced Topics in Computing course at CIC/UnB, UnBreakable is the University of Brasília’s offensive security study group and Capture the Flag (CTF) team. The group turns curiosity into applied technical mastery through guided sessions on Hack The Box and TryHackMe, collaborative exploitation analysis, and reproducible technical write-ups.',
+      coordinatorLabel: 'Faculty Coordinator',
+      coordinatorValue: 'Prof. Roberto Rodrigues-Filho, Ph.D. (CIC/UnB)',
+      highlightsTitle: 'Key Activities & Highlights',
+      highlights: [
+        'Guided labs on Hack The Box and TryHackMe (reconnaissance, vulnerability exploitation, and privilege escalation)',
+        'Technical write-up culture turning every challenge into reproducible documentation',
+        'Organization of competitions including CTF Pink Hat (Pwning Like a Girl) and the WPOS-26 CTF at CIC/UnB',
+        'Community presence (BSidesBSB) and open technical talks on Ligolo-ng, DNS tunneling detection, and APT groups',
+      ],
+      links: {
+        website: 'Official Website',
+        github: 'GitHub',
+        linkedin: 'LinkedIn',
+        instagram: 'Instagram',
+      },
+    },
     highlightsEyebrow: 'Recent Activity',
     highlightsTitle: 'Laboratory Highlights',
     activeProjectsTitle: 'Active Projects',
@@ -104,7 +156,8 @@ export const en = {
       'labCS is hosted at the Department of Computer Science (CIC), Institute of Exact Sciences (IE), University of Brasília.',
     addressLabel: 'Institutional Address',
     institutionalEmailLabel: 'Institutional Contact',
-    coordinationNote: 'For labCS scientific inquiries and partnerships, you may also contact Prof. Dr. Marcelo Antonio Marotta.',
+    coordinationNote:
+      'For labCS scientific inquiries and partnerships, you may also contact Prof. Dr. Marcelo Antonio Marotta.',
     phoneLabel: 'Phone (CIC/EST)',
     departmentPortalLabel: 'Department Portal',
     openMapLabel: 'Open in Google Maps',
@@ -119,7 +172,7 @@ export const en = {
       'Permanent faculty from the Department of Computer Science (CIC/UnB), active students, and alumni dedicated to cybersecurity research.',
     facultyTitle: 'Founding Faculty & Researchers',
     facultySubtitle:
-      'Permanent faculty responsible for scientific coordination, academic advising, and institutional partnerships.',
+      'Permanent faculty responsible for scientific coordination, academic advising, outreach (UnBreakable), and institutional partnerships.',
     activeStudentsTitle: 'Active Students',
     activeStudentsSubtitle:
       'Ph.D., M.Sc., undergraduate research, and outreach students working across active cybersecurity tracks.',
@@ -152,11 +205,11 @@ export const en = {
   projects: {
     pageTitle: 'Projects | labCS — Cybersecurity Laboratory (CIC/UnB)',
     metaDescription:
-      'Cybersecurity research, development, innovation, and outreach projects led by labCS researchers at CIC/UnB.',
-    eyebrow: 'Research, Development & Innovation',
+      'Cybersecurity research, development, innovation, and outreach projects led by labCS researchers at CIC/UnB, including SOC-O-RAN, INSPIRE, and UnBreakable.',
+    eyebrow: 'Research, Development, Innovation & Outreach',
     title: 'Cybersecurity Projects',
     subtitle:
-      'Scientific, technological, and governance initiatives conducted in partnership with funding agencies, academic networks, and public institutions.',
+      'Scientific, technological, outreach, and governance initiatives conducted in partnership with funding agencies, academic networks, and public institutions.',
     filterAll: 'All',
     filterActive: 'Ongoing',
     filterCompleted: 'Completed',
@@ -171,13 +224,13 @@ export const en = {
   publications: {
     pageTitle: 'Publications | labCS — Cybersecurity Laboratory (CIC/UnB)',
     metaDescription:
-      'Scientific publications by labCS (CIC/UnB) in journals, conferences, and book chapters on cybersecurity, intrusion detection, SDN/O-RAN, and privacy.',
+      'Scientific publications by labCS (CIC/UnB) in journals, conferences, and book chapters on cybersecurity, intrusion detection, federated learning, SDN/O-RAN, and privacy.',
     eyebrow: 'Scientific Output',
     title: 'Cybersecurity Publications',
     subtitle:
       'Peer-reviewed journal articles, book chapters, and conference papers published by labCS members.',
     searchLabel: 'Search by title, author, or keyword',
-    searchPlaceholder: 'e.g., Potts, DDoS, O-RAN, botnet, privacy, Keycloak...',
+    searchPlaceholder: 'e.g., Potts, Federated, DDoS, O-RAN, botnet, privacy, Keycloak...',
     yearFilterLabel: 'Year',
     typeFilterLabel: 'Type',
     professorFilterLabel: 'Faculty',

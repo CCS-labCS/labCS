@@ -193,19 +193,19 @@
     "initials": "RF",
     "email": "roberto.filho@unb.br",
     "bio": {
-      "pt": "Professor Adjunto do CIC/UnB, doutor em Ciência da Computação pela Lancaster University (Reino Unido) com pós-doutorados na UNICAMP e UFG. Integra o grupo SOC-O-RAN e conduz pesquisas em classificação de intrusão em redes com aprendizado de máquina, Privacy by Design em aplicações móveis de saúde, distribuição de chaves criptográficas para redes de sensores (TinySec) e segurança ofensiva prática por meio de treinamentos Capture the Flag (OFFSEC) e iniciativas de educação em cibersegurança para o ensino médio.",
-      "en": "Assistant Professor at CIC/UnB, holding a Ph.D. in Computer Science from Lancaster University (UK) with postdoctoral fellowships at UNICAMP and UFG. Member of the SOC-O-RAN group, researching machine-learning network intrusion classification, Privacy by Design for mobile health applications, cryptographic key distribution for sensor networks (TinySec), hands-on offensive security through Capture the Flag (OFFSEC) teams, and high-school cybersecurity outreach."
+      "pt": "Professor Adjunto do CIC/UnB, doutor em Ciência da Computação pela Lancaster University (Reino Unido) com pós-doutorados na UNICAMP e UFG. Coordena o grupo UnBreakable — equipe de estudos de segurança ofensiva e competições Capture the Flag (CTF) da Universidade de Brasília —, integra o projeto SOC-O-RAN e conduz pesquisas em detecção federada de botnets, classificação de intrusão com aprendizado de máquina, Privacy by Design em aplicações móveis de saúde, distribuição de chaves criptográficas (TinySec) e educação em cibersegurança para o ensino médio.",
+      "en": "Assistant Professor at CIC/UnB, holding a Ph.D. in Computer Science from Lancaster University (UK) with postdoctoral fellowships at UNICAMP and UFG. Coordinates UnBreakable—the University of Brasília's offensive security study group and Capture the Flag (CTF) team—collaborates in SOC-O-RAN, and researches federated botnet detection, ML-based network intrusion classification, Privacy by Design for mobile health applications, cryptographic key distribution (TinySec), and high-school cybersecurity outreach."
     },
     "cyberAreas": {
       "pt": [
-        "Segurança Ofensiva e Competições CTF (OFFSEC)",
-        "Classificação de Intrusão com Aprendizado de Máquina",
+        "Segurança Ofensiva e Equipe CTF (UnBreakable)",
+        "Detecção de Intrusão e Botnets com ML",
         "Privacy by Design em Sistemas Móveis",
         "SOC-O-RAN e Segurança em Redes de Sensores"
       ],
       "en": [
-        "Offensive Security & CTF Training (OFFSEC)",
-        "ML-Based Network Intrusion Classification",
+        "Offensive Security & CTF Team (UnBreakable)",
+        "ML-Based Intrusion & Botnet Detection",
         "Privacy by Design in Mobile Systems",
         "SOC-O-RAN & Sensor Network Security"
       ]

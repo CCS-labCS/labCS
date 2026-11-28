@@ -1,5 +1,45 @@
 [
   {
+    "id": "unbreakable-ctf",
+    "acronym": "UnBreakable",
+    "title": {
+      "pt": "UnBreakable — Grupo de Estudos em Segurança Ofensiva e Equipe CTF da UnB",
+      "en": "UnBreakable — Offensive Security Study Group & UnB CTF Team"
+    },
+    "summary": {
+      "pt": "Grupo de estudos e equipe competitiva de segurança ofensiva da Universidade de Brasília vinculado ao CIC/UnB e à disciplina Tópicos Avançados em Computadores. Promove prática guiada em laboratórios do Hack The Box e TryHackMe (reconhecimento, exploração de vulnerabilidades e escalonamento de privilégios), documentação reproduzível por meio de write-ups técnicos, palestras abertas e organização de competições Capture the Flag como o CTF Pink Hat (Pwning Like a Girl) e o CTF do WPOS-26.",
+      "en": "Offensive security study group and competitive CTF team at the University of Brasília linked to CIC/UnB and the Advanced Topics in Computing course. Runs guided hands-on sessions on Hack The Box and TryHackMe (reconnaissance, vulnerability exploitation, and privilege escalation), emphasizes reproducible technical write-ups, hosts open talks, and organizes Capture the Flag competitions such as CTF Pink Hat (Pwning Like a Girl) and the WPOS-26 CTF."
+    },
+    "status": "active",
+    "period": {
+      "pt": "2025 – Atual",
+      "en": "2025 – Present"
+    },
+    "startYear": 2025,
+    "funding": "CIC / Universidade de Brasília (UnB) · Comunidade BSidesBSB & SBC-DF",
+    "coordinator": "Prof. Dr. Roberto Rodrigues-Filho",
+    "team": [
+      "Roberto Rodrigues-Filho",
+      "Íthalo Medeiros",
+      "Enzo Menali",
+      "Enzo Teles",
+      "João Gilberto",
+      "Luan Silva Moura",
+      "Luciana Alves",
+      "Luisa de Souza",
+      "Mateus Reis",
+      "Samuel Lobo",
+      "Victor Enéias",
+      "Wallysson Queiroz",
+      "Yuri Santana"
+    ],
+    "memberIds": ["roberto-rodrigues-filho"],
+    "tags": {
+      "pt": ["UnBreakable", "CTF", "Segurança Ofensiva", "Write-ups", "Extensão"],
+      "en": ["UnBreakable", "CTF", "Offensive Security", "Write-ups", "Outreach"]
+    }
+  },
+  {
     "id": "soc-oran",
     "acronym": "SOC-O-RAN",
     "title": {

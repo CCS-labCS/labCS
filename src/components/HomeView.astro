@@ -6,21 +6,22 @@ import {
   BookOpen,
   BrainCircuit,
   Building2,
+  Compass,
   ExternalLink,
+  Eye,
   FolderKanban,
   Mail,
   MapPin,
   Network,
   Phone,
   Scale,
+  Server,
   ShieldAlert,
   Target,
   Terminal,
   Users,
-  Eye,
-  Compass,
 } from '@lucide/astro';
-import { getDictionary, getLocalizedPath, type Locale } from '../i18n/utils';
+import { getDictionary, getLocalizedPath, withBase, type Locale } from '../i18n/utils';
 
 interface Props {
   locale: Locale;
@@ -49,6 +50,7 @@ const iconMap = {
   'shield-alert': ShieldAlert,
   network: Network,
   scale: Scale,
+  server: Server,
   brain: BrainCircuit,
   terminal: Terminal,
 } as const;
@@ -59,24 +61,31 @@ const metrics = [
   { value: projects.length, label: t.home.metrics.projects, icon: FolderKanban, href: getLocalizedPath(locale, 'projects') },
   { value: publications.length, label: t.home.metrics.publications, icon: BookOpen, href: getLocalizedPath(locale, 'publications') },
 ];
+
+const unbreakableLinks = [
+  { label: t.home.unbreakable.links.website, href: 'https://unbreakable-project.github.io/' },
+  { label: t.home.unbreakable.links.github, href: 'https://github.com/unbreakable-project/' },
+  { label: t.home.unbreakable.links.linkedin, href: 'https://www.linkedin.com/company/unbreakable-project' },
+  { label: t.home.unbreakable.links.instagram, href: 'https://www.instagram.com/unbreakableunb/' },
+];
 ---
 
-<!-- Hero Section -->
-<section class="relative overflow-hidden bg-gradient-to-br from-unb-blue-deep via-unb-blue to-[#00234A] text-white">
+<!-- Hero Section (Deep Dark UnB Blue + Rich Emerald Green + Purple Accent) -->
+<section class="relative overflow-hidden bg-gradient-to-br from-unb-blue-abyss via-unb-blue-deep to-unb-green-deep text-white">
   <div class="cyber-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
   <div
-    class="pointer-events-none absolute -top-24 -right-24 h-96 w-96 rounded-full bg-lab-red/15 blur-3xl"
+    class="pointer-events-none absolute -top-24 -right-24 h-96 w-96 rounded-full bg-lab-purple/22 blur-3xl"
     aria-hidden="true"
   ></div>
   <div
-    class="pointer-events-none absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-unb-green/20 blur-3xl"
+    class="pointer-events-none absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-unb-green-bright/25 blur-3xl"
     aria-hidden="true"
   ></div>
 
   <div class="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
     <div class="max-w-3xl">
-      <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-white backdrop-blur-xs">
-        <span class="h-2 w-2 rounded-full bg-unb-green-bright" aria-hidden="true"></span>
+      <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-unb-green-soft/35 bg-unb-green-deep/45 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-white backdrop-blur-xs">
+        <span class="h-2 w-2 rounded-full bg-unb-green-soft" aria-hidden="true"></span>
         <span>{t.home.eyebrow}</span>
       </div>
 
@@ -86,32 +95,32 @@ const metrics = [
         class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl"
       >
         {t.home.heroTitle}
-        <span class="mt-2 block font-mono text-2xl font-bold text-lab-red-soft sm:text-3xl">
-          labCS · CIC/UnB
+        <span class="mt-2 block font-mono text-2xl font-bold text-unb-green-soft sm:text-3xl">
+          labCS <span class="text-lab-purple-soft">·</span> CIC/UnB
         </span>
       </h1>
 
-      <p class="mt-6 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
+      <p class="mt-6 max-w-2xl text-base leading-relaxed text-white/88 sm:text-lg">
         {t.home.heroSubtitle}
       </p>
 
       <div class="mt-8 flex flex-wrap items-center gap-3">
         <a
           href={getLocalizedPath(locale, 'projects')}
-          class="inline-flex min-h-11 items-center gap-2 rounded-lg bg-lab-red px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-colors hover:bg-lab-red-hover"
+          class="inline-flex min-h-11 items-center gap-2 rounded-lg bg-lab-purple px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-colors hover:bg-lab-purple-hover"
         >
           <span>{t.home.ctaProjects}</span>
           <ArrowRight class="h-4 w-4" aria-hidden="true" />
         </a>
         <a
           href={getLocalizedPath(locale, 'publications')}
-          class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white backdrop-blur-xs transition-colors hover:bg-white/20"
+          class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-unb-green-soft/45 bg-unb-green-deep/50 px-5 py-2.5 text-sm font-semibold text-white backdrop-blur-xs transition-colors hover:bg-unb-green/60"
         >
           <span>{t.home.ctaPublications}</span>
         </a>
         <a
           href={getLocalizedPath(locale, 'members')}
-          class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-transparent px-4 py-2.5 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10 hover:text-white"
+          class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-white/20 px-4 py-2.5 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10 hover:text-white"
         >
           <span>{t.home.ctaMembers}</span>
         </a>
@@ -126,15 +135,15 @@ const metrics = [
           <li>
             <a
               href={metric.href}
-              class="group block rounded-xl border border-white/15 bg-white/8 p-4 backdrop-blur-xs transition-colors hover:border-white/35 hover:bg-white/12 sm:p-5"
+              class="group block rounded-xl border border-unb-green-soft/25 bg-unb-blue-abyss/45 p-4 backdrop-blur-xs transition-colors hover:border-lab-purple-soft/55 hover:bg-unb-blue-abyss/65 sm:p-5"
             >
               <div class="flex items-center justify-between">
                 <span class="font-mono text-3xl font-bold text-white sm:text-4xl">
                   {metric.value}
                 </span>
-                <Icon class="h-5 w-5 text-unb-green-bright transition-transform group-hover:scale-110" aria-hidden="true" />
+                <Icon class="h-5 w-5 text-unb-green-soft transition-transform group-hover:scale-110" aria-hidden="true" />
               </div>
-              <p class="mt-1.5 text-xs font-medium text-white/80 sm:text-sm">
+              <p class="mt-1.5 text-xs font-medium text-white/82 sm:text-sm">
                 {metric.label}
               </p>
             </a>
@@ -145,10 +154,10 @@ const metrics = [
   </div>
 </section>
 
-<!-- Mission, Vision & Strategic Objectives -->
+<!-- Mission, Vision, Strategic Objectives & Action Pillars -->
 <section class="mx-auto max-w-7xl px-4 pt-16 sm:px-6 lg:px-8">
   <div class="max-w-3xl">
-    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-lab-red">
+    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-accent">
       {t.home.aboutSectionEyebrow}
     </p>
     <h2 class="mt-2 text-3xl font-bold tracking-tight text-ink sm:text-4xl">
@@ -160,8 +169,8 @@ const metrics = [
   </div>
 
   <div class="mt-10 grid gap-6 lg:grid-cols-3">
-    <article class="flex flex-col rounded-2xl border border-line bg-surface p-6 shadow-xs">
-      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-unb-blue/10 text-brand">
+    <article class="flex flex-col rounded-2xl border border-line border-t-4 border-t-unb-blue bg-surface p-6 shadow-xs">
+      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-unb-blue/12 text-brand">
         <Compass class="h-5 w-5" aria-hidden="true" />
       </div>
       <h3 class="mt-4 text-lg font-bold text-ink">{t.home.missionTitle}</h3>
@@ -170,8 +179,8 @@ const metrics = [
       </p>
     </article>
 
-    <article class="flex flex-col rounded-2xl border border-line bg-surface p-6 shadow-xs">
-      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-unb-green/12 text-brand-accent">
+    <article class="flex flex-col rounded-2xl border border-line border-t-4 border-t-unb-green bg-surface p-6 shadow-xs">
+      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-unb-green/14 text-brand-accent">
         <Eye class="h-5 w-5" aria-hidden="true" />
       </div>
       <h3 class="mt-4 text-lg font-bold text-ink">{t.home.visionTitle}</h3>
@@ -180,20 +189,36 @@ const metrics = [
       </p>
     </article>
 
-    <article class="flex flex-col rounded-2xl border border-line border-t-4 border-t-lab-red bg-surface p-6 shadow-xs lg:col-span-1">
-      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-lab-red/12 text-lab-red">
+    <article class="flex flex-col rounded-2xl border border-line border-t-4 border-t-lab-purple bg-surface p-6 shadow-xs lg:col-span-1">
+      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-lab-purple/12 text-accent">
         <Target class="h-5 w-5" aria-hidden="true" />
       </div>
       <h3 class="mt-4 text-lg font-bold text-ink">{t.home.objectivesTitle}</h3>
       <ul role="list" class="mt-3 space-y-2.5 text-sm leading-relaxed text-ink-muted">
         {t.home.objectives.map((objective) => (
           <li class="flex items-start gap-2.5">
-            <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-lab-red" aria-hidden="true"></span>
+            <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-lab-purple" aria-hidden="true"></span>
             <span>{objective}</span>
           </li>
         ))}
       </ul>
     </article>
+  </div>
+
+  <!-- Action Pillars -->
+  <div class="mt-10 rounded-2xl border border-line bg-surface-subtle/60 p-6 sm:p-8">
+    <h3 class="font-mono text-xs font-semibold uppercase tracking-widest text-brand-accent">
+      {t.home.pillarsTitle}
+    </h3>
+    <ul role="list" class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {t.home.pillars.map((pillar, idx) => (
+        <li class="rounded-xl border border-line bg-surface p-4 shadow-xs">
+          <span class="font-mono text-xs font-bold text-accent">0{idx + 1}</span>
+          <h4 class="mt-1.5 text-sm font-bold text-ink">{pillar.title}</h4>
+          <p class="mt-1.5 text-xs leading-relaxed text-ink-muted">{pillar.description}</p>
+        </li>
+      ))}
+    </ul>
   </div>
 </section>
 
@@ -215,12 +240,12 @@ const metrics = [
     {t.home.researchLines.map((line) => {
       const Icon = iconMap[line.icon as keyof typeof iconMap] ?? ShieldAlert;
       return (
-        <li class="group flex flex-col rounded-2xl border border-line bg-surface p-6 shadow-xs transition-all hover:border-line-strong hover:shadow-md">
+        <li class="group flex flex-col rounded-2xl border border-line bg-surface p-6 shadow-xs transition-all hover:border-unb-green/60 hover:shadow-md">
           <div class="flex items-center justify-between">
-            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-unb-blue/10 text-brand">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-unb-green/12 text-brand-accent">
               <Icon class="h-5 w-5" aria-hidden="true" />
             </div>
-            <span class="h-1 w-8 rounded-full bg-lab-red/70 transition-all group-hover:w-12 group-hover:bg-lab-red" aria-hidden="true"></span>
+            <span class="h-1 w-8 rounded-full bg-lab-purple/75 transition-all group-hover:w-12 group-hover:bg-lab-purple" aria-hidden="true"></span>
           </div>
           <h3 class="mt-5 text-lg font-bold leading-snug text-ink">
             {line.title}
@@ -234,10 +259,96 @@ const metrics = [
   </ul>
 </section>
 
+<!-- UnBreakable CTF & Offensive Security Spotlight -->
+<section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+  <div class="relative overflow-hidden rounded-2xl border border-unb-green-bright/30 bg-gradient-to-br from-unb-blue-abyss via-[#051B34] to-unb-green-deep p-6 text-white shadow-lg sm:p-10">
+    <div class="cyber-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
+    <div
+      class="pointer-events-none absolute -right-20 -bottom-20 h-72 w-72 rounded-full bg-lab-purple/25 blur-3xl"
+      aria-hidden="true"
+    ></div>
+
+    <div class="relative grid items-center gap-8 lg:grid-cols-12">
+      <div class="space-y-4 lg:col-span-8">
+        <div class="inline-flex items-center gap-2 rounded-full border border-lab-purple-soft/35 bg-lab-purple/25 px-3 py-1 text-xs font-semibold tracking-wide text-lab-purple-soft">
+          <Terminal class="h-3.5 w-3.5" aria-hidden="true" />
+          <span>{t.home.unbreakable.eyebrow}</span>
+        </div>
+
+        <h2 class="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+          {t.home.unbreakable.title}
+        </h2>
+
+        <p class="font-mono text-sm font-medium text-unb-green-soft">
+          {t.home.unbreakable.tagline}
+        </p>
+
+        <p class="text-sm leading-relaxed text-white/88 sm:text-base">
+          {t.home.unbreakable.description}
+        </p>
+
+        <p class="text-xs text-white/80">
+          <span class="font-semibold uppercase tracking-wider text-lab-purple-soft">
+            {t.home.unbreakable.coordinatorLabel}:
+          </span>{' '}
+          <span class="font-medium text-white">{t.home.unbreakable.coordinatorValue}</span>
+        </p>
+
+        <div class="pt-1">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-unb-green-soft">
+            {t.home.unbreakable.highlightsTitle}
+          </h3>
+          <ul role="list" class="mt-2.5 grid gap-2 text-xs leading-relaxed text-white/88 sm:grid-cols-2 sm:text-sm">
+            {t.home.unbreakable.highlights.map((item) => (
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-unb-green-soft" aria-hidden="true"></span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="flex flex-wrap gap-2.5 pt-3">
+          {unbreakableLinks.map((link, index) => (
+            <a
+              href={link.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              class:list={[
+                'inline-flex min-h-10 items-center gap-1.5 rounded-lg px-4 py-2 text-xs font-semibold transition-colors',
+                index === 0
+                  ? 'bg-lab-purple text-white hover:bg-lab-purple-hover'
+                  : 'border border-white/25 bg-white/10 text-white hover:border-unb-green-soft/60 hover:bg-white/15',
+              ]}
+            >
+              <span>{link.label}</span>
+              <span class="visually-hidden"> — UnBreakable</span>
+              <ExternalLink class="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <div class="flex flex-col items-center justify-center lg:col-span-4">
+        <div class="rounded-2xl border border-white/20 bg-white/95 p-6 shadow-xl">
+          <img
+            src={withBase('images/unbreakable-logo.png')}
+            alt="Logotipo oficial da equipe UnBreakable da Universidade de Brasília"
+            width="240"
+            height="240"
+            loading="lazy"
+            class="h-44 w-44 object-contain sm:h-52 sm:w-52"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- Recent Highlights (Active Projects & Recent Publications) -->
 <section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
   <div class="max-w-3xl">
-    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-lab-red">
+    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-accent">
       {t.home.highlightsEyebrow}
     </p>
     <h2 class="mt-2 text-3xl font-bold tracking-tight text-ink sm:text-4xl">
@@ -252,7 +363,7 @@ const metrics = [
         <h3 class="text-xl font-bold text-ink">{t.home.activeProjectsTitle}</h3>
         <a
           href={getLocalizedPath(locale, 'projects')}
-          class="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:underline underline-offset-4"
+          class="inline-flex items-center gap-1 text-sm font-semibold text-brand-accent hover:underline underline-offset-4"
         >
           <span>{t.home.viewAllProjects}</span>
           <ArrowRight class="h-4 w-4" aria-hidden="true" />
@@ -263,7 +374,7 @@ const metrics = [
         {activeProjects.map((project) => (
           <li class="rounded-xl border border-line border-l-4 border-l-unb-green bg-surface p-5 shadow-xs">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="inline-flex items-center gap-1.5 rounded-full bg-unb-green/12 px-2.5 py-0.5 text-xs font-semibold text-brand-accent">
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-unb-green/14 px-2.5 py-0.5 text-xs font-semibold text-brand-accent">
                 <span class="h-1.5 w-1.5 rounded-full bg-unb-green-bright" aria-hidden="true"></span>
                 {t.projects.statusActive}
               </span>
@@ -272,7 +383,7 @@ const metrics = [
             <h4 class="mt-2.5 text-base font-bold leading-snug text-ink">
               {project.data.acronym ? (
                 <span>
-                  <span class="font-mono text-lab-red">{project.data.acronym}</span> — {project.data.title[locale]}
+                  <span class="font-mono text-accent">{project.data.acronym}</span> — {project.data.title[locale]}
                 </span>
               ) : (
                 project.data.title[locale]
@@ -292,7 +403,7 @@ const metrics = [
         <h3 class="text-xl font-bold text-ink">{t.home.recentPubsTitle}</h3>
         <a
           href={getLocalizedPath(locale, 'publications')}
-          class="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:underline underline-offset-4"
+          class="inline-flex items-center gap-1 text-sm font-semibold text-brand-accent hover:underline underline-offset-4"
         >
           <span>{t.home.viewAllPubs}</span>
           <ArrowRight class="h-4 w-4" aria-hidden="true" />
@@ -303,10 +414,10 @@ const metrics = [
         {recentPublications.map((pub) => (
           <li class="rounded-xl border border-line bg-surface p-5 shadow-xs">
             <div class="flex flex-wrap items-center gap-2 text-xs">
-              <span class="rounded-md bg-unb-blue/10 px-2 py-0.5 font-mono font-semibold text-brand">
+              <span class="rounded-md bg-unb-blue/12 px-2 py-0.5 font-mono font-semibold text-brand">
                 {pub.data.year}
               </span>
-              <span class="rounded-md bg-surface-subtle px-2 py-0.5 font-medium text-ink-muted">
+              <span class="rounded-md bg-unb-green/12 px-2 py-0.5 font-medium text-brand-accent">
                 {t.publications.types[pub.data.type]}
               </span>
             </div>
@@ -353,7 +464,7 @@ const metrics = [
 
           <div class="rounded-xl border border-line bg-surface-subtle/60 p-4">
             <dt class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-ink-subtle">
-              <Mail class="h-4 w-4 text-lab-red" aria-hidden="true" />
+              <Mail class="h-4 w-4 text-accent" aria-hidden="true" />
               <span>{t.home.institutionalEmailLabel}</span>
             </dt>
             <dd class="mt-2 space-y-2 text-sm text-ink">
@@ -379,10 +490,10 @@ const metrics = [
         </dl>
       </div>
 
-      <div class="flex flex-col justify-between gap-6 rounded-xl bg-unb-blue p-6 text-white lg:col-span-2">
+      <div class="flex flex-col justify-between gap-6 rounded-xl bg-gradient-to-br from-unb-blue-abyss via-unb-blue-deep to-unb-green-deep p-6 text-white lg:col-span-2">
         <div class="space-y-4">
           <div class="flex items-center gap-3">
-            <Building2 class="h-6 w-6 text-unb-green-bright" aria-hidden="true" />
+            <Building2 class="h-6 w-6 text-unb-green-soft" aria-hidden="true" />
             <div>
               <p class="text-sm font-bold text-white">{t.department}</p>
               <p class="text-xs text-white/80">{t.institute} · {t.university}</p>
@@ -391,7 +502,7 @@ const metrics = [
 
           <div class="space-y-2.5 border-t border-white/15 pt-4 text-sm text-white/90">
             <p class="flex items-center gap-2.5">
-              <Phone class="h-4 w-4 shrink-0 text-unb-green-bright" aria-hidden="true" />
+              <Phone class="h-4 w-4 shrink-0 text-unb-green-soft" aria-hidden="true" />
               <span>
                 <span class="text-xs uppercase tracking-wider text-white/70">{t.home.phoneLabel}:</span>{' '}
                 <a href="tel:+556131073661" class="font-mono font-medium text-white hover:underline">
@@ -400,7 +511,7 @@ const metrics = [
               </span>
             </p>
             <p class="flex items-center gap-2.5">
-              <ExternalLink class="h-4 w-4 shrink-0 text-lab-red-soft" aria-hidden="true" />
+              <ExternalLink class="h-4 w-4 shrink-0 text-lab-purple-soft" aria-hidden="true" />
               <a
                 href="https://cic.unb.br/"
                 target="_blank"
@@ -417,7 +528,7 @@ const metrics = [
           href="https://www.google.com/maps/search/?api=1&query=Pr%C3%A9dio+CIC+EST+Universidade+de+Bras%C3%ADlia+Asa+Norte+Bras%C3%ADlia+DF"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-lab-red px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-lab-red-hover"
+          class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-lab-purple px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-lab-purple-hover"
         >
           <MapPin class="h-4 w-4" aria-hidden="true" />
           <span>{t.home.openMapLabel}</span>

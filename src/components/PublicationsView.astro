@@ -30,10 +30,10 @@ const groupedByYear = years.map((year) => ({
 ---
 
 <!-- Page Banner -->
-<section class="relative overflow-hidden bg-gradient-to-r from-unb-blue-deep via-unb-blue to-[#002855] text-white">
+<section class="relative overflow-hidden bg-gradient-to-br from-unb-blue-abyss via-unb-blue-deep to-unb-green-deep text-white">
   <div class="cyber-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
   <div class="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-lab-red-soft">
+    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-unb-green-soft">
       {t.publications.eyebrow}
     </p>
     <h1 id="main-content" tabindex="-1" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl">
@@ -138,7 +138,7 @@ const groupedByYear = years.map((year) => ({
       <button
         type="button"
         id="pub-clear"
-        class="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-xs font-semibold text-ink-muted transition-colors hover:border-lab-red hover:text-lab-red"
+        class="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-xs font-semibold text-ink-muted transition-colors hover:border-lab-purple hover:text-accent"
       >
         <RotateCcw class="h-3.5 w-3.5" aria-hidden="true" />
         <span>{t.publications.clearFilters}</span>
@@ -190,10 +190,10 @@ const groupedByYear = years.map((year) => ({
                     class:list={[
                       'rounded-md px-2.5 py-0.5 font-semibold',
                       p.type === 'journal'
-                        ? 'bg-unb-green/12 text-brand-accent'
+                        ? 'bg-unb-green/14 text-brand-accent'
                         : p.type === 'chapter'
-                          ? 'bg-lab-red/12 text-lab-red'
-                          : 'bg-unb-blue/10 text-brand',
+                          ? 'bg-lab-purple/14 text-accent'
+                          : 'bg-unb-blue/12 text-brand',
                     ]}
                   >
                     {t.publications.types[p.type]}
@@ -230,7 +230,7 @@ const groupedByYear = years.map((year) => ({
                   <span class="copy-wrap">
                     <button
                       type="button"
-                      class="copy-button inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-subtle/60 px-3 py-1.5 text-xs font-semibold text-ink transition-colors hover:border-lab-red hover:text-lab-red"
+                      class="copy-button inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-subtle/60 px-3 py-1.5 text-xs font-semibold text-ink transition-colors hover:border-lab-purple hover:text-accent"
                       command="--copy"
                       commandfor={bibId}
                     >

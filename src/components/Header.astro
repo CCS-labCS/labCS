@@ -27,7 +27,7 @@ const ptHref = getLocalizedPath('pt', currentPage);
 const enHref = getLocalizedPath('en', currentPage);
 ---
 
-<header class="site-header sticky top-0 z-40 border-b border-white/15 bg-unb-blue text-white shadow-sm">
+<header class="site-header sticky top-0 z-40 border-b border-unb-green-bright/25 bg-gradient-to-r from-unb-blue-abyss via-unb-blue-deep to-[#003344] text-white shadow-md">
   <a href="#main-content" class="skip-link visually-hidden">
     {t.nav.skipToContent}
   </a>
@@ -44,11 +44,11 @@ const enHref = getLocalizedPath('en', currentPage);
           width="36"
           height="36"
           aria-hidden="true"
-          class="h-9 w-9 shrink-0 rounded-lg shadow-sm ring-1 ring-white/20 transition-transform group-hover:scale-105"
+          class="h-9 w-9 shrink-0 rounded-lg shadow-sm ring-1 ring-unb-green-soft/35 transition-transform group-hover:scale-105"
         />
         <span class="flex flex-col leading-tight">
           <span class="font-mono text-base font-bold tracking-tight text-white">
-            lab<span class="text-lab-red-soft">CS</span>
+            lab<span class="text-unb-green-soft">CS</span>
             <span class="ml-1.5 hidden text-xs font-medium text-white/75 sm:inline">· CIC/UnB</span>
           </span>
           <span class="hidden text-[11px] font-medium tracking-wide text-white/80 md:block">
@@ -86,11 +86,11 @@ const enHref = getLocalizedPath('en', currentPage);
         </nav>
 
         <div
-          class="inline-flex items-center rounded-lg border border-white/20 bg-unb-blue-deep/80 p-0.5 text-xs font-semibold"
+          class="inline-flex items-center rounded-lg border border-white/20 bg-unb-blue-abyss/80 p-0.5 text-xs font-semibold"
           role="group"
           aria-label={t.nav.languageLabel}
         >
-          <Globe class="ml-1.5 mr-1 hidden h-3.5 w-3.5 text-white/70 sm:inline" aria-hidden="true" />
+          <Globe class="ml-1.5 mr-1 hidden h-3.5 w-3.5 text-unb-green-soft sm:inline" aria-hidden="true" />
           <a
             href={ptHref}
             hreflang="pt-BR"
@@ -98,7 +98,7 @@ const enHref = getLocalizedPath('en', currentPage);
             class:list={[
               'rounded-md px-2 py-1.5 transition-colors',
               locale === 'pt'
-                ? 'bg-lab-red text-white shadow-xs'
+                ? 'bg-lab-purple text-white shadow-xs'
                 : 'text-white/80 hover:bg-white/10 hover:text-white',
             ]}
           >
@@ -111,7 +111,7 @@ const enHref = getLocalizedPath('en', currentPage);
             class:list={[
               'rounded-md px-2 py-1.5 transition-colors',
               locale === 'en'
-                ? 'bg-lab-red text-white shadow-xs'
+                ? 'bg-lab-purple text-white shadow-xs'
                 : 'text-white/80 hover:bg-white/10 hover:text-white',
             ]}
           >

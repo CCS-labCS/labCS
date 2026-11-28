@@ -23,10 +23,10 @@ const completedCount = projects.filter((p) => p.data.status === 'completed').len
 ---
 
 <!-- Page Banner -->
-<section class="relative overflow-hidden bg-gradient-to-r from-unb-blue-deep via-unb-blue to-[#002855] text-white">
+<section class="relative overflow-hidden bg-gradient-to-br from-unb-blue-abyss via-unb-blue-deep to-unb-green-deep text-white">
   <div class="cyber-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
   <div class="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-lab-red-soft">
+    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-unb-green-soft">
       {t.projects.eyebrow}
     </p>
     <h1 id="main-content" tabindex="-1" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl">
@@ -46,7 +46,7 @@ const completedCount = projects.filter((p) => p.data.status === 'completed').len
         type="button"
         data-project-filter="all"
         aria-pressed="true"
-        class="project-filter-btn min-h-10 rounded-lg border border-lab-red bg-lab-red px-4 py-2 text-sm font-semibold text-white transition-colors"
+        class="project-filter-btn min-h-10 rounded-lg border border-lab-purple bg-lab-purple px-4 py-2 text-sm font-semibold text-white transition-colors"
       >
         {t.projects.filterAll} ({projects.length})
       </button>
@@ -120,7 +120,7 @@ const completedCount = projects.filter((p) => p.data.status === 'completed').len
             <h2 class="mt-4 text-xl font-bold leading-snug text-ink">
               {p.acronym ? (
                 <>
-                  <span class="font-mono text-lab-red">{p.acronym}</span>
+                  <span class="font-mono text-accent">{p.acronym}</span>
                   <span class="mx-1.5 text-ink-subtle" aria-hidden="true">·</span>
                   <span>{p.title[locale]}</span>
                 </>
@@ -164,7 +164,7 @@ const completedCount = projects.filter((p) => p.data.status === 'completed').len
             {p.funding && (
               <div class="flex items-start gap-2">
                 <dt class="flex shrink-0 items-center gap-1 font-semibold text-ink">
-                  <Building2 class="h-3.5 w-3.5 text-lab-red" aria-hidden="true" />
+                  <Building2 class="h-3.5 w-3.5 text-accent" aria-hidden="true" />
                   <span>{t.projects.fundingLabel}:</span>
                 </dt>
                 <dd>{p.funding}</dd>
@@ -182,7 +182,7 @@ const completedCount = projects.filter((p) => p.data.status === 'completed').len
   const cards = document.querySelectorAll<HTMLLIElement>('.project-card');
   const countEl = document.getElementById('projects-count');
 
-  const activeClasses = ['border-lab-red', 'bg-lab-red', 'text-white'];
+  const activeClasses = ['border-lab-purple', 'bg-lab-purple', 'text-white'];
   const inactiveClasses = ['border-line', 'bg-surface', 'text-ink', 'hover:border-line-strong'];
 
   buttons.forEach((btn) => {

@@ -20,11 +20,11 @@ export const pt = {
   home: {
     pageTitle: 'Início | labCS — Laboratório de Cibersegurança (CIC/UnB)',
     metaDescription:
-      'Laboratório de Cibersegurança (labCS) do Departamento de Ciência da Computação da Universidade de Brasília (CIC/UnB): pesquisa em detecção de intrusão, IA em cibersegurança, SOC distribuído para O-RAN/6G, privacidade, governança e segurança ofensiva.',
+      'Laboratório de Cibersegurança (labCS) do Departamento de Ciência da Computação da Universidade de Brasília (CIC/UnB): pesquisa aplicada, inovação, formação prática (UnBreakable CTF), SOC distribuído para O-RAN/6G, IA em cibersegurança, privacidade e resiliência de infraestruturas críticas.',
     eyebrow: 'CIC / IE / Universidade de Brasília',
     heroTitle: 'Laboratório de Cibersegurança',
     heroSubtitle:
-      'Pesquisa científica, inovação tecnológica e formação de recursos humanos de excelência em defesa cibernética, detecção inteligente de ameaças, redes 5G/6G e O-RAN, governança digital e segurança ofensiva.',
+      'Articulando ensino, pesquisa científica, extensão e inovação em cibersegurança e privacidade no coração de Brasília — conectando a Universidade de Brasília às demandas do Distrito Federal, da administração pública e da sociedade brasileira.',
     ctaProjects: 'Explorar Projetos',
     ctaPublications: 'Ver Publicações',
     ctaMembers: 'Conhecer a Equipe',
@@ -34,64 +34,116 @@ export const pt = {
       projects: 'Projetos em Cibersegurança',
       publications: 'Publicações Selecionadas',
     },
-    aboutSectionEyebrow: 'Identidade Institucional',
+    aboutSectionEyebrow: 'Identidade e Propósito',
     aboutSectionTitle: 'Missão, Visão e Objetivos Estratégicos',
     aboutSectionLead:
-      'Integrado ao ecossistema de pesquisa do CIC/UnB e em cooperação com o CENIA, GigaCandanga, RNP e órgãos públicos federais, o labCS articula teoria rigorosa e experimentação em testbeds reais.',
+      'Diante da escalada global e nacional de incidentes — com mais de 18 mil notificações ao CTIR.Gov em 2025 (+21,3%) e impactos crescentes sobre a administração pública e serviços essenciais —, o labCS une rigor científico, ferramentas abertas e experimentação em testbeds reais em cooperação com o CENIA, GigaCandanga, RNP e órgãos públicos.',
     missionTitle: 'Missão',
     missionText:
-      'Desenvolver ciência, tecnologias abertas e soluções de cibersegurança baseadas em Inteligência Artificial, redes programáveis e engenharia centrada no fator humano, formando profissionais e pesquisadores aptos a proteger infraestruturas críticas e serviços digitais no Brasil.',
+      'Produzir ciência, métodos abertos e soluções tecnológicas em cibersegurança e privacidade — unindo Inteligência Artificial, redes programáveis, engenharia de sistemas seguros e fatores humanos — para fortalecer a resiliência de serviços públicos, infraestruturas críticas e formar talentos altamente qualificados.',
     visionTitle: 'Visão',
     visionText:
-      'Consolidar-se como centro de referência nacional e internacional em Centros de Operações de Segurança (SOC) distribuídos e autônomos para redes de próxima geração (5G/6G e O-RAN), governança e privacidade em IA e defesa cibernética aplicada.',
+      'Consolidar-se como referência nacional e internacional em pesquisa aplicada, formação prática e transferência tecnológica em cibersegurança, destacando-se em SOCs distribuídos para redes 5G/6G e O-RAN, privacidade em IA, defesa cibernética e cultura de segurança digital.',
     objectivesTitle: 'Objetivos Estratégicos',
     objectives: [
-      'Pesquisar algoritmos de baixa complexidade computacional e alta adaptabilidade para detecção de ameaças zero-day, botnets e ataques DDoS em tempo real (como o Energy-based Flow Classifier — EFC).',
-      'Projetar arquiteturas multicamadas e fim-a-fim de SOC distribuídos e autônomos (4ª geração) para redes O-RAN, SDN/P4 e redes acadêmicas metropolitanas.',
-      'Contribuir para a governança nacional de cibersegurança, privacidade em IA, proteção de dados pessoais e resiliência de infraestruturas críticas.',
-      'Investigar fatores humanos, Digital Twins Cognitivos e segurança ofensiva prática (CTFs e testes de intrusão), fomentando a criação do Bacharelado em Cibersegurança no CIC/UnB.',
+      'Pesquisar algoritmos interpretáveis, federados e de baixa complexidade para detecção em tempo real de ataques zero-day, botnets e DDoS (como o Energy-based Flow Classifier — EFC).',
+      'Projetar arquiteturas multicamadas de SOC distribuídos e autônomos para redes O-RAN, SDN/P4 e redes acadêmicas metropolitanas.',
+      'Avançar a governança em cibersegurança, privacidade em IA, gestão de riscos e proteção de infraestruturas críticas e serviços públicos digitais.',
+      'Promover formação prática, CTFs (equipe UnBreakable), exercícios simulados e ações extensionistas voltadas a estudantes, escolas e sociedade.',
+    ],
+    pillarsTitle: 'Pilares de Atuação',
+    pillars: [
+      {
+        title: 'Pesquisa, PD&I e Ferramentas Abertas',
+        description:
+          'Desenvolvimento de métodos, software e protótipos para prevenir riscos, detectar ameaças emergentes e transferir conhecimento para instituições e sociedade.',
+      },
+      {
+        title: 'Experimentação e Simulação Segura',
+        description:
+          'Testbeds emulados e reais, competições CTF, exercícios tabletop, simulações de ataques e demonstrações práticas de defesa cibernética.',
+      },
+      {
+        title: 'Formação Continuada e Talentos',
+        description:
+          'Disciplinas especializadas, oficinas, trilhas práticas, iniciação científica e pós-graduação preparando profissionais para desafios reais.',
+      },
+      {
+        title: 'Ciência, Sociedade e Cooperação',
+        description:
+          'Articulação com órgãos públicos, redes acadêmicas, escolas e setor produtivo, unindo Brasília ao alcance nacional em privacidade e segurança digital.',
+      },
     ],
     linesEyebrow: 'Frentes Científicas',
-    linesTitle: 'Linhas de Pesquisa',
+    linesTitle: 'Linhas de Pesquisa e Atuação',
     linesLead:
-      'Nossa produção científica combina fundamentos matemáticos, experimentação em redes reais e políticas públicas de segurança digital.',
+      'Seis frentes complementares que combinam fundamentos matemáticos, engenharia de sistemas, políticas públicas e prática ofensiva/defensiva.',
     researchLines: [
       {
         id: 'ids-ai',
         icon: 'shield-alert',
-        title: 'Detecção de Intrusão, Anomalias e IA em Cibersegurança',
+        title: 'Ameaças, Detecção de Intrusão e IA em Cibersegurança',
         description:
-          'Classificadores baseados em estatística inversa e Modelo de Potts (EFC), detecção open-set de ataques zero-day em taxa de linha, análise de logs não supervisionada, detecção de botnets com aprendizado federado e mitigação de DDoS em SDN com entropia e aprendizado de máquina.',
+          'Classificadores white-box e open-set baseados no Modelo de Potts Inverso (EFC), detecção federada de botnets entre domínios, análise não supervisionada de logs, inteligência de ameaças e resposta a incidentes.',
       },
       {
         id: 'soc-oran',
         icon: 'network',
-        title: 'SOC Distribuído, Redes 5G/6G, O-RAN e Redes Programáveis',
+        title: 'SOC Distribuído, 5G/6G, O-RAN e Segurança de Sistemas',
         description:
-          'Arquiteturas de Centros de Operações de Segurança (SOC-O-RAN e Giga-SOC) unindo pessoas, processos e tecnologia; defesa descentralizada multicamadas; engenharia de software segura para planos de dados programáveis (P4/SDN) e testbeds baseados em contêineres.',
+          'Arquiteturas fim-a-fim de SOC de 4ª geração (SOC-O-RAN e Giga-SOC), engenharia de software segura para redes programáveis (P4/SDN), segurança em nuvem/dispositivos, auditoria de código e testbeds em contêineres.',
       },
       {
         id: 'governance-privacy',
         icon: 'scale',
-        title: 'Governança, Privacidade em IA e Infraestruturas Críticas',
+        title: 'Privacidade, Proteção de Dados e Governança em IA',
         description:
-          'Tecnologias para privacidade e cibersegurança em sistemas de IA no setor público (INSPIRE), Privacy by Design em aplicações móveis, gestão de identidade (Keycloak/PPSI) e modelos nacionais de maturidade e regulação junto ao CNCiber.',
+          'Tecnologias para privacidade e cibersegurança em IA no setor público (INSPIRE), Privacy by Design, criptografia, gestão de identidade (Keycloak/PPSI), maturidade organizacional e políticas públicas.',
+      },
+      {
+        id: 'critical-infra',
+        icon: 'server',
+        title: 'Infraestruturas Críticas, Resiliência e Defesa Cibernética',
+        description:
+          'Proteção de serviços essenciais e sistemas ciberfísicos, gestão de riscos e continuidade operacional, detecção híbrida de DDoS em SDN, soberania digital e ecossistemas de defesa cibernética.',
       },
       {
         id: 'human-factors',
         icon: 'brain',
-        title: 'Fatores Humanos, Defesa Cibernética e Digital Twins Cognitivos',
+        title: 'Fatores Humanos e Digital Twins Cognitivos',
         description:
-          'Modelagem cognitiva de sujeitos, comunidades e organizações com Digital Twins e Sistemas Multiagentes, autenticação semântica gráfica, auditoria de código-fonte e ecossistemas de defesa cibernética nacional.',
+          'Modelagem cognitiva de sujeitos, comunidades e organizações com Digital Twins e Sistemas Multiagentes, autenticação semântica gráfica e engenharia de segurança centrada nas pessoas.',
       },
       {
         id: 'offsec-education',
         icon: 'terminal',
-        title: 'Segurança Ofensiva, Testes de Intrusão e Formação Prática',
+        title: 'Segurança Ofensiva, CTFs (UnBreakable) e Formação Prática',
         description:
-          'Pentest em dispositivos IoT, simulação de ataques e gestão de vulnerabilidades, treinamento prático de equipes para competições Capture the Flag (CTF/OFFSEC) e ações de inclusão e diversidade na formação em cibersegurança.',
+          'Treinamento hands-on em reconhecimento, exploração e write-ups técnicos com a equipe UnBreakable, testes de intrusão em IoT, competições CTF e ações de inclusão como Meninas.comp e CTF Pink Hat.',
       },
     ],
+    unbreakable: {
+      eyebrow: 'Segurança Ofensiva & CTF · CIC/UnB',
+      title: 'Equipe UnBreakable',
+      tagline: '“Uma matilha para ir além da teoria — o ataque termina no write-up.”',
+      description:
+        'Coordenado pelo Prof. Dr. Roberto Rodrigues-Filho e integrado à disciplina Tópicos Avançados em Computadores no CIC/UnB, o UnBreakable é o grupo de estudos de segurança ofensiva e equipe de Capture the Flag (CTF) da Universidade de Brasília. A iniciativa transforma curiosidade em repertório técnico por meio de sessões práticas em máquinas do Hack The Box e TryHackMe, discussão de técnicas de exploração e documentação reproduzível em write-ups.',
+      coordinatorLabel: 'Coordenação',
+      coordinatorValue: 'Prof. Dr. Roberto Rodrigues-Filho (CIC/UnB)',
+      highlightsTitle: 'Destaques e Atividades',
+      highlights: [
+        'Sessões guiadas em Hack The Box e TryHackMe (reconhecimento, exploração e escalonamento de privilégios)',
+        'Cultura de write-ups técnicos para transformar cada desafio em conhecimento reproduzível',
+        'Organização de competições como o CTF Pink Hat (Pwning Like a Girl) e o CTF do WPOS-26 no CIC/UnB',
+        'Presença na comunidade (BSidesBSB) e palestras abertas sobre Ligolo-ng, tunelamento DNS e grupos APT',
+      ],
+      links: {
+        website: 'Site Oficial',
+        github: 'GitHub',
+        linkedin: 'LinkedIn',
+        instagram: 'Instagram',
+      },
+    },
     highlightsEyebrow: 'Atividade Recente',
     highlightsTitle: 'Destaques do Laboratório',
     activeProjectsTitle: 'Projetos em Andamento',
@@ -104,7 +156,8 @@ export const pt = {
       'O labCS está vinculado ao Departamento de Ciência da Computação (CIC), no Instituto de Ciências Exatas (IE) da Universidade de Brasília.',
     addressLabel: 'Endereço Institucional',
     institutionalEmailLabel: 'Contato Institucional',
-    coordinationNote: 'Para assuntos científicos ou parcerias do labCS, procure também pelo Prof. Dr. Marcelo Antonio Marotta.',
+    coordinationNote:
+      'Para assuntos científicos ou parcerias do labCS, procure também pelo Prof. Dr. Marcelo Antonio Marotta.',
     phoneLabel: 'Telefone (CIC/EST)',
     departmentPortalLabel: 'Portal do Departamento',
     openMapLabel: 'Abrir no Google Maps',
@@ -119,7 +172,7 @@ export const pt = {
       'Docentes pesquisadores do Departamento de Ciência da Computação (CIC/UnB), discentes ativos e egressos com produção dedicada à cibersegurança.',
     facultyTitle: 'Professores Fundadores e Pesquisadores',
     facultySubtitle:
-      'Corpo docente permanente responsável pela coordenação científica, orientação acadêmica e parcerias institucionais do laboratório.',
+      'Corpo docente permanente responsável pela coordenação científica, orientação acadêmica, extensão (UnBreakable) e parcerias institucionais do laboratório.',
     activeStudentsTitle: 'Alunos Ativos',
     activeStudentsSubtitle:
       'Pesquisadores de doutorado, mestrado, iniciação científica e extensão atuando em frentes ativas de cibersegurança.',
@@ -152,11 +205,11 @@ export const pt = {
   projects: {
     pageTitle: 'Projetos | labCS — Laboratório de Cibersegurança (CIC/UnB)',
     metaDescription:
-      'Projetos de pesquisa, desenvolvimento, inovação e extensão em cibersegurança conduzidos pelos pesquisadores do labCS (CIC/UnB).',
-    eyebrow: 'Pesquisa, Desenvolvimento & Inovação',
+      'Projetos de pesquisa, desenvolvimento, inovação e extensão em cibersegurança conduzidos pelos pesquisadores do labCS (CIC/UnB), incluindo SOC-O-RAN, INSPIRE e UnBreakable.',
+    eyebrow: 'Pesquisa, Desenvolvimento, Inovação & Extensão',
     title: 'Projetos em Cibersegurança',
     subtitle:
-      'Iniciativas científicas, tecnológicas e de governança desenvolvidas em parceria com agências de fomento, redes acadêmicas e órgãos públicos.',
+      'Iniciativas científicas, tecnológicas, extensionistas e de governança desenvolvidas em parceria com agências de fomento, redes acadêmicas e órgãos públicos.',
     filterAll: 'Todos',
     filterActive: 'Em Andamento',
     filterCompleted: 'Concluídos',
@@ -171,13 +224,13 @@ export const pt = {
   publications: {
     pageTitle: 'Publicações | labCS — Laboratório de Cibersegurança (CIC/UnB)',
     metaDescription:
-      'Produção científica do labCS (CIC/UnB) em periódicos, conferências e capítulos de livros sobre cibersegurança, detecção de intrusão, SDN/O-RAN e privacidade.',
+      'Produção científica do labCS (CIC/UnB) em periódicos, conferências e capítulos de livros sobre cibersegurança, detecção de intrusão, aprendizado federado, SDN/O-RAN e privacidade.',
     eyebrow: 'Produção Científica',
     title: 'Publicações em Cibersegurança',
     subtitle:
       'Artigos científicos, capítulos de livros e trabalhos completos em conferências nacionais e internacionais produzidos pelos membros do labCS.',
     searchLabel: 'Buscar por título, autor ou palavra-chave',
-    searchPlaceholder: 'Ex.: Potts, DDoS, O-RAN, botnet, privacidade, Keycloak...',
+    searchPlaceholder: 'Ex.: Potts, Federado, DDoS, O-RAN, botnet, privacidade, Keycloak...',
     yearFilterLabel: 'Ano',
     typeFilterLabel: 'Tipo',
     professorFilterLabel: 'Docente',
