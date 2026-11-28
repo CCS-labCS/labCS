@@ -1,0 +1,429 @@
+---
+import { getCollection } from 'astro:content';
+import {
+  ArrowRight,
+  Award,
+  BookOpen,
+  BrainCircuit,
+  Building2,
+  ExternalLink,
+  FolderKanban,
+  Mail,
+  MapPin,
+  Network,
+  Phone,
+  Scale,
+  ShieldAlert,
+  Target,
+  Terminal,
+  Users,
+  Eye,
+  Compass,
+} from '@lucide/astro';
+import { getDictionary, getLocalizedPath, type Locale } from '../i18n/utils';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+
+const [members, students, projects, publications] = await Promise.all([
+  getCollection('members'),
+  getCollection('students'),
+  getCollection('projects'),
+  getCollection('publications'),
+]);
+
+const activeProjects = projects
+  .filter((p) => p.data.status === 'active')
+  .sort((a, b) => b.data.startYear - a.data.startYear)
+  .slice(0, 3);
+
+const recentPublications = [...publications]
+  .sort((a, b) => b.data.year - a.data.year || a.data.title.localeCompare(b.data.title))
+  .slice(0, 4);
+
+const iconMap = {
+  'shield-alert': ShieldAlert,
+  network: Network,
+  scale: Scale,
+  brain: BrainCircuit,
+  terminal: Terminal,
+} as const;
+
+const metrics = [
+  { value: members.length, label: t.home.metrics.professors, icon: Users, href: getLocalizedPath(locale, 'members') },
+  { value: students.length, label: t.home.metrics.students, icon: Award, href: getLocalizedPath(locale, 'members') },
+  { value: projects.length, label: t.home.metrics.projects, icon: FolderKanban, href: getLocalizedPath(locale, 'projects') },
+  { value: publications.length, label: t.home.metrics.publications, icon: BookOpen, href: getLocalizedPath(locale, 'publications') },
+];
+---
+
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-gradient-to-br from-unb-blue-deep via-unb-blue to-[#00234A] text-white">
+  <div class="cyber-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
+  <div
+    class="pointer-events-none absolute -top-24 -right-24 h-96 w-96 rounded-full bg-lab-red/15 blur-3xl"
+    aria-hidden="true"
+  ></div>
+  <div
+    class="pointer-events-none absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-unb-green/20 blur-3xl"
+    aria-hidden="true"
+  ></div>
+
+  <div class="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+    <div class="max-w-3xl">
+      <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-white backdrop-blur-xs">
+        <span class="h-2 w-2 rounded-full bg-unb-green-bright" aria-hidden="true"></span>
+        <span>{t.home.eyebrow}</span>
+      </div>
+
+      <h1
+        id="main-content"
+        tabindex="-1"
+        class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl"
+      >
+        {t.home.heroTitle}
+        <span class="mt-2 block font-mono text-2xl font-bold text-lab-red-soft sm:text-3xl">
+          labCS · CIC/UnB
+        </span>
+      </h1>
+
+      <p class="mt-6 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
+        {t.home.heroSubtitle}
+      </p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-3">
+        <a
+          href={getLocalizedPath(locale, 'projects')}
+          class="inline-flex min-h-11 items-center gap-2 rounded-lg bg-lab-red px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-colors hover:bg-lab-red-hover"
+        >
+          <span>{t.home.ctaProjects}</span>
+          <ArrowRight class="h-4 w-4" aria-hidden="true" />
+        </a>
+        <a
+          href={getLocalizedPath(locale, 'publications')}
+          class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white backdrop-blur-xs transition-colors hover:bg-white/20"
+        >
+          <span>{t.home.ctaPublications}</span>
+        </a>
+        <a
+          href={getLocalizedPath(locale, 'members')}
+          class="inline-flex min-h-11 items-center gap-2 rounded-lg border border-transparent px-4 py-2.5 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10 hover:text-white"
+        >
+          <span>{t.home.ctaMembers}</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Live Metrics Bar -->
+    <ul role="list" class="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-4">
+      {metrics.map((metric) => {
+        const Icon = metric.icon;
+        return (
+          <li>
+            <a
+              href={metric.href}
+              class="group block rounded-xl border border-white/15 bg-white/8 p-4 backdrop-blur-xs transition-colors hover:border-white/35 hover:bg-white/12 sm:p-5"
+            >
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-3xl font-bold text-white sm:text-4xl">
+                  {metric.value}
+                </span>
+                <Icon class="h-5 w-5 text-unb-green-bright transition-transform group-hover:scale-110" aria-hidden="true" />
+              </div>
+              <p class="mt-1.5 text-xs font-medium text-white/80 sm:text-sm">
+                {metric.label}
+              </p>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </div>
+</section>
+
+<!-- Mission, Vision & Strategic Objectives -->
+<section class="mx-auto max-w-7xl px-4 pt-16 sm:px-6 lg:px-8">
+  <div class="max-w-3xl">
+    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-lab-red">
+      {t.home.aboutSectionEyebrow}
+    </p>
+    <h2 class="mt-2 text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+      {t.home.aboutSectionTitle}
+    </h2>
+    <p class="mt-3 text-base leading-relaxed text-ink-muted">
+      {t.home.aboutSectionLead}
+    </p>
+  </div>
+
+  <div class="mt-10 grid gap-6 lg:grid-cols-3">
+    <article class="flex flex-col rounded-2xl border border-line bg-surface p-6 shadow-xs">
+      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-unb-blue/10 text-brand">
+        <Compass class="h-5 w-5" aria-hidden="true" />
+      </div>
+      <h3 class="mt-4 text-lg font-bold text-ink">{t.home.missionTitle}</h3>
+      <p class="mt-2.5 text-sm leading-relaxed text-ink-muted">
+        {t.home.missionText}
+      </p>
+    </article>
+
+    <article class="flex flex-col rounded-2xl border border-line bg-surface p-6 shadow-xs">
+      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-unb-green/12 text-brand-accent">
+        <Eye class="h-5 w-5" aria-hidden="true" />
+      </div>
+      <h3 class="mt-4 text-lg font-bold text-ink">{t.home.visionTitle}</h3>
+      <p class="mt-2.5 text-sm leading-relaxed text-ink-muted">
+        {t.home.visionText}
+      </p>
+    </article>
+
+    <article class="flex flex-col rounded-2xl border border-line border-t-4 border-t-lab-red bg-surface p-6 shadow-xs lg:col-span-1">
+      <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-lab-red/12 text-lab-red">
+        <Target class="h-5 w-5" aria-hidden="true" />
+      </div>
+      <h3 class="mt-4 text-lg font-bold text-ink">{t.home.objectivesTitle}</h3>
+      <ul role="list" class="mt-3 space-y-2.5 text-sm leading-relaxed text-ink-muted">
+        {t.home.objectives.map((objective) => (
+          <li class="flex items-start gap-2.5">
+            <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-lab-red" aria-hidden="true"></span>
+            <span>{objective}</span>
+          </li>
+        ))}
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- Research Lines -->
+<section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+  <div class="max-w-3xl">
+    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-brand-accent">
+      {t.home.linesEyebrow}
+    </p>
+    <h2 class="mt-2 text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+      {t.home.linesTitle}
+    </h2>
+    <p class="mt-3 text-base leading-relaxed text-ink-muted">
+      {t.home.linesLead}
+    </p>
+  </div>
+
+  <ul role="list" class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+    {t.home.researchLines.map((line) => {
+      const Icon = iconMap[line.icon as keyof typeof iconMap] ?? ShieldAlert;
+      return (
+        <li class="group flex flex-col rounded-2xl border border-line bg-surface p-6 shadow-xs transition-all hover:border-line-strong hover:shadow-md">
+          <div class="flex items-center justify-between">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-unb-blue/10 text-brand">
+              <Icon class="h-5 w-5" aria-hidden="true" />
+            </div>
+            <span class="h-1 w-8 rounded-full bg-lab-red/70 transition-all group-hover:w-12 group-hover:bg-lab-red" aria-hidden="true"></span>
+          </div>
+          <h3 class="mt-5 text-lg font-bold leading-snug text-ink">
+            {line.title}
+          </h3>
+          <p class="mt-2.5 text-sm leading-relaxed text-ink-muted">
+            {line.description}
+          </p>
+        </li>
+      );
+    })}
+  </ul>
+</section>
+
+<!-- Recent Highlights (Active Projects & Recent Publications) -->
+<section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+  <div class="max-w-3xl">
+    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-lab-red">
+      {t.home.highlightsEyebrow}
+    </p>
+    <h2 class="mt-2 text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+      {t.home.highlightsTitle}
+    </h2>
+  </div>
+
+  <div class="mt-10 grid gap-10 lg:grid-cols-2">
+    <!-- Active Projects -->
+    <div class="flex flex-col">
+      <div class="flex items-center justify-between gap-4 border-b border-line pb-3">
+        <h3 class="text-xl font-bold text-ink">{t.home.activeProjectsTitle}</h3>
+        <a
+          href={getLocalizedPath(locale, 'projects')}
+          class="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:underline underline-offset-4"
+        >
+          <span>{t.home.viewAllProjects}</span>
+          <ArrowRight class="h-4 w-4" aria-hidden="true" />
+        </a>
+      </div>
+
+      <ul role="list" class="mt-5 space-y-4">
+        {activeProjects.map((project) => (
+          <li class="rounded-xl border border-line border-l-4 border-l-unb-green bg-surface p-5 shadow-xs">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-unb-green/12 px-2.5 py-0.5 text-xs font-semibold text-brand-accent">
+                <span class="h-1.5 w-1.5 rounded-full bg-unb-green-bright" aria-hidden="true"></span>
+                {t.projects.statusActive}
+              </span>
+              <span class="font-mono text-xs text-ink-subtle">{project.data.period[locale]}</span>
+            </div>
+            <h4 class="mt-2.5 text-base font-bold leading-snug text-ink">
+              {project.data.acronym ? (
+                <span>
+                  <span class="font-mono text-lab-red">{project.data.acronym}</span> — {project.data.title[locale]}
+                </span>
+              ) : (
+                project.data.title[locale]
+              )}
+            </h4>
+            <p class="mt-2 line-clamp-2 text-sm text-ink-muted">
+              {project.data.summary[locale]}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <!-- Recent Publications -->
+    <div class="flex flex-col">
+      <div class="flex items-center justify-between gap-4 border-b border-line pb-3">
+        <h3 class="text-xl font-bold text-ink">{t.home.recentPubsTitle}</h3>
+        <a
+          href={getLocalizedPath(locale, 'publications')}
+          class="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:underline underline-offset-4"
+        >
+          <span>{t.home.viewAllPubs}</span>
+          <ArrowRight class="h-4 w-4" aria-hidden="true" />
+        </a>
+      </div>
+
+      <ul role="list" class="mt-5 space-y-4">
+        {recentPublications.map((pub) => (
+          <li class="rounded-xl border border-line bg-surface p-5 shadow-xs">
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+              <span class="rounded-md bg-unb-blue/10 px-2 py-0.5 font-mono font-semibold text-brand">
+                {pub.data.year}
+              </span>
+              <span class="rounded-md bg-surface-subtle px-2 py-0.5 font-medium text-ink-muted">
+                {t.publications.types[pub.data.type]}
+              </span>
+            </div>
+            <h4 class="mt-2 text-sm font-bold leading-snug text-ink sm:text-base">
+              {pub.data.title}
+            </h4>
+            <p class="mt-1.5 text-xs text-ink-muted">{pub.data.authors}</p>
+            <p class="mt-1 text-xs font-medium italic text-ink-subtle">{pub.data.venue}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Location & Contact -->
+<section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+  <div class="overflow-hidden rounded-2xl border border-line bg-surface shadow-sm">
+    <div class="grid gap-8 p-6 sm:p-10 lg:grid-cols-5">
+      <div class="space-y-4 lg:col-span-3">
+        <p class="font-mono text-xs font-semibold uppercase tracking-widest text-brand-accent">
+          {t.home.contactEyebrow}
+        </p>
+        <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+          {t.home.contactTitle}
+        </h2>
+        <p class="text-sm leading-relaxed text-ink-muted sm:text-base">
+          {t.home.contactLead}
+        </p>
+
+        <dl class="mt-6 grid gap-5 sm:grid-cols-2">
+          <div class="rounded-xl border border-line bg-surface-subtle/60 p-4">
+            <dt class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-ink-subtle">
+              <MapPin class="h-4 w-4 text-brand-accent" aria-hidden="true" />
+              <span>{t.home.addressLabel}</span>
+            </dt>
+            <dd class="mt-2 text-sm leading-relaxed text-ink">
+              Campus Universitário Darcy Ribeiro<br />
+              Prédio CIC/EST — Asa Norte<br />
+              Brasília – DF, CEP 70910-900<br />
+              Caixa Postal 4466
+            </dd>
+          </div>
+
+          <div class="rounded-xl border border-line bg-surface-subtle/60 p-4">
+            <dt class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-ink-subtle">
+              <Mail class="h-4 w-4 text-lab-red" aria-hidden="true" />
+              <span>{t.home.institutionalEmailLabel}</span>
+            </dt>
+            <dd class="mt-2 space-y-2 text-sm text-ink">
+              <p>
+                <a
+                  href="mailto:cic@unb.br"
+                  class="font-mono font-semibold text-brand hover:underline underline-offset-4"
+                >
+                  cic@unb.br
+                </a>
+              </p>
+              <p class="text-xs leading-relaxed text-ink-muted">
+                {t.home.coordinationNote}{' '}
+                <a
+                  href="mailto:marcelo.marotta@unb.br"
+                  class="font-mono font-medium text-brand hover:underline underline-offset-4"
+                >
+                  marcelo.marotta@unb.br
+                </a>
+              </p>
+            </dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="flex flex-col justify-between gap-6 rounded-xl bg-unb-blue p-6 text-white lg:col-span-2">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <Building2 class="h-6 w-6 text-unb-green-bright" aria-hidden="true" />
+            <div>
+              <p class="text-sm font-bold text-white">{t.department}</p>
+              <p class="text-xs text-white/80">{t.institute} · {t.university}</p>
+            </div>
+          </div>
+
+          <div class="space-y-2.5 border-t border-white/15 pt-4 text-sm text-white/90">
+            <p class="flex items-center gap-2.5">
+              <Phone class="h-4 w-4 shrink-0 text-unb-green-bright" aria-hidden="true" />
+              <span>
+                <span class="text-xs uppercase tracking-wider text-white/70">{t.home.phoneLabel}:</span>{' '}
+                <a href="tel:+556131073661" class="font-mono font-medium text-white hover:underline">
+                  (61) 3107-3661
+                </a>
+              </span>
+            </p>
+            <p class="flex items-center gap-2.5">
+              <ExternalLink class="h-4 w-4 shrink-0 text-lab-red-soft" aria-hidden="true" />
+              <a
+                href="https://cic.unb.br/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-medium text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
+              >
+                {t.home.departmentPortalLabel} (cic.unb.br)
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Pr%C3%A9dio+CIC+EST+Universidade+de+Bras%C3%ADlia+Asa+Norte+Bras%C3%ADlia+DF"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-lab-red px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-lab-red-hover"
+        >
+          <MapPin class="h-4 w-4" aria-hidden="true" />
+          <span>{t.home.openMapLabel}</span>
+          <ExternalLink class="h-3.5 w-3.5" aria-hidden="true" />
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

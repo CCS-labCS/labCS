@@ -1,0 +1,223 @@
+[
+  {
+    "id": "marcelo-marotta",
+    "name": "Marcelo Antonio Marotta",
+    "displayTitle": {
+      "pt": "Prof. Dr. Marcelo Antonio Marotta",
+      "en": "Prof. Marcelo Antonio Marotta, Ph.D."
+    },
+    "role": {
+      "pt": "Professor Adjunto · Chefe do Departamento (CIC/UnB)",
+      "en": "Assistant Professor · Department Head (CIC/UnB)"
+    },
+    "degree": {
+      "pt": "Doutor em Ciência da Computação (UFRGS / Trinity College Dublin)",
+      "en": "Ph.D. in Computer Science (UFRGS / Trinity College Dublin)"
+    },
+    "photo": "images/members/marotta.jpg",
+    "initials": "MM",
+    "email": "marcelo.marotta@unb.br",
+    "bio": {
+      "pt": "Professor Adjunto e Chefe do Departamento de Ciência da Computação da UnB, ex-coordenador de P&D no CTIC/RNP e doutor pela UFRGS com período sanduíche no centro CONNECT do Trinity College Dublin. Lidera pesquisas em Inteligência Artificial aplicada à cibersegurança — incluindo o classificador baseado em energia e Modelo de Potts Inverso (EFC) para detecção de ataques zero-day e botnets —, arquiteturas de SOC distribuídos para redes Open RAN (5G/6G) e segurança em redes programáveis (SDN/P4).",
+      "en": "Assistant Professor and Head of the Department of Computer Science at UnB, former R&D Coordinator at RNP/CTIC, holding a Ph.D. from UFRGS with a visiting research period at Trinity College Dublin (CONNECT). Leads research on AI for cybersecurity—including the Energy-based Flow Classifier (EFC) based on the Inverse Potts Model for zero-day and botnet detection—distributed SOC architectures for Open RAN (5G/6G), and secure programmable networks (SDN/P4)."
+    },
+    "cyberAreas": {
+      "pt": [
+        "Detecção de Intrusão Baseada em Fluxo (EFC)",
+        "SOC Distribuído para O-RAN / 5G / 6G",
+        "Detecção de Botnets e Anomalias",
+        "Redes Programáveis Seguras (SDN/P4)"
+      ],
+      "en": [
+        "Flow-Based Intrusion Detection (EFC)",
+        "Distributed SOC for O-RAN / 5G / 6G",
+        "Botnet & Anomaly Detection",
+        "Secure Programmable Networks (SDN/P4)"
+      ]
+    },
+    "links": {
+      "lattes": "http://lattes.cnpq.br/3793781874827385",
+      "scholar": "https://scholar.google.com/citations?user=jicfzMEAAAAJ",
+      "orcid": "https://orcid.org/0000-0003-1747-8441",
+      "homepage": "https://marcelom87.wordpress.com/",
+      "linkedin": "https://www.linkedin.com/pub/marcelo-marotta/65/a05/3b"
+    },
+    "order": 1
+  },
+  {
+    "id": "marcos-caetano",
+    "name": "Marcos Fagundes Caetano",
+    "displayTitle": {
+      "pt": "Prof. Dr. Marcos Fagundes Caetano",
+      "en": "Prof. Marcos Fagundes Caetano, Ph.D."
+    },
+    "role": {
+      "pt": "Professor Associado I · Subchefe do Departamento (CIC/UnB)",
+      "en": "Associate Professor · Deputy Head (CIC/UnB)"
+    },
+    "degree": {
+      "pt": "Doutor em Informática (UnB)",
+      "en": "Ph.D. in Computer Science (UnB)"
+    },
+    "photo": "images/members/caetano.jpg",
+    "initials": "MC",
+    "bio": {
+      "pt": "Professor Associado I, Subchefe do Departamento de Ciência da Computação da UnB e docente permanente do PPCA/UnB, além de atuar em parceria com a Associação GigaCandanga. Em cibersegurança, coordena e colabora em pesquisas sobre Centros de Operações de Segurança (Giga-SOC e SOC-O-RAN), detecção de anomalias em logs e tráfego de rede com aprendizado de máquina, testes de intrusão em IoT, integridade de dados e conformidade/resposta a incidentes (ETIR). Atua no Comitê de Programa do IEEE GLOBECOM CISS.",
+      "en": "Associate Professor, Deputy Head of the Department of Computer Science at UnB, and faculty member of PPCA/UnB, collaborating closely with GigaCandanga. His cybersecurity research focuses on Security Operations Centers (Giga-SOC and SOC-O-RAN), machine learning for network traffic and log anomaly detection, IoT penetration testing, data integrity, and incident response (CSIRT/ETIR). Serves on the Technical Program Committee of IEEE GLOBECOM CISS."
+    },
+    "cyberAreas": {
+      "pt": [
+        "Security Operations Centers (Giga-SOC / O-RAN)",
+        "Detecção de Anomalias em Logs e Tráfego",
+        "Testes de Intrusão em IoT",
+        "Resposta a Incidentes e Conformidade"
+      ],
+      "en": [
+        "Security Operations Centers (Giga-SOC / O-RAN)",
+        "Log & Network Anomaly Detection",
+        "IoT Penetration Testing",
+        "Incident Response & Compliance"
+      ]
+    },
+    "links": {
+      "lattes": "http://lattes.cnpq.br/4932411097202754",
+      "scholar": "https://scholar.google.com/citations?user=lVD8PjYAAAAJ",
+      "orcid": "https://orcid.org/0000-0003-0833-5609"
+    },
+    "order": 2
+  },
+  {
+    "id": "edison-ishikawa",
+    "name": "Edison Ishikawa",
+    "displayTitle": {
+      "pt": "Prof. Dr. Edison Ishikawa",
+      "en": "Prof. Edison Ishikawa, Ph.D."
+    },
+    "role": {
+      "pt": "Professor Adjunto (CIC/UnB)",
+      "en": "Assistant Professor (CIC/UnB)"
+    },
+    "degree": {
+      "pt": "Doutor em Engenharia de Sistemas e Computação (COPPE/UFRJ)",
+      "en": "Ph.D. in Systems Engineering and Computer Science (COPPE/UFRJ)"
+    },
+    "photo": "images/members/edison.jpg",
+    "initials": "EI",
+    "email": "ishikawa@unb.br",
+    "room": "A1-15-28",
+    "bio": {
+      "pt": "Engenheiro de Computação pelo IME, Mestre pela PUC-Rio e Doutor pela COPPE/UFRJ, é Professor Adjunto do CIC/UnB e docente do PPCA/UnB, onde ministra a disciplina Fatores Humanos na Cibersegurança. Coordena pesquisas em Digital Twins Cognitivos e Sistemas Multiagentes aplicados à cibersegurança centrada no fator humano, detecção híbrida de ataques DDoS em SDN com entropia e aprendizado de máquina, autenticação semântica gráfica (com patente depositada no INPI) e ecossistemas de defesa cibernética (ENaDCiber).",
+      "en": "Computer Engineer from IME, M.Sc. from PUC-Rio, and Ph.D. from COPPE/UFRJ, serving as Assistant Professor at CIC/UnB and PPCA/UnB, where he teaches Human Factors in Cybersecurity. Leads research on Cognitive Digital Twins and Multi-Agent Systems for human-centered cybersecurity, hybrid entropy and machine-learning DDoS detection in SDN, graphical semantic authentication (patented at INPI), and national cyber defense ecosystems (ENaDCiber)."
+    },
+    "cyberAreas": {
+      "pt": [
+        "Fatores Humanos e Digital Twins Cognitivos",
+        "Detecção de DDoS em SDN (Entropia + ML)",
+        "Autenticação Semântica Gráfica",
+        "Defesa Cibernética Nacional"
+      ],
+      "en": [
+        "Human Factors & Cognitive Digital Twins",
+        "SDN DDoS Detection (Entropy + ML)",
+        "Graphical Semantic Authentication",
+        "National Cyber Defense"
+      ]
+    },
+    "links": {
+      "lattes": "http://lattes.cnpq.br/0765775965717248",
+      "orcid": "https://orcid.org/0000-0002-0214-9234",
+      "dblp": "https://dblp.org/pid/71/1791.html"
+    },
+    "order": 3
+  },
+  {
+    "id": "patricia-oliveira",
+    "name": "Patrícia Araújo de Oliveira",
+    "displayTitle": {
+      "pt": "Profa. Dra. Patrícia Araújo de Oliveira",
+      "en": "Prof. Patrícia Araújo de Oliveira, Ph.D."
+    },
+    "role": {
+      "pt": "Professora do Magistério Superior (CIC/UnB)",
+      "en": "Professor of Computer Science (CIC/UnB)"
+    },
+    "degree": {
+      "pt": "Doutora em Ciência da Computação (Universidad de Málaga — cum laude)",
+      "en": "Ph.D. in Computer Science (University of Málaga — cum laude)"
+    },
+    "photo": "images/members/patricia.jpg",
+    "initials": "PO",
+    "email": "patricia.oliveira@unb.br",
+    "bio": {
+      "pt": "Doutora em Ciência da Computação pela Universidade de Málaga (distinção cum laude) e Mestra pela USP. Atuou como Coordenadora de Governança na Diretoria de Privacidade e Segurança da Informação da Secretaria de Governo Digital (SGD/MGI), onde liderou o Núcleo de Tecnologias para Privacidade e Cibersegurança no Contexto de IA (Projeto INSPIRE MGI/CPQD/FINEP) e coordenou Grupos de Trabalho Técnicos do Comitê Nacional de Cibersegurança (CNCiber) sobre Infraestruturas Críticas, Maturidade, Plano Nacional e Lei Geral de Cibersegurança.",
+      "en": "Ph.D. in Computer Science from the University of Málaga (cum laude) and M.Sc. from USP. Recently served as Governance Coordinator at the Privacy and Information Security Directorate of Brazil's Secretariat of Digital Government (SGD/MGI), leading the Center for Privacy and Cybersecurity Technologies in AI (INSPIRE MGI/CPQD/FINEP) and coordinating Technical Working Groups of the National Cybersecurity Committee (CNCiber) on Critical Infrastructures, Maturity Models, the National Cybersecurity Plan, and the General Cybersecurity Bill."
+    },
+    "cyberAreas": {
+      "pt": [
+        "Governança e Maturidade em Cibersegurança",
+        "Privacidade e Segurança em IA (INSPIRE)",
+        "Segurança de Infraestruturas Críticas",
+        "Gestão de Identidade e PPSI (Keycloak)"
+      ],
+      "en": [
+        "Cybersecurity Governance & Maturity",
+        "AI Privacy & Security (INSPIRE)",
+        "Critical Infrastructure Security",
+        "Identity Management & PPSI (Keycloak)"
+      ]
+    },
+    "links": {
+      "lattes": "http://lattes.cnpq.br/5706606169826790",
+      "scholar": "https://scholar.google.com/citations?user=r7DE1CIAAAAJ",
+      "orcid": "https://orcid.org/0000-0002-2233-9609",
+      "homepage": "https://patriciaaraoli.github.io/"
+    },
+    "order": 4
+  },
+  {
+    "id": "roberto-rodrigues-filho",
+    "name": "Roberto Rodrigues-Filho",
+    "displayTitle": {
+      "pt": "Prof. Dr. Roberto Rodrigues-Filho",
+      "en": "Prof. Roberto Rodrigues-Filho, Ph.D."
+    },
+    "role": {
+      "pt": "Professor Adjunto (CIC/UnB)",
+      "en": "Assistant Professor (CIC/UnB)"
+    },
+    "degree": {
+      "pt": "Doutor em Ciência da Computação (Lancaster University, Reino Unido)",
+      "en": "Ph.D. in Computer Science (Lancaster University, UK)"
+    },
+    "photo": "images/members/roberto.jpg",
+    "initials": "RF",
+    "email": "roberto.filho@unb.br",
+    "bio": {
+      "pt": "Professor Adjunto do CIC/UnB, doutor em Ciência da Computação pela Lancaster University (Reino Unido) com pós-doutorados na UNICAMP e UFG. Integra o grupo SOC-O-RAN e conduz pesquisas em classificação de intrusão em redes com aprendizado de máquina, Privacy by Design em aplicações móveis de saúde, distribuição de chaves criptográficas para redes de sensores (TinySec) e segurança ofensiva prática por meio de treinamentos Capture the Flag (OFFSEC) e iniciativas de educação em cibersegurança para o ensino médio.",
+      "en": "Assistant Professor at CIC/UnB, holding a Ph.D. in Computer Science from Lancaster University (UK) with postdoctoral fellowships at UNICAMP and UFG. Member of the SOC-O-RAN group, researching machine-learning network intrusion classification, Privacy by Design for mobile health applications, cryptographic key distribution for sensor networks (TinySec), hands-on offensive security through Capture the Flag (OFFSEC) teams, and high-school cybersecurity outreach."
+    },
+    "cyberAreas": {
+      "pt": [
+        "Segurança Ofensiva e Competições CTF (OFFSEC)",
+        "Classificação de Intrusão com Aprendizado de Máquina",
+        "Privacy by Design em Sistemas Móveis",
+        "SOC-O-RAN e Segurança em Redes de Sensores"
+      ],
+      "en": [
+        "Offensive Security & CTF Training (OFFSEC)",
+        "ML-Based Network Intrusion Classification",
+        "Privacy by Design in Mobile Systems",
+        "SOC-O-RAN & Sensor Network Security"
+      ]
+    },
+    "links": {
+      "lattes": "http://lattes.cnpq.br/3150867071308016",
+      "scholar": "https://scholar.google.com/citations?user=zxF9HOcAAAAJ",
+      "orcid": "https://orcid.org/0000-0002-3323-0246",
+      "homepage": "https://robertovrf.github.io/",
+      "github": "https://github.com/robertovrf",
+      "linkedin": "https://www.linkedin.com/in/roberto-rodrigues-filho-91020310/"
+    },
+    "order": 5
+  }
+]

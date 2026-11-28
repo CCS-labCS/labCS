@@ -1,0 +1,28 @@
+# Astro build output & generated types
+dist/
+.astro/
+
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.production
+.env.local
+
+# macOS / Editor
+.DS_Store
+*.swp
+.idea/
+*.code-workspace
+
+# Local reference & source material (kept local, not published to GitHub)
+lattes/
+suporte/
+site_cic/

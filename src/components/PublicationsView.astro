@@ -1,0 +1,405 @@
+---
+import { getCollection } from 'astro:content';
+import { Check, Copy, ExternalLink, Search, RotateCcw } from '@lucide/astro';
+import { getDictionary, type Locale } from '../i18n/utils';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+
+const [pubsRaw, membersRaw] = await Promise.all([
+  getCollection('publications'),
+  getCollection('members'),
+]);
+
+const members = [...membersRaw].sort((a, b) => a.data.order - b.data.order);
+const publications = [...pubsRaw].sort(
+  (a, b) => b.data.year - a.data.year || a.data.title.localeCompare(b.data.title)
+);
+
+const years = Array.from(new Set(publications.map((p) => p.data.year))).sort((a, b) => b - a);
+const types = Array.from(new Set(publications.map((p) => p.data.type)));
+
+const groupedByYear = years.map((year) => ({
+  year,
+  items: publications.filter((p) => p.data.year === year),
+}));
+---
+
+<!-- Page Banner -->
+<section class="relative overflow-hidden bg-gradient-to-r from-unb-blue-deep via-unb-blue to-[#002855] text-white">
+  <div class="cyber-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
+  <div class="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-lab-red-soft">
+      {t.publications.eyebrow}
+    </p>
+    <h1 id="main-content" tabindex="-1" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl">
+      {t.publications.title}
+    </h1>
+    <p class="mt-4 max-w-3xl text-base leading-relaxed text-white/85">
+      {t.publications.subtitle}
+    </p>
+  </div>
+</section>
+
+<section
+  class="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8"
+  data-copied-text={t.publications.copied}
+  data-failed-text={t.publications.copyFailed}
+  id="publications-root"
+>
+  <!-- Accessible Filter Controls -->
+  <form
+    id="pub-filters"
+    class="rounded-2xl border border-line bg-surface p-5 shadow-xs"
+    onsubmit="return false;"
+  >
+    <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-12">
+      <div class="lg:col-span-5">
+        <label for="pub-search" class="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
+          {t.publications.searchLabel}
+        </label>
+        <div class="relative mt-1.5">
+          <Search
+            class="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-ink-subtle"
+            aria-hidden="true"
+          />
+          <input
+            id="pub-search"
+            type="search"
+            placeholder={t.publications.searchPlaceholder}
+            class="min-h-10 w-full rounded-lg border border-line-strong bg-surface-subtle/50 py-2 pr-3 pl-9 text-sm text-ink placeholder:text-ink-subtle"
+          />
+        </div>
+      </div>
+
+      <div class="lg:col-span-2">
+        <label for="pub-year" class="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
+          {t.publications.yearFilterLabel}
+        </label>
+        <select
+          id="pub-year"
+          class="mt-1.5 min-h-10 w-full rounded-lg border border-line-strong bg-surface-subtle/50 px-3 py-2 text-sm text-ink"
+        >
+          <option value="">{t.publications.allYears}</option>
+          {years.map((y) => (
+            <option value={String(y)}>{y}</option>
+          ))}
+        </select>
+      </div>
+
+      <div class="lg:col-span-2">
+        <label for="pub-type" class="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
+          {t.publications.typeFilterLabel}
+        </label>
+        <select
+          id="pub-type"
+          class="mt-1.5 min-h-10 w-full rounded-lg border border-line-strong bg-surface-subtle/50 px-3 py-2 text-sm text-ink"
+        >
+          <option value="">{t.publications.allTypes}</option>
+          {types.map((typeKey) => (
+            <option value={typeKey}>{t.publications.types[typeKey]}</option>
+          ))}
+        </select>
+      </div>
+
+      <div class="lg:col-span-3">
+        <label for="pub-member" class="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
+          {t.publications.professorFilterLabel}
+        </label>
+        <select
+          id="pub-member"
+          class="mt-1.5 min-h-10 w-full rounded-lg border border-line-strong bg-surface-subtle/50 px-3 py-2 text-sm text-ink"
+        >
+          <option value="">{t.publications.allProfessors}</option>
+          {members.map((m) => (
+            <option value={m.data.id}>{m.data.name}</option>
+          ))}
+        </select>
+      </div>
+    </div>
+
+    <div class="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
+      <p
+        id="pub-count"
+        role="status"
+        data-template={t.publications.showingCount}
+        data-total={String(publications.length)}
+        class="font-mono text-xs font-medium text-ink-subtle"
+      >
+        {t.publications.showingCount
+          .replace('{shown}', String(publications.length))
+          .replace('{total}', String(publications.length))}
+      </p>
+
+      <button
+        type="button"
+        id="pub-clear"
+        class="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-xs font-semibold text-ink-muted transition-colors hover:border-lab-red hover:text-lab-red"
+      >
+        <RotateCcw class="h-3.5 w-3.5" aria-hidden="true" />
+        <span>{t.publications.clearFilters}</span>
+      </button>
+    </div>
+  </form>
+
+  <!-- Empty state -->
+  <p
+    id="pub-empty"
+    hidden
+    class="mt-10 rounded-xl border border-dashed border-line-strong bg-surface p-10 text-center text-sm text-ink-muted"
+  >
+    {t.publications.noResults}
+  </p>
+
+  <!-- Publications Grouped Chronologically by Year -->
+  <div class="mt-10 space-y-12" id="pub-groups">
+    {groupedByYear.map(({ year, items }) => (
+      <div class="pub-year-group" data-group-year={String(year)}>
+        <div class="flex items-center gap-3 border-b border-line pb-2.5">
+          <h2 class="font-mono text-2xl font-bold text-brand">{year}</h2>
+          <span class="pub-year-badge rounded-full bg-surface-subtle px-2.5 py-0.5 font-mono text-xs font-semibold text-ink-subtle">
+            {items.length}
+          </span>
+        </div>
+
+        <ul role="list" class="mt-5 space-y-4">
+          {items.map((pub) => {
+            const p = pub.data;
+            const searchBlob = `${p.title} ${p.authors} ${p.venue} ${p.keywords.join(' ')}`.toLowerCase();
+            const bibId = `bib-${p.id}`;
+            const doiHref = p.doi
+              ? p.doi.startsWith('http')
+                ? p.doi
+                : `https://doi.org/${p.doi}`
+              : undefined;
+
+            return (
+              <li
+                class="pub-item rounded-xl border border-line bg-surface p-5 shadow-xs transition-colors hover:border-line-strong"
+                data-year={String(p.year)}
+                data-type={p.type}
+                data-members={p.memberIds.join(',')}
+                data-search={searchBlob}
+              >
+                <div class="flex flex-wrap items-center gap-2 text-xs">
+                  <span
+                    class:list={[
+                      'rounded-md px-2.5 py-0.5 font-semibold',
+                      p.type === 'journal'
+                        ? 'bg-unb-green/12 text-brand-accent'
+                        : p.type === 'chapter'
+                          ? 'bg-lab-red/12 text-lab-red'
+                          : 'bg-unb-blue/10 text-brand',
+                    ]}
+                  >
+                    {t.publications.types[p.type]}
+                  </span>
+                  <span class="font-mono text-ink-subtle">{p.year}</span>
+                </div>
+
+                <h3 class="mt-2.5 text-base font-bold leading-snug text-ink sm:text-lg">
+                  {p.title}
+                </h3>
+
+                <p class="mt-1.5 text-sm text-ink-muted">{p.authors}</p>
+
+                <p class="mt-1 text-sm italic text-ink-subtle">
+                  {p.venue}
+                  {p.volume ? `, ${p.volume}` : ''}
+                  {p.pages ? `, pp. ${p.pages}` : ''}
+                </p>
+
+                <div class="mt-4 flex flex-wrap items-center gap-3">
+                  {doiHref && (
+                    <a
+                      href={doiHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line bg-surface-subtle/60 px-3 py-1.5 text-xs font-semibold text-brand transition-colors hover:border-brand"
+                    >
+                      <span>{t.publications.viewDoi}</span>
+                      <span class="visually-hidden"> — {p.title}</span>
+                      <ExternalLink class="h-3.5 w-3.5" aria-hidden="true" />
+                    </a>
+                  )}
+
+                  <span class="copy-wrap">
+                    <button
+                      type="button"
+                      class="copy-button inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface-subtle/60 px-3 py-1.5 text-xs font-semibold text-ink transition-colors hover:border-lab-red hover:text-lab-red"
+                      command="--copy"
+                      commandfor={bibId}
+                    >
+                      <span class="icon-copy inline-flex items-center" aria-hidden="true">
+                        <Copy class="h-3.5 w-3.5" />
+                      </span>
+                      <span class="icon-check inline-flex items-center text-brand-accent" aria-hidden="true">
+                        <Check class="h-3.5 w-3.5" />
+                      </span>
+                      <span>{t.publications.copyBibtex}</span>
+                      <span class="visually-hidden"> — {p.title}</span>
+                    </button>
+                    <span class="copy-tip" role="status"></span>
+                  </span>
+
+                  <pre id={bibId} hidden>{p.bibtex}</pre>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    ))}
+  </div>
+</section>
+
+<script>
+  // 1. Lightweight client-side filters
+  const searchInput = document.getElementById('pub-search') as HTMLInputElement | null;
+  const yearSelect = document.getElementById('pub-year') as HTMLSelectElement | null;
+  const typeSelect = document.getElementById('pub-type') as HTMLSelectElement | null;
+  const memberSelect = document.getElementById('pub-member') as HTMLSelectElement | null;
+  const clearBtn = document.getElementById('pub-clear') as HTMLButtonElement | null;
+  const countEl = document.getElementById('pub-count');
+  const emptyEl = document.getElementById('pub-empty');
+  const yearGroups = document.querySelectorAll<HTMLElement>('.pub-year-group');
+
+  function applyPublicationFilters() {
+    const query = (searchInput?.value ?? '').trim().toLowerCase();
+    const year = yearSelect?.value ?? '';
+    const type = typeSelect?.value ?? '';
+    const member = memberSelect?.value ?? '';
+
+    let totalShown = 0;
+
+    yearGroups.forEach((group) => {
+      const items = group.querySelectorAll<HTMLLIElement>('.pub-item');
+      let groupShown = 0;
+
+      items.forEach((item) => {
+        const matchesYear = !year || item.dataset.year === year;
+        const matchesType = !type || item.dataset.type === type;
+        const memberList = (item.dataset.members ?? '').split(',');
+        const matchesMember = !member || memberList.includes(member);
+        const matchesQuery = !query || (item.dataset.search ?? '').includes(query);
+
+        const visible = matchesYear && matchesType && matchesMember && matchesQuery;
+        item.hidden = !visible;
+        if (visible) {
+          groupShown += 1;
+          totalShown += 1;
+        }
+      });
+
+      group.hidden = groupShown === 0;
+      const badge = group.querySelector<HTMLElement>('.pub-year-badge');
+      if (badge) badge.textContent = String(groupShown);
+    });
+
+    if (emptyEl) {
+      emptyEl.hidden = totalShown > 0;
+    }
+
+    if (countEl) {
+      const tpl = countEl.dataset.template ?? '{shown} / {total}';
+      const total = countEl.dataset.total ?? String(totalShown);
+      countEl.textContent = tpl
+        .replace('{shown}', String(totalShown))
+        .replace('{total}', total);
+    }
+  }
+
+  searchInput?.addEventListener('input', applyPublicationFilters);
+  yearSelect?.addEventListener('change', applyPublicationFilters);
+  typeSelect?.addEventListener('change', applyPublicationFilters);
+  memberSelect?.addEventListener('change', applyPublicationFilters);
+
+  clearBtn?.addEventListener('click', () => {
+    if (searchInput) searchInput.value = '';
+    if (yearSelect) yearSelect.value = '';
+    if (typeSelect) typeSelect.value = '';
+    if (memberSelect) memberSelect.value = '';
+    applyPublicationFilters();
+    searchInput?.focus();
+  });
+
+  // 2. Copy BibTeX using Invoker Commands + progressive-enhancement click fallback
+  const rootEl = document.getElementById('publications-root');
+  const copiedLabel = rootEl?.dataset.copiedText ?? 'Copied!';
+  const failedLabel = rootEl?.dataset.failedText ?? 'Copy failed';
+  const timers = new WeakMap<HTMLElement, number>();
+  let lastMessage = '';
+
+  function report(button: HTMLElement, ok: boolean) {
+    const tip = button.nextElementSibling as HTMLElement | null;
+    const prevTimer = timers.get(button);
+    if (prevTimer) window.clearTimeout(prevTimer);
+
+    button.removeAttribute('data-copied');
+    button.removeAttribute('data-failed');
+
+    let message = ok ? copiedLabel : failedLabel;
+    if (message === lastMessage) message += '\u00A0';
+    lastMessage = message;
+
+    if (tip) tip.textContent = '';
+    void button.offsetWidth;
+    button.setAttribute(ok ? 'data-copied' : 'data-failed', '');
+
+    requestAnimationFrame(() => {
+      if (tip) tip.textContent = message;
+    });
+
+    timers.set(
+      button,
+      window.setTimeout(() => {
+        button.removeAttribute('data-copied');
+        button.removeAttribute('data-failed');
+        if (tip) tip.textContent = '';
+      }, 2200)
+    );
+  }
+
+  async function copyFromTarget(button: HTMLElement, target: HTMLElement) {
+    const text = target.matches('input, textarea')
+      ? (target as HTMLInputElement | HTMLTextAreaElement).value
+      : (target.innerText || target.textContent || '').trim();
+    if (!text) return;
+
+    try {
+      await navigator.clipboard.writeText(text);
+      report(button, true);
+    } catch {
+      report(button, false);
+    }
+  }
+
+  if ('CommandEvent' in window) {
+    document.addEventListener(
+      'command',
+      (event: Event) => {
+        const cmdEvent = event as Event & { command?: string; source?: HTMLElement };
+        if (cmdEvent.command === '--copy' && cmdEvent.source && cmdEvent.target instanceof HTMLElement) {
+          copyFromTarget(cmdEvent.source, cmdEvent.target);
+        }
+      },
+      true
+    );
+  } else {
+    document.addEventListener('click', (event: MouseEvent) => {
+      if (event.defaultPrevented) return;
+      const origin = event.target;
+      if (!(origin instanceof Element)) return;
+      const button = origin.closest<HTMLButtonElement>('button[command="--copy"]');
+      if (!button) return;
+      const targetId = button.getAttribute('commandfor');
+      if (!targetId) return;
+      const target = document.getElementById(targetId);
+      if (target) copyFromTarget(button, target);
+    });
+  }
+</script>

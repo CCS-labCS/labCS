@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProjectsView from '../components/ProjectsView.astro';
+import { getDictionary } from '../i18n/utils';
+
+const locale = 'pt';
+const t = getDictionary(locale);
+---
+
+<BaseLayout
+  locale={locale}
+  currentPage="projects"
+  title={t.projects.pageTitle}
+  description={t.projects.metaDescription}
+>
+  <ProjectsView locale={locale} />
+</BaseLayout>

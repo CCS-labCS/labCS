@@ -1,0 +1,406 @@
+@import "tailwindcss";
+
+@theme {
+  /* Institutional UnB + labCS Semantic Palette */
+  --color-unb-blue: #003A7A;
+  --color-unb-blue-deep: #003366;
+  --color-unb-blue-bright: #1D6FD8;
+  --color-unb-green: #00822E;
+  --color-unb-green-deep: #006633;
+  --color-unb-green-bright: #16A34A;
+  --color-lab-red: #E11D48;
+  --color-lab-red-hover: #BE123C;
+  --color-lab-red-soft: #FB7185;
+  --color-surface-dark: #0A0F1C;
+  --color-surface-card-dark: #111827;
+
+  /* Adaptive semantic surface & typography tokens */
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-subtle: var(--bg-surface-subtle);
+  --color-surface-elevated: var(--bg-surface-elevated);
+  --color-ink: var(--text-primary);
+  --color-ink-muted: var(--text-secondary);
+  --color-ink-subtle: var(--text-tertiary);
+  --color-line: var(--border-subtle);
+  --color-line-strong: var(--border-strong);
+  --color-brand: var(--brand-primary);
+  --color-brand-accent: var(--brand-green);
+
+  --font-sans: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* ============================================================================
+   Root Color Scheme & Theme Tokens (Modern Web Guidance: dark-mode & toggle)
+   ============================================================================ */
+:root {
+  color-scheme: light dark;
+
+  /* Raw light & dark palette tokens */
+  --bg-canvas-light: #F8FAFC;
+  --bg-canvas-dark: #0A0F1C;
+  --bg-surface-light: #FFFFFF;
+  --bg-surface-dark: #111827;
+  --bg-surface-subtle-light: #F1F5F9;
+  --bg-surface-subtle-dark: #172033;
+  --bg-surface-elevated-light: #FFFFFF;
+  --bg-surface-elevated-dark: #1E293B;
+
+  --text-primary-light: #0F172A;
+  --text-primary-dark: #F1F5F9;
+  --text-secondary-light: #334155;
+  --text-secondary-dark: #CBD5E1;
+  --text-tertiary-light: #475569;
+  --text-tertiary-dark: #94A3B8;
+
+  --border-subtle-light: #E2E8F0;
+  --border-subtle-dark: #1E293B;
+  --border-strong-light: #CBD5E1;
+  --border-strong-dark: #334155;
+
+  --brand-primary-light: #003A7A;
+  --brand-primary-dark: #60A5FA;
+  --brand-green-light: #006633;
+  --brand-green-dark: #4ADE80;
+  --accent-red-light: #E11D48;
+  --accent-red-dark: #FB7185;
+
+  --scrollbar-track-light: #F1F5F9;
+  --scrollbar-track-dark: #0F172A;
+  --scrollbar-thumb-light: #64748B;
+  --scrollbar-thumb-dark: #475569;
+
+  /* Fallback assignments for browsers without light-dark() */
+  --bg-canvas: var(--bg-canvas-light);
+  --bg-surface: var(--bg-surface-light);
+  --bg-surface-subtle: var(--bg-surface-subtle-light);
+  --bg-surface-elevated: var(--bg-surface-elevated-light);
+  --text-primary: var(--text-primary-light);
+  --text-secondary: var(--text-secondary-light);
+  --text-tertiary: var(--text-tertiary-light);
+  --border-subtle: var(--border-subtle-light);
+  --border-strong: var(--border-strong-light);
+  --brand-primary: var(--brand-primary-light);
+  --brand-green: var(--brand-green-light);
+  --accent-red: var(--accent-red-light);
+  --scrollbar-track: var(--scrollbar-track-light);
+  --scrollbar-thumb: var(--scrollbar-thumb-light);
+
+  @media (prefers-color-scheme: dark) {
+    --bg-canvas: var(--bg-canvas-dark);
+    --bg-surface: var(--bg-surface-dark);
+    --bg-surface-subtle: var(--bg-surface-subtle-dark);
+    --bg-surface-elevated: var(--bg-surface-elevated-dark);
+    --text-primary: var(--text-primary-dark);
+    --text-secondary: var(--text-secondary-dark);
+    --text-tertiary: var(--text-tertiary-dark);
+    --border-subtle: var(--border-subtle-dark);
+    --border-strong: var(--border-strong-dark);
+    --brand-primary: var(--brand-primary-dark);
+    --brand-green: var(--brand-green-dark);
+    --accent-red: var(--accent-red-dark);
+    --scrollbar-track: var(--scrollbar-track-dark);
+    --scrollbar-thumb: var(--scrollbar-thumb-dark);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --bg-canvas: light-dark(var(--bg-canvas-light), var(--bg-canvas-dark));
+    --bg-surface: light-dark(var(--bg-surface-light), var(--bg-surface-dark));
+    --bg-surface-subtle: light-dark(var(--bg-surface-subtle-light), var(--bg-surface-subtle-dark));
+    --bg-surface-elevated: light-dark(var(--bg-surface-elevated-light), var(--bg-surface-elevated-dark));
+    --text-primary: light-dark(var(--text-primary-light), var(--text-primary-dark));
+    --text-secondary: light-dark(var(--text-secondary-light), var(--text-secondary-dark));
+    --text-tertiary: light-dark(var(--text-tertiary-light), var(--text-tertiary-dark));
+    --border-subtle: light-dark(var(--border-subtle-light), var(--border-subtle-dark));
+    --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+    --brand-primary: light-dark(var(--brand-primary-light), var(--brand-primary-dark));
+    --brand-green: light-dark(var(--brand-green-light), var(--brand-green-dark));
+    --accent-red: light-dark(var(--accent-red-light), var(--accent-red-dark));
+    --scrollbar-track: light-dark(var(--scrollbar-track-light), var(--scrollbar-track-dark));
+    --scrollbar-thumb: light-dark(var(--scrollbar-thumb-light), var(--scrollbar-thumb-dark));
+  }
+
+  /* Reflect manual <meta name="color-scheme"> override back to CSS color-scheme */
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  accent-color: var(--accent-red);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+/* Non-color theme toggle option branching (icon + sr-only label hidden with display:none) */
+.theme-toggle .toggle-to-light {
+  display: none;
+}
+.theme-toggle .toggle-to-dark {
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-toggle .toggle-to-light {
+    display: inline-flex;
+    align-items: center;
+  }
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-toggle .toggle-to-dark {
+    display: none;
+  }
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle .toggle-to-light {
+  display: inline-flex;
+  align-items: center;
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle .toggle-to-dark {
+  display: none;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) .theme-toggle .toggle-to-light {
+  display: none;
+}
+:root:has(> head > meta[name="color-scheme"][content="light"]) .theme-toggle .toggle-to-dark {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* ============================================================================
+   Base Document Styles & Accessibility Utilities
+   ============================================================================ */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  min-block-size: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+/* Accessible high-contrast focus indicator */
+:where(a:any-link, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--accent-red);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Visually hidden utility (accessible to screen readers; reveals on focus for skip link) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link:focus-visible {
+  position: fixed;
+  inset-block-start: 0.75rem;
+  inset-inline-start: 0.75rem;
+  z-index: 100;
+  padding: 0.625rem 1rem;
+  background-color: #003A7A;
+  color: #FFFFFF;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 25px rgb(0 0 0 / 0.25);
+}
+
+/* ============================================================================
+   Responsive Site Navbar (Popover when narrow, inline when .is-wide fits)
+   ============================================================================ */
+.site-header .header-inner > * {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.site-header.is-measuring *,
+.site-header.is-measuring *::before,
+.site-header.is-measuring *::after {
+  transition: none !important;
+}
+
+.site-header .menu-button {
+  anchor-name: --menu-button;
+}
+
+.site-menu {
+  position: fixed;
+  inset: auto;
+  inset-block-start: 4.5rem;
+  inset-block-start: anchor(--menu-button bottom);
+  inset-inline-end: 1rem;
+  inline-size: min(84dvw, 20rem);
+  max-inline-size: calc(100dvw - 2rem);
+  block-size: fit-content;
+  max-block-size: calc(100dvh - 6rem);
+  margin-block-start: 0.5rem;
+  overflow: auto;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  padding: 0.75rem;
+  box-shadow: 0 20px 45px rgb(0 0 0 / 0.25);
+}
+
+@supports not selector(:popover-open) {
+  .site-menu[popover]:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+.site-menu[popover]:is(:popover-open, .\:popover-open) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.site-menu .nav-link {
+  color: var(--text-primary);
+}
+
+.site-header.is-wide .menu-button {
+  display: none;
+}
+
+.site-header.is-wide .site-menu {
+  position: static;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.25rem;
+  inline-size: auto;
+  max-inline-size: none;
+  block-size: auto;
+  max-block-size: none;
+  overflow: visible;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+}
+
+.site-header.is-wide .site-menu .nav-link {
+  color: rgb(255 255 255 / 0.9);
+}
+
+.site-header.is-wide .site-menu .nav-link:hover {
+  color: #ffffff;
+  background-color: rgb(255 255 255 / 0.12);
+}
+
+.site-header.is-wide .site-menu .nav-link[aria-current="page"] {
+  color: #ffffff;
+  background-color: rgb(255 255 255 / 0.14);
+}
+
+.site-header.is-wide .site-menu::backdrop {
+  display: none;
+}
+
+/* Current page link styling (never color alone — underline + bold) */
+.nav-link[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #FB7185;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+@media (forced-colors: active) {
+  .nav-link[aria-current="page"] {
+    text-decoration-color: Highlight;
+    outline: 2px solid Highlight;
+  }
+  .site-menu {
+    border: 2px solid CanvasText;
+  }
+}
+
+/* ============================================================================
+   Copy BibTeX Button & Status Tip (Modern Web Guidance: copy-button)
+   ============================================================================ */
+.copy-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.copy-button {
+  min-inline-size: 24px;
+  min-block-size: 32px;
+}
+
+.copy-button .icon-check {
+  display: none;
+}
+
+.copy-button[data-copied] .icon-copy {
+  display: none;
+}
+
+.copy-button[data-copied] .icon-check {
+  display: inline-flex;
+}
+
+.copy-tip {
+  font-size: 0.75rem;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.copy-button[data-copied] + .copy-tip {
+  opacity: 1;
+  color: var(--brand-green);
+}
+
+.copy-button[data-failed] + .copy-tip {
+  opacity: 1;
+  color: var(--accent-red);
+}
+
+/* Subtle cyber grid pattern for hero */
+.cyber-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+}

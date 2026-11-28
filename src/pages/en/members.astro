@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import MembersView from '../../components/MembersView.astro';
+import { getDictionary } from '../../i18n/utils';
+
+const locale = 'en';
+const t = getDictionary(locale);
+---
+
+<BaseLayout
+  locale={locale}
+  currentPage="members"
+  title={t.members.pageTitle}
+  description={t.members.metaDescription}
+>
+  <MembersView locale={locale} />
+</BaseLayout>

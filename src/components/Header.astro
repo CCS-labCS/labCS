@@ -1,0 +1,249 @@
+---
+import { Menu, Moon, Sun, Globe } from '@lucide/astro';
+import {
+  getDictionary,
+  getLocalizedPath,
+  withBase,
+  type Locale,
+  type PageKey,
+} from '../i18n/utils';
+
+interface Props {
+  locale: Locale;
+  currentPage: PageKey;
+}
+
+const { locale, currentPage } = Astro.props;
+const t = getDictionary(locale);
+
+const navItems: { key: PageKey; label: string; href: string }[] = [
+  { key: 'home', label: t.nav.home, href: getLocalizedPath(locale, 'home') },
+  { key: 'members', label: t.nav.members, href: getLocalizedPath(locale, 'members') },
+  { key: 'projects', label: t.nav.projects, href: getLocalizedPath(locale, 'projects') },
+  { key: 'publications', label: t.nav.publications, href: getLocalizedPath(locale, 'publications') },
+];
+
+const ptHref = getLocalizedPath('pt', currentPage);
+const enHref = getLocalizedPath('en', currentPage);
+---
+
+<header class="site-header sticky top-0 z-40 border-b border-white/15 bg-unb-blue text-white shadow-sm">
+  <a href="#main-content" class="skip-link visually-hidden">
+    {t.nav.skipToContent}
+  </a>
+
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="header-inner flex h-16 items-center justify-between gap-4">
+      <a
+        href={getLocalizedPath(locale, 'home')}
+        class="group flex items-center gap-3 rounded-md py-1 text-white no-underline"
+      >
+        <img
+          src={withBase('favicon.svg')}
+          alt=""
+          width="36"
+          height="36"
+          aria-hidden="true"
+          class="h-9 w-9 shrink-0 rounded-lg shadow-sm ring-1 ring-white/20 transition-transform group-hover:scale-105"
+        />
+        <span class="flex flex-col leading-tight">
+          <span class="font-mono text-base font-bold tracking-tight text-white">
+            lab<span class="text-lab-red-soft">CS</span>
+            <span class="ml-1.5 hidden text-xs font-medium text-white/75 sm:inline">· CIC/UnB</span>
+          </span>
+          <span class="hidden text-[11px] font-medium tracking-wide text-white/80 md:block">
+            {t.siteFullName}
+          </span>
+        </span>
+      </a>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <nav class="site-nav flex items-center" aria-label={t.nav.label}>
+          <button
+            class="menu-button inline-flex min-h-10 min-w-10 items-center gap-2 rounded-lg border border-white/25 bg-white/10 px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-white/20"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <Menu class="h-4 w-4" aria-hidden="true" />
+            <span>{t.nav.menu}</span>
+          </button>
+
+          <ul id="site-menu" class="site-menu list-none" popover="auto">
+            {navItems.map((item) => (
+              <li>
+                <a
+                  href={item.href}
+                  aria-current={currentPage === item.key ? 'page' : undefined}
+                  class="nav-link block rounded-lg px-3.5 py-2 text-sm font-medium transition-colors"
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <div
+          class="inline-flex items-center rounded-lg border border-white/20 bg-unb-blue-deep/80 p-0.5 text-xs font-semibold"
+          role="group"
+          aria-label={t.nav.languageLabel}
+        >
+          <Globe class="ml-1.5 mr-1 hidden h-3.5 w-3.5 text-white/70 sm:inline" aria-hidden="true" />
+          <a
+            href={ptHref}
+            hreflang="pt-BR"
+            aria-current={locale === 'pt' ? 'true' : undefined}
+            class:list={[
+              'rounded-md px-2 py-1.5 transition-colors',
+              locale === 'pt'
+                ? 'bg-lab-red text-white shadow-xs'
+                : 'text-white/80 hover:bg-white/10 hover:text-white',
+            ]}
+          >
+            PT
+          </a>
+          <a
+            href={enHref}
+            hreflang="en"
+            aria-current={locale === 'en' ? 'true' : undefined}
+            class:list={[
+              'rounded-md px-2 py-1.5 transition-colors',
+              locale === 'en'
+                ? 'bg-lab-red text-white shadow-xs'
+                : 'text-white/80 hover:bg-white/10 hover:text-white',
+            ]}
+          >
+            EN
+          </a>
+        </div>
+
+        <button
+          type="button"
+          id="theme-toggle-btn"
+          class="theme-toggle inline-flex min-h-10 min-w-10 items-center justify-center rounded-lg border border-white/20 bg-white/10 p-2 text-white transition-colors hover:bg-white/20"
+        >
+          <span class="toggle-to-dark">
+            <Moon class="h-4 w-4" aria-hidden="true" />
+            <span class="visually-hidden">{t.nav.switchToDark}</span>
+          </span>
+          <span class="toggle-to-light">
+            <Sun class="h-4 w-4" aria-hidden="true" />
+            <span class="visually-hidden">{t.nav.switchToLight}</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  // 1. Progressive enhancement polyfill for Popover API (only when native support is missing)
+  if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
+    const script = document.createElement('script');
+    script.src = 'https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js';
+    script.defer = true;
+    document.head.append(script);
+  }
+
+  // 2. Responsive single-tree navigation measurement (no hard-coded breakpoint)
+  const header = document.querySelector<HTMLElement>('.site-header');
+  const inner = header?.querySelector<HTMLElement>('.header-inner');
+  const menu = document.getElementById('site-menu');
+
+  if (header && inner && menu) {
+    let lastHeaderWidth = 0;
+
+    const updateNavLayout = (force = false) => {
+      const currentWidth = header.clientWidth;
+      const isWide = header.classList.contains('is-wide');
+
+      // While collapsed, only remeasure if the header grew (or on forced initial run)
+      if (!force && !isWide && currentWidth <= lastHeaderWidth) {
+        return;
+      }
+      lastHeaderWidth = currentWidth;
+
+      const wasOpen =
+        menu.hasAttribute('popover') &&
+        (menu.matches(':popover-open') || menu.classList.contains(':popover-open'));
+
+      header.classList.add('is-measuring');
+      header.classList.add('is-wide');
+      menu.removeAttribute('popover');
+
+      const fits = inner.scrollWidth <= inner.clientWidth + 1;
+
+      if (!fits) {
+        header.classList.remove('is-wide');
+        menu.setAttribute('popover', 'auto');
+        if (wasOpen && typeof menu.showPopover === 'function') {
+          try {
+            menu.showPopover();
+          } catch {}
+        }
+      }
+
+      requestAnimationFrame(() => {
+        header.classList.remove('is-measuring');
+      });
+    };
+
+    updateNavLayout(true);
+
+    const ro = new ResizeObserver(() => updateNavLayout(false));
+    ro.observe(header);
+    ro.observe(menu);
+
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => updateNavLayout(true));
+    }
+  }
+
+  // 3. Two-state dark mode toggle with system-default reversion & cross-tab sync
+  const toggleBtn = document.getElementById('theme-toggle-btn');
+  const colorSchemeMeta = document.querySelector<HTMLMetaElement>('meta[name="color-scheme"]');
+  const darkMql = window.matchMedia('(prefers-color-scheme: dark)');
+
+  function getStoredScheme(): 'light' | 'dark' | null {
+    try {
+      const value = localStorage.getItem('color-scheme');
+      return value === 'light' || value === 'dark' ? value : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function applySchemeMeta(scheme: 'light' | 'dark' | null) {
+    if (colorSchemeMeta) {
+      colorSchemeMeta.content = scheme ?? 'light dark';
+    }
+  }
+
+  toggleBtn?.addEventListener('click', () => {
+    const systemScheme: 'light' | 'dark' = darkMql.matches ? 'dark' : 'light';
+    const currentStored = getStoredScheme();
+    const currentRendered = currentStored ?? systemScheme;
+    const target: 'light' | 'dark' = currentRendered === 'dark' ? 'light' : 'dark';
+
+    if (target === systemScheme) {
+      try {
+        localStorage.removeItem('color-scheme');
+      } catch {}
+      applySchemeMeta(null);
+    } else {
+      try {
+        localStorage.setItem('color-scheme', target);
+      } catch {}
+      applySchemeMeta(target);
+    }
+  });
+
+  window.addEventListener('storage', (event) => {
+    if (event.key === 'color-scheme') {
+      const next = event.newValue === 'light' || event.newValue === 'dark' ? event.newValue : null;
+      applySchemeMeta(next);
+    }
+  });
+</script>

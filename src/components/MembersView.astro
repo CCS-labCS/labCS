@@ -1,0 +1,280 @@
+---
+import { getCollection } from 'astro:content';
+import {
+  ExternalLink,
+  GraduationCap,
+  Mail,
+  MapPin,
+  UserCheck,
+  Users,
+} from '@lucide/astro';
+import { getDictionary, withBase, type Locale } from '../i18n/utils';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+
+const [membersRaw, studentsRaw] = await Promise.all([
+  getCollection('members'),
+  getCollection('students'),
+]);
+
+const members = [...membersRaw].sort((a, b) => a.data.order - b.data.order);
+
+const levelOrder: Record<string, number> = {
+  phd: 1,
+  msc: 2,
+  specialization: 3,
+  ic: 4,
+  undergrad: 5,
+  extension: 6,
+};
+
+const activeStudents = studentsRaw
+  .filter((s) => s.data.status === 'active')
+  .sort(
+    (a, b) =>
+      (levelOrder[a.data.level] ?? 99) - (levelOrder[b.data.level] ?? 99) ||
+      a.data.name.localeCompare(b.data.name)
+  );
+
+const alumniStudents = studentsRaw
+  .filter((s) => s.data.status === 'alumni')
+  .sort(
+    (a, b) =>
+      (b.data.year ?? 0) - (a.data.year ?? 0) ||
+      (levelOrder[a.data.level] ?? 99) - (levelOrder[b.data.level] ?? 99) ||
+      a.data.name.localeCompare(b.data.name)
+  );
+
+const linkOrder = ['lattes', 'scholar', 'orcid', 'homepage', 'dblp', 'github', 'linkedin'] as const;
+---
+
+<!-- Page Banner -->
+<section class="relative overflow-hidden bg-gradient-to-r from-unb-blue-deep via-unb-blue to-[#002855] text-white">
+  <div class="cyber-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
+  <div class="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-lab-red-soft">
+      {t.members.eyebrow}
+    </p>
+    <h1 id="main-content" tabindex="-1" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl">
+      {t.members.title}
+    </h1>
+    <p class="mt-4 max-w-3xl text-base leading-relaxed text-white/85">
+      {t.members.subtitle}
+    </p>
+  </div>
+</section>
+
+<!-- Founding Faculty & Researchers -->
+<section class="mx-auto max-w-7xl px-4 pt-14 sm:px-6 lg:px-8">
+  <div class="flex items-center gap-3">
+    <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-unb-blue/10 text-brand">
+      <Users class="h-5 w-5" aria-hidden="true" />
+    </div>
+    <div>
+      <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+        {t.members.facultyTitle}
+      </h2>
+      <p class="mt-0.5 text-sm text-ink-muted">{t.members.facultySubtitle}</p>
+    </div>
+  </div>
+
+  <ul role="list" class="mt-8 grid gap-6 lg:grid-cols-2">
+    {members.map((member) => {
+      const m = member.data;
+      const availableLinks = linkOrder
+        .filter((k) => Boolean(m.links[k]))
+        .map((k) => ({ key: k, url: m.links[k]!, label: t.members.links[k] }));
+
+      return (
+        <li class="flex flex-col rounded-2xl border border-line bg-surface p-6 shadow-xs transition-shadow hover:shadow-md">
+          <div class="flex flex-col gap-5 sm:flex-row sm:items-start">
+            <div class="shrink-0">
+              {m.photo ? (
+                <img
+                  src={withBase(m.photo)}
+                  alt={m.name}
+                  width="96"
+                  height="96"
+                  loading="lazy"
+                  class="h-24 w-24 rounded-2xl border border-line object-cover object-top shadow-xs"
+                />
+              ) : (
+                <div
+                  class="flex h-24 w-24 items-center justify-center rounded-2xl bg-unb-blue font-mono text-2xl font-bold text-white"
+                  aria-hidden="true"
+                >
+                  {m.initials}
+                </div>
+              )}
+            </div>
+
+            <div class="min-w-0 flex-1">
+              <span class="inline-flex items-center rounded-full bg-unb-green/12 px-2.5 py-0.5 text-xs font-semibold text-brand-accent">
+                {m.role[locale]}
+              </span>
+              <h3 class="mt-2 text-xl font-bold leading-snug text-ink">
+                {m.displayTitle[locale]}
+              </h3>
+              <p class="mt-1 text-xs font-medium text-ink-subtle">
+                {m.degree[locale]}
+              </p>
+
+              {(m.email || m.room) && (
+                <div class="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-ink-muted">
+                  {m.email && (
+                    <a
+                      href={`mailto:${m.email}`}
+                      class="inline-flex items-center gap-1 font-mono text-brand hover:underline underline-offset-4"
+                    >
+                      <Mail class="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>{m.email}</span>
+                    </a>
+                  )}
+                  {m.room && (
+                    <span class="inline-flex items-center gap-1">
+                      <MapPin class="h-3.5 w-3.5 text-ink-subtle" aria-hidden="true" />
+                      <span>{m.room}</span>
+                    </span>
+                  )}
+                </div>
+              )}
+            </div>
+          </div>
+
+          <p class="mt-4 text-sm leading-relaxed text-ink-muted">
+            {m.bio[locale]}
+          </p>
+
+          <ul role="list" class="mt-4 flex flex-wrap gap-1.5">
+            {m.cyberAreas[locale].map((area) => (
+              <li class="rounded-md bg-surface-subtle px-2.5 py-1 text-xs font-medium text-ink-muted">
+                {area}
+              </li>
+            ))}
+          </ul>
+
+          {availableLinks.length > 0 && (
+            <div class="mt-5 flex flex-wrap gap-2 border-t border-line pt-4">
+              {availableLinks.map((link) => (
+                <a
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line bg-surface-subtle/60 px-3 py-1.5 text-xs font-semibold text-ink transition-colors hover:border-brand hover:text-brand"
+                >
+                  <span>{link.label}</span>
+                  <span class="visually-hidden"> — {m.name}</span>
+                  <ExternalLink class="h-3 w-3 opacity-70" aria-hidden="true" />
+                </a>
+              ))}
+            </div>
+          )}
+        </li>
+      );
+    })}
+  </ul>
+</section>
+
+<!-- Active Students -->
+<section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+  <div class="flex items-center gap-3">
+    <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-unb-green/12 text-brand-accent">
+      <UserCheck class="h-5 w-5" aria-hidden="true" />
+    </div>
+    <div>
+      <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+        {t.members.activeStudentsTitle}
+        <span class="ml-2 font-mono text-lg font-semibold text-brand-accent">
+          ({activeStudents.length})
+        </span>
+      </h2>
+      <p class="mt-0.5 text-sm text-ink-muted">{t.members.activeStudentsSubtitle}</p>
+    </div>
+  </div>
+
+  <ul role="list" class="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+    {activeStudents.map((student) => {
+      const s = student.data;
+      return (
+        <li class="flex flex-col justify-between rounded-xl border border-line border-t-2 border-t-unb-green bg-surface p-5 shadow-xs">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-unb-green/12 px-2.5 py-0.5 text-xs font-semibold text-brand-accent">
+                <span class="h-1.5 w-1.5 rounded-full bg-unb-green-bright" aria-hidden="true"></span>
+                {t.members.levels[s.level]}
+              </span>
+              {s.since && (
+                <span class="font-mono text-xs text-ink-subtle">
+                  {t.members.sinceLabel} {s.since}
+                </span>
+              )}
+            </div>
+            <h3 class="mt-3 text-base font-bold text-ink">{s.name}</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
+              {s.topic[locale]}
+            </p>
+          </div>
+          <div class="mt-4 border-t border-line pt-3 text-xs text-ink-subtle">
+            <span class="font-semibold text-ink-muted">{t.members.advisorLabel}:</span> {s.advisorName}
+            {s.institution && (
+              <span class="block mt-0.5">{s.institution}</span>
+            )}
+          </div>
+        </li>
+      );
+    })}
+  </ul>
+</section>
+
+<!-- Alumni / Graduates -->
+<section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+  <div class="flex items-center gap-3">
+    <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-lab-red/12 text-lab-red">
+      <GraduationCap class="h-5 w-5" aria-hidden="true" />
+    </div>
+    <div>
+      <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+        {t.members.alumniTitle}
+        <span class="ml-2 font-mono text-lg font-semibold text-ink-subtle">
+          ({alumniStudents.length})
+        </span>
+      </h2>
+      <p class="mt-0.5 text-sm text-ink-muted">{t.members.alumniSubtitle}</p>
+    </div>
+  </div>
+
+  <ul role="list" class="mt-8 grid gap-4 md:grid-cols-2">
+    {alumniStudents.map((student) => {
+      const s = student.data;
+      return (
+        <li class="flex flex-col justify-between rounded-xl border border-line bg-surface p-5 shadow-xs">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="rounded-md bg-unb-blue/10 px-2.5 py-0.5 text-xs font-semibold text-brand">
+                {t.members.levels[s.level]}
+              </span>
+              {s.year && (
+                <span class="font-mono text-xs font-semibold text-ink-subtle">
+                  {t.members.yearLabel}: {s.year}
+                </span>
+              )}
+            </div>
+            <h3 class="mt-2.5 text-base font-bold text-ink">{s.name}</h3>
+            <p class="mt-1 text-sm leading-relaxed text-ink-muted">
+              {s.topic[locale]}
+            </p>
+          </div>
+          <p class="mt-3.5 border-t border-line pt-3 text-xs text-ink-subtle">
+            <span class="font-semibold text-ink-muted">{t.members.advisorLabel}:</span> {s.advisorName}
+            {s.institution ? ` · ${s.institution}` : ''}
+          </p>
+        </li>
+      );
+    })}
+  </ul>
+</section>

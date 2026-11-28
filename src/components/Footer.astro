@@ -1,0 +1,139 @@
+---
+import { Mail, MapPin, Phone, ExternalLink } from '@lucide/astro';
+import { getDictionary, getLocalizedPath, withBase, type Locale, type PageKey } from '../i18n/utils';
+
+interface Props {
+  locale: Locale;
+  currentPage: PageKey;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+const year = new Date().getFullYear();
+
+const navLinks: { label: string; href: string }[] = [
+  { label: t.nav.home, href: getLocalizedPath(locale, 'home') },
+  { label: t.nav.members, href: getLocalizedPath(locale, 'members') },
+  { label: t.nav.projects, href: getLocalizedPath(locale, 'projects') },
+  { label: t.nav.publications, href: getLocalizedPath(locale, 'publications') },
+];
+---
+
+<footer class="mt-20 border-t border-white/10 bg-unb-blue-deep text-white">
+  <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+      <div class="space-y-4 lg:col-span-1">
+        <div class="flex items-center gap-3">
+          <img
+            src={withBase('favicon.svg')}
+            alt=""
+            width="40"
+            height="40"
+            aria-hidden="true"
+            class="h-10 w-10 rounded-lg ring-1 ring-white/20"
+          />
+          <div>
+            <p class="font-mono text-lg font-bold tracking-tight text-white">
+              lab<span class="text-lab-red-soft">CS</span>
+            </p>
+            <p class="text-xs text-white/80">{t.siteFullName}</p>
+          </div>
+        </div>
+        <p class="text-sm leading-relaxed text-white/80">
+          {t.department}<br />
+          {t.institute}<br />
+          {t.university}
+        </p>
+        <div class="flex items-center gap-2 pt-1">
+          <span class="inline-block h-2 w-6 rounded-full bg-unb-blue-bright" aria-hidden="true"></span>
+          <span class="inline-block h-2 w-6 rounded-full bg-unb-green-bright" aria-hidden="true"></span>
+          <span class="inline-block h-2 w-6 rounded-full bg-lab-red" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-sm font-semibold uppercase tracking-wider text-white/90">
+          {t.footer.navigationTitle}
+        </h2>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          {navLinks.map((link) => (
+            <li>
+              <a
+                href={link.href}
+                class="text-white/80 transition-colors hover:text-white hover:underline underline-offset-4"
+              >
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-sm font-semibold uppercase tracking-wider text-white/90">
+          {t.footer.institutionalTitle}
+        </h2>
+        <div class="mt-4 space-y-3 text-sm text-white/80">
+          <p class="flex items-start gap-2.5">
+            <MapPin class="mt-0.5 h-4 w-4 shrink-0 text-unb-green-bright" aria-hidden="true" />
+            <span>
+              Campus Universitário Darcy Ribeiro, Prédio CIC/EST<br />
+              Asa Norte, Brasília – DF, Brasil<br />
+              CEP 70910-900 · Caixa Postal 4466
+            </span>
+          </p>
+          <p>
+            <a
+              href="https://cic.unb.br/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 font-medium text-white/90 underline decoration-white/40 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
+            >
+              <span>cic.unb.br</span>
+              <ExternalLink class="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-sm font-semibold uppercase tracking-wider text-white/90">
+          {t.footer.contactTitle}
+        </h2>
+        <ul class="mt-4 space-y-3 text-sm text-white/80">
+          <li class="flex items-start gap-2.5">
+            <Mail class="mt-0.5 h-4 w-4 shrink-0 text-lab-red-soft" aria-hidden="true" />
+            <div>
+              <a
+                href="mailto:cic@unb.br"
+                class="font-medium text-white hover:underline underline-offset-4"
+              >
+                cic@unb.br
+              </a>
+              <p class="mt-0.5 text-xs text-white/70">
+                Prof. Dr. Marcelo A. Marotta ·{' '}
+                <a
+                  href="mailto:marcelo.marotta@unb.br"
+                  class="text-white/85 underline decoration-white/30 underline-offset-2 hover:text-white"
+                >
+                  marcelo.marotta@unb.br
+                </a>
+              </p>
+            </div>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <Phone class="h-4 w-4 shrink-0 text-unb-green-bright" aria-hidden="true" />
+            <a href="tel:+556131073661" class="text-white/85 hover:text-white hover:underline underline-offset-4">
+              +55 (61) 3107-3661
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-10 flex flex-col items-start justify-between gap-3 border-t border-white/15 pt-6 text-xs text-white/70 sm:flex-row sm:items-center">
+      <p>© {year} {t.footer.affiliation}</p>
+      <p>{t.footer.rights}</p>
+    </div>
+  </div>
+</footer>

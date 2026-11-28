@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PublicationsView from '../../components/PublicationsView.astro';
+import { getDictionary } from '../../i18n/utils';
+
+const locale = 'en';
+const t = getDictionary(locale);
+---
+
+<BaseLayout
+  locale={locale}
+  currentPage="publications"
+  title={t.publications.pageTitle}
+  description={t.publications.metaDescription}
+>
+  <PublicationsView locale={locale} />
+</BaseLayout>

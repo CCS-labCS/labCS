@@ -1,0 +1,436 @@
+[
+  {
+    "id": "jefferson-abreu",
+    "name": "Jefferson Viana Fonseca Abreu",
+    "status": "active",
+    "level": "phd",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Arquitetura de Security Operations Center (SOC) de 4ª Geração para Open Radio Access Networks (O-RAN)",
+      "en": "Towards a 4th-Generation Security Operations Center (SOC) for Open Radio Access Networks (O-RAN)"
+    },
+    "since": 2025,
+    "institution": "PPGI / UnB"
+  },
+  {
+    "id": "joao-victor-soc",
+    "name": "João Victor",
+    "status": "active",
+    "level": "msc",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Gestão de Riscos e Forense Digital no contexto de SOC-O-RAN",
+      "en": "Risk Management and Digital Forensics for SOC-O-RAN"
+    },
+    "since": 2025,
+    "institution": "CIC / UnB"
+  },
+  {
+    "id": "nathalia-assis",
+    "name": "Nathalia Pimentel de Assis",
+    "status": "active",
+    "level": "msc",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Infraestrutura Segura e Operações em Centros de Operações de Segurança para O-RAN",
+      "en": "Secure Infrastructure and Operations for O-RAN Security Operations Centers"
+    },
+    "since": 2025,
+    "institution": "CIC / UnB"
+  },
+  {
+    "id": "erasmo-lima",
+    "name": "Erasmo Ribeiro de Lima",
+    "status": "active",
+    "level": "msc",
+    "advisorId": "marcos-caetano",
+    "advisorName": "Marcos Fagundes Caetano",
+    "topic": {
+      "pt": "Avaliação de Performance de Plataforma para Detecção de Tráfego Anômalo em Rede",
+      "en": "Performance Evaluation of a Platform for Anomalous Network Traffic Detection"
+    },
+    "since": 2019,
+    "institution": "PPCA / UnB"
+  },
+  {
+    "id": "joao-batista-fonseca",
+    "name": "João Batista Rodrigues Fonseca",
+    "status": "active",
+    "level": "msc",
+    "advisorId": "marcos-caetano",
+    "advisorName": "Marcos Fagundes Caetano",
+    "topic": {
+      "pt": "Previsão de Irregularidades e Detecção de Riscos em Pregões Públicos a Partir de Indícios Fracos",
+      "en": "Predicting Irregularities and Risks in Public Procurement Auctions from Weak Signals"
+    },
+    "since": 2023,
+    "institution": "PPCA / UnB"
+  },
+  {
+    "id": "ithalo-medeiros",
+    "name": "Íthalo Medeiros",
+    "status": "active",
+    "level": "ic",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Simulação de O-RAN e Aplicações Inteligentes para Segurança (SOC-O-RAN)",
+      "en": "O-RAN Simulation and Intelligent Security Applications (SOC-O-RAN)"
+    },
+    "since": 2025,
+    "institution": "CIC / UnB"
+  },
+  {
+    "id": "walysson-matheus",
+    "name": "Walysson Matheus",
+    "status": "active",
+    "level": "ic",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Simulação de O-RAN e Aplicações Inteligentes para Segurança (SOC-O-RAN)",
+      "en": "O-RAN Simulation and Intelligent Security Applications (SOC-O-RAN)"
+    },
+    "since": 2025,
+    "institution": "CIC / UnB"
+  },
+  {
+    "id": "felipe-avelar",
+    "name": "Felipe Avelar",
+    "status": "active",
+    "level": "ic",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Gestão de Riscos e Forense em Redes O-RAN (SOC-O-RAN)",
+      "en": "Risk Management and Forensics in O-RAN Networks (SOC-O-RAN)"
+    },
+    "since": 2025,
+    "institution": "CIC / UnB"
+  },
+  {
+    "id": "pedro-augusto",
+    "name": "Pedro Augusto",
+    "status": "active",
+    "level": "ic",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Gestão de Vulnerabilidades e Simulação de Ataques em O-RAN (SOC-O-RAN)",
+      "en": "Vulnerability Management and Attack Simulation in O-RAN (SOC-O-RAN)"
+    },
+    "since": 2025,
+    "institution": "CIC / UnB"
+  },
+  {
+    "id": "gabriel-lucas",
+    "name": "Gabriel Lucas",
+    "status": "active",
+    "level": "ic",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Gestão de Vulnerabilidades e Simulação de Ataques em O-RAN (SOC-O-RAN)",
+      "en": "Vulnerability Management and Attack Simulation in O-RAN (SOC-O-RAN)"
+    },
+    "since": 2025,
+    "institution": "CIC / UnB"
+  },
+  {
+    "id": "matheus-alves",
+    "name": "Matheus Alves",
+    "status": "active",
+    "level": "ic",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Gestão de Vulnerabilidades e Simulação de Ataques em O-RAN (SOC-O-RAN)",
+      "en": "Vulnerability Management and Attack Simulation in O-RAN (SOC-O-RAN)"
+    },
+    "since": 2025,
+    "institution": "CIC / UnB"
+  },
+  {
+    "id": "gabriel-segatto",
+    "name": "Gabriel Juliani Segatto",
+    "status": "active",
+    "level": "extension",
+    "advisorId": "roberto-rodrigues-filho",
+    "advisorName": "Roberto Rodrigues-Filho",
+    "topic": {
+      "pt": "UFSC OFFSEC — Segurança Ofensiva na Prática e Competições Capture the Flag (CTF)",
+      "en": "UFSC OFFSEC — Hands-On Offensive Security and Capture the Flag (CTF) Competitions"
+    },
+    "since": 2025,
+    "institution": "UFSC"
+  },
+  {
+    "id": "andrey-rincon",
+    "name": "Ândrey Galvão Mendes Rincon",
+    "status": "alumni",
+    "level": "undergrad",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Detecção de botnets utilizando aprendizado federado com o classificador baseado no fluxo de energia",
+      "en": "Botnet detection using federated learning with the Energy-based Flow Classifier"
+    },
+    "year": 2025,
+    "institution": "UnB"
+  },
+  {
+    "id": "joao-victor-pinheiro",
+    "name": "João Victor Pinheiro de Souza",
+    "status": "alumni",
+    "level": "undergrad",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Detecção de botnets utilizando aprendizado federado com o classificador baseado no fluxo de energia",
+      "en": "Botnet detection using federated learning with the Energy-based Flow Classifier"
+    },
+    "year": 2025,
+    "institution": "UnB"
+  },
+  {
+    "id": "diego-sombra",
+    "name": "Diego Costa Sombra",
+    "status": "alumni",
+    "level": "msc",
+    "advisorId": "edison-ishikawa",
+    "advisorName": "Edison Ishikawa",
+    "topic": {
+      "pt": "Modelo de Apoio à Decisão para Auditoria de Código Fonte: Um Estudo de Caso",
+      "en": "Decision Support Model for Source Code Auditing: A Case Study"
+    },
+    "year": 2024,
+    "institution": "PPCA / UnB"
+  },
+  {
+    "id": "marcelo-postiglione",
+    "name": "Marcelo Aiache Postiglione",
+    "status": "alumni",
+    "level": "undergrad",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Arquitetura de Rede Baseada em Intenções para Análise e Ajuste do Comportamento da Infraestrutura, Integrada a Sistemas de Detecção de Intrusão",
+      "en": "Intent-Based Network Architecture for Infrastructure Behavior Analysis and Adjustment Integrated with Intrusion Detection Systems"
+    },
+    "year": 2024,
+    "institution": "UnB"
+  },
+  {
+    "id": "caroline-pinto",
+    "name": "Caroline Ferreira Pinto",
+    "status": "alumni",
+    "level": "undergrad",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Um estudo sobre algoritmos para redução de características no contexto de ataques baseados em botnets",
+      "en": "A study on feature reduction algorithms in the context of botnet-based attacks"
+    },
+    "year": 2023,
+    "institution": "UnB"
+  },
+  {
+    "id": "gustavo-carvalho",
+    "name": "Gustavo Macedo de Carvalho",
+    "status": "alumni",
+    "level": "undergrad",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Um estudo sobre algoritmos para redução de características no contexto de ataques baseados em botnets",
+      "en": "A study on feature reduction algorithms in the context of botnet-based attacks"
+    },
+    "year": 2023,
+    "institution": "UnB"
+  },
+  {
+    "id": "alexandre-kaihara",
+    "name": "Alexandre Mitsuru Kaihara",
+    "status": "alumni",
+    "level": "undergrad",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "LST: Testbed Emulado Baseado em Contêineres para Redes SDN Seguras",
+      "en": "LST: Container-Based Emulated Testbed for Secure SDN Networks"
+    },
+    "year": 2022,
+    "institution": "UnB"
+  },
+  {
+    "id": "george-pontes",
+    "name": "George Geonardo de Pontes da Silva",
+    "status": "alumni",
+    "level": "undergrad",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Visualização de dados geoespaciais: Uma solução para a visualização de anomalias em redes móveis",
+      "en": "Geospatial data visualization: A solution for anomaly visualization in mobile networks"
+    },
+    "year": 2022,
+    "institution": "UnB"
+  },
+  {
+    "id": "marcos-santos-neto",
+    "name": "Marcos José dos Santos Neto",
+    "status": "alumni",
+    "level": "msc",
+    "advisorId": "edison-ishikawa",
+    "advisorName": "Edison Ishikawa",
+    "topic": {
+      "pt": "Detecção de Ataque DDoS em SDN Utilizando Entropia e Machine Learning",
+      "en": "DDoS Attack Detection in SDN Using Entropy and Machine Learning"
+    },
+    "year": 2021,
+    "institution": "PPCA / UnB"
+  },
+  {
+    "id": "leonardo-dourado",
+    "name": "Leonardo dos Santos Dourado",
+    "status": "alumni",
+    "level": "msc",
+    "advisorId": "edison-ishikawa",
+    "advisorName": "Edison Ishikawa",
+    "topic": {
+      "pt": "Autenticação Semântica Gráfica",
+      "en": "Graphical Semantic Authentication"
+    },
+    "year": 2021,
+    "institution": "PPCA / UnB"
+  },
+  {
+    "id": "manuela-souza",
+    "name": "Manuela Matos Correia de Souza",
+    "status": "alumni",
+    "level": "undergrad",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Um novo classificador de fluxos de conjunto aberto baseado em energia para detecção de intrusão de rede (TCC e Iniciação Científica)",
+      "en": "A novel open-set energy-based flow classifier for network intrusion detection (Undergraduate Thesis & Research Fellowship)"
+    },
+    "year": 2021,
+    "institution": "UnB"
+  },
+  {
+    "id": "joao-victor-munhoz",
+    "name": "João Victor Bohrer Munhoz",
+    "status": "alumni",
+    "level": "undergrad",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Classificação de fluxos de rede IoT MQTT utilizando o EFC",
+      "en": "IoT MQTT network flow classification using the Energy-based Flow Classifier (EFC)"
+    },
+    "year": 2021,
+    "institution": "UnB"
+  },
+  {
+    "id": "camila-pontes",
+    "name": "Camila Ferreira Thé Pontes",
+    "status": "alumni",
+    "level": "undergrad",
+    "advisorId": "marcelo-marotta",
+    "advisorName": "Marcelo Antonio Marotta",
+    "topic": {
+      "pt": "Um novo método baseado no modelo de Potts para detecção de intrusão em rede",
+      "en": "A new method based on the inverse Potts model for network intrusion detection"
+    },
+    "year": 2020,
+    "institution": "UnB"
+  },
+  {
+    "id": "daniel-souza-santos",
+    "name": "Daniel de Souza Santos",
+    "status": "alumni",
+    "level": "specialization",
+    "advisorId": "marcos-caetano",
+    "advisorName": "Marcos Fagundes Caetano",
+    "topic": {
+      "pt": "Análise de Conformidade da Segurança da Rede Computacional da ACMD com as Normas do GSI/PR",
+      "en": "Compliance Analysis of ACMD Network Security with GSI/PR Standards"
+    },
+    "year": 2014,
+    "institution": "UnB"
+  },
+  {
+    "id": "luciano-brandao",
+    "name": "Luciano Aguiar Brandão",
+    "status": "alumni",
+    "level": "specialization",
+    "advisorId": "marcos-caetano",
+    "advisorName": "Marcos Fagundes Caetano",
+    "topic": {
+      "pt": "Proteção da Informação Classificada no Posto de Controle",
+      "en": "Protection of Classified Information at Control Checkpoints"
+    },
+    "year": 2014,
+    "institution": "UnB"
+  },
+  {
+    "id": "romulo-bolson",
+    "name": "Rômulo Bolson",
+    "status": "alumni",
+    "level": "specialization",
+    "advisorId": "marcos-caetano",
+    "advisorName": "Marcos Fagundes Caetano",
+    "topic": {
+      "pt": "Um Panorama Geral sobre a Implementação das Equipes de Tratamento e Resposta a Incidentes de Rede no Exército Brasileiro",
+      "en": "An Overview of Network Incident Response Teams (CSIRTs) Implementation in the Brazilian Army"
+    },
+    "year": 2014,
+    "institution": "UnB"
+  },
+  {
+    "id": "leonardo-morale",
+    "name": "Leonardo Araújo de Oliveira Morale",
+    "status": "alumni",
+    "level": "undergrad",
+    "advisorId": "edison-ishikawa",
+    "advisorName": "Edison Ishikawa",
+    "topic": {
+      "pt": "Análise de Alternativas para Transmissão de Dados de Dispositivo Móvel para Servidor Remoto Utilizando Criptografia Simétrica",
+      "en": "Analysis of Alternatives for Mobile-to-Remote Server Data Transmission Using Symmetric Cryptography"
+    },
+    "year": 2010,
+    "institution": "UniCEUB"
+  },
+  {
+    "id": "cayo-rodrigues",
+    "name": "Cayo César Mateus Rodrigues",
+    "status": "alumni",
+    "level": "undergrad",
+    "advisorId": "marcos-caetano",
+    "advisorName": "Marcos Fagundes Caetano",
+    "topic": {
+      "pt": "Sistemas de Detecção de Intrusão",
+      "en": "Intrusion Detection Systems"
+    },
+    "year": 2009,
+    "institution": "Faculdade Fortium"
+  },
+  {
+    "id": "fabio-licht",
+    "name": "Fábio Lopes Licht",
+    "status": "alumni",
+    "level": "msc",
+    "advisorId": "edison-ishikawa",
+    "advisorName": "Edison Ishikawa",
+    "topic": {
+      "pt": "Fornecimento Automatizado de Certificados de Curta Duração para Dispositivos Móveis em Grades",
+      "en": "Automated Provisioning of Short-Lived Certificates for Mobile Devices in Grids"
+    },
+    "year": 2006,
+    "institution": "IME"
+  }
+]

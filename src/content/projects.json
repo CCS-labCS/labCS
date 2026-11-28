@@ -1,0 +1,273 @@
+[
+  {
+    "id": "soc-oran",
+    "acronym": "SOC-O-RAN",
+    "title": {
+      "pt": "SOC-O-RAN — Centro de Operações de Segurança Distribuído para Redes Open RAN",
+      "en": "SOC-O-RAN — Distributed Security Operations Center for Open Radio Access Networks"
+    },
+    "summary": {
+      "pt": "Desenvolvimento de uma arquitetura de Security Operations Center (SOC) de 4ª geração, orientada por Inteligência Artificial e defesa multicamadas fim-a-fim, voltada à proteção da superfície de ataque ampliada de redes Open RAN (5G/6G). Abrange simulação O-RAN e aplicações inteligentes (xApps/rApps), gestão de riscos e forense digital, gestão de vulnerabilidades e simulação de ataques em testbeds de alta fidelidade.",
+      "en": "Development of an AI-native, multi-tiered, end-to-end 4th-generation Security Operations Center (SOC) architecture to protect the expanded threat surface of Open Radio Access Networks (5G/6G). Encompasses O-RAN simulation and intelligent security applications, risk management and digital forensics, vulnerability management, and attack simulation on high-fidelity testbeds."
+    },
+    "status": "active",
+    "period": {
+      "pt": "2025 – Atual",
+      "en": "2025 – Present"
+    },
+    "startYear": 2025,
+    "funding": "UnB · CENIA · GigaCandanga · RNP",
+    "coordinator": "Prof. Dr. Marcelo Antonio Marotta",
+    "team": [
+      "Marcelo Antonio Marotta",
+      "Marcos Fagundes Caetano",
+      "Roberto Rodrigues-Filho",
+      "André Drummond (UnB/GigaCandanga)",
+      "João José Costa Gondim (UnB)",
+      "Lucas Bondan (RNP)",
+      "Jefferson Viana Fonseca Abreu",
+      "João Victor",
+      "Nathalia Pimentel de Assis",
+      "Íthalo Medeiros",
+      "Walysson Matheus",
+      "Felipe Avelar",
+      "Pedro Augusto",
+      "Gabriel Lucas",
+      "Matheus Alves"
+    ],
+    "memberIds": ["marcelo-marotta", "marcos-caetano", "roberto-rodrigues-filho"],
+    "tags": {
+      "pt": ["O-RAN", "SOC Distribuído", "IA em Cibersegurança", "5G/6G"],
+      "en": ["O-RAN", "Distributed SOC", "AI in Cybersecurity", "5G/6G"]
+    }
+  },
+  {
+    "id": "digital-twins-ciberseguranca",
+    "acronym": "Cognitive DT-Sec",
+    "title": {
+      "pt": "Modelagem Cognitiva de Sujeitos, Comunidades e Organizações com Digital Twins e Sistemas Multiagentes Aplicados à Cibersegurança",
+      "en": "Cognitive Modeling of Individuals, Communities, and Organizations with Digital Twins and Multi-Agent Systems Applied to Cybersecurity"
+    },
+    "summary": {
+      "pt": "Propõe o desenvolvimento de uma arquitetura de Digital Twins Cognitivos baseada em Sistemas Multiagentes para modelar sujeitos, grupos sociais e organizações no contexto da cibersegurança centrada no fator humano, permitindo analisar vulnerabilidades comportamentais, dinâmicas organizacionais e respostas a incidentes.",
+      "en": "Proposes a Cognitive Digital Twins architecture grounded in Multi-Agent Systems to model individuals, social groups, and organizations for human-centered cybersecurity, enabling the analysis of behavioral vulnerabilities, organizational dynamics, and incident response."
+    },
+    "status": "active",
+    "period": {
+      "pt": "2026 – Atual",
+      "en": "2026 – Present"
+    },
+    "startYear": 2026,
+    "funding": "Universidade de Brasília (UnB)",
+    "coordinator": "Prof. Dr. Edison Ishikawa",
+    "team": ["Edison Ishikawa"],
+    "memberIds": ["edison-ishikawa"],
+    "tags": {
+      "pt": ["Fatores Humanos", "Digital Twins", "Sistemas Multiagentes"],
+      "en": ["Human Factors", "Digital Twins", "Multi-Agent Systems"]
+    }
+  },
+  {
+    "id": "inspire-ia-privacidade",
+    "acronym": "INSPIRE",
+    "title": {
+      "pt": "INSPIRE — Núcleo de Tecnologias para Privacidade e Cibersegurança no Contexto de IA",
+      "en": "INSPIRE — Center for Privacy and Cybersecurity Technologies in the Context of AI"
+    },
+    "summary": {
+      "pt": "Programa nacional voltado à aplicação responsável e ética de Inteligência Artificial na melhoria dos serviços públicos federais. No âmbito do núcleo de privacidade e cibersegurança, investiga mecanismos técnicos e de governança para proteger dados sensíveis e assegurar a confiabilidade de aplicações de IA no governo digital.",
+      "en": "National program applying responsible and ethical Artificial Intelligence to improve Brazilian digital public services. Within its privacy and cybersecurity core, investigates technical and governance mechanisms to safeguard sensitive data and ensure trustworthy public-sector AI."
+    },
+    "status": "active",
+    "period": {
+      "pt": "2025 – 2026",
+      "en": "2025 – 2026"
+    },
+    "startYear": 2025,
+    "funding": "MGI · CPQD · FNDCT / Finep",
+    "coordinator": "Profa. Dra. Patrícia Araújo de Oliveira (Liderança do Núcleo)",
+    "team": ["Patrícia Araújo de Oliveira"],
+    "memberIds": ["patricia-oliveira"],
+    "tags": {
+      "pt": ["Privacidade em IA", "Governo Digital", "Governança"],
+      "en": ["AI Privacy", "Digital Government", "Governance"]
+    }
+  },
+  {
+    "id": "gtt-infraestruturas-maturidade",
+    "acronym": "CNSIC / CNCiber",
+    "title": {
+      "pt": "Grupos Técnicos de Segurança de Infraestruturas Críticas e Maturidade em Cibersegurança",
+      "en": "Technical Working Groups on Critical Infrastructure Security & Cybersecurity Maturity Models"
+    },
+    "summary": {
+      "pt": "Coordenação e participação em grupos técnicos nacionais instituídos pelas Resoluções CNSIC nº 14/2026 e CNCiber nº 16/2025 para elaboração de diretrizes de proteção de infraestruturas críticas do setor de Governo Digital e formulação de modelos nacionais de maturidade em cibersegurança.",
+      "en": "Coordination and participation in national technical working groups established by CNSIC Resolution 14/2026 and CNCiber Resolution 16/2025 to define security guidelines for Digital Government critical infrastructures and formulate national cybersecurity maturity models."
+    },
+    "status": "active",
+    "period": {
+      "pt": "2025 – Atual",
+      "en": "2025 – Present"
+    },
+    "startYear": 2025,
+    "funding": "Comitê Nacional de Cibersegurança (CNCiber) · SGD/MGI",
+    "coordinator": "Profa. Dra. Patrícia Araújo de Oliveira",
+    "team": ["Patrícia Araújo de Oliveira"],
+    "memberIds": ["patricia-oliveira"],
+    "tags": {
+      "pt": ["Infraestruturas Críticas", "Maturidade em Cibersegurança", "Políticas Públicas"],
+      "en": ["Critical Infrastructures", "Cybersecurity Maturity", "Public Policy"]
+    }
+  },
+  {
+    "id": "profissa",
+    "acronym": "PROFISSA",
+    "title": {
+      "pt": "PROFISSA — Programmable Future Internet for Secure Software Architectures",
+      "en": "PROFISSA — Programmable Future Internet for Secure Software Architectures"
+    },
+    "summary": {
+      "pt": "Investiga e avança o uso de técnicas de engenharia de software aplicadas a redes programáveis (como dispositivos P4) voltadas a redes privadas seguras, 5G e IoT, atendendo requisitos críticos de baixa latência, segurança de fluxos e alta resiliência, com experimentação em testbeds integrados entre a RNP e o projeto FABRIC.",
+      "en": "Investigates and advances software engineering methodologies for programmable networks (e.g., P4 data-plane devices) targeting secure private networks, 5G, and IoT under stringent latency, flow-security, and resilience requirements, validated on RNP and FABRIC testbeds."
+    },
+    "status": "active",
+    "period": {
+      "pt": "2021 – Atual",
+      "en": "2021 – Present"
+    },
+    "startYear": 2021,
+    "funding": "FAPESP · RNP · FABRIC",
+    "coordinator": "Prof. Dr. Lisandro Zambenedetti Granville (UFRGS) · Participação UnB: Marcelo A. Marotta",
+    "team": [
+      "Marcelo Antonio Marotta",
+      "Lisandro Zambenedetti Granville",
+      "Lucas Bondan",
+      "Genaina Nunes Rodrigues",
+      "João José Costa Gondim",
+      "Alberto Egon Schaeffer Filho"
+    ],
+    "memberIds": ["marcelo-marotta"],
+    "tags": {
+      "pt": ["Redes Programáveis", "P4", "Segurança de Fluxos", "Testbeds"],
+      "en": ["Programmable Networks", "P4", "Flow Security", "Testbeds"]
+    }
+  },
+  {
+    "id": "ufsc-offsec",
+    "acronym": "OFFSEC",
+    "title": {
+      "pt": "OFFSEC — Segurança Ofensiva na Prática (Competições Capture the Flag)",
+      "en": "OFFSEC — Hands-On Offensive Security (Capture the Flag Training)"
+    },
+    "summary": {
+      "pt": "Iniciativa voltada à formação prática de profissionais e estudantes em segurança ofensiva por meio de treinamentos estruturados e equipes de competição em desafios de cibersegurança no formato Capture the Flag (CTF), abrangendo exploração de vulnerabilidades, engenharia reversa, criptografia e defesa.",
+      "en": "Practical training initiative fostering offensive security talent through structured workshops and competitive Capture the Flag (CTF) cybersecurity teams covering vulnerability exploitation, reverse engineering, cryptography, and defensive operations."
+    },
+    "status": "active",
+    "period": {
+      "pt": "2024 – Atual",
+      "en": "2024 – Present"
+    },
+    "startYear": 2024,
+    "funding": "PROBOLSAS / UFSC",
+    "coordinator": "Prof. Dr. Roberto Rodrigues-Filho",
+    "team": [
+      "Roberto Rodrigues-Filho",
+      "Gabriel Juliani Segatto",
+      "Derick Gustavo Andrighetti",
+      "Eduardo Cristaldo Panizzon",
+      "Ítalo Firmino da Silva"
+    ],
+    "memberIds": ["roberto-rodrigues-filho"],
+    "tags": {
+      "pt": ["Segurança Ofensiva", "CTF", "Formação Prática"],
+      "en": ["Offensive Security", "CTF", "Hands-On Training"]
+    }
+  },
+  {
+    "id": "gtt-lei-geral-plano-cnciber",
+    "acronym": "CNCiber — LGCS & PNCiber",
+    "title": {
+      "pt": "Grupos de Trabalho Temáticos: Lei Geral de Cibersegurança e Plano Nacional de Cibersegurança",
+      "en": "Thematic Working Groups: General Cybersecurity Bill & National Cybersecurity Plan"
+    },
+    "summary": {
+      "pt": "Atuação na coordenação de grupos temáticos do Comitê Nacional de Cibersegurança (Resoluções CNCiber nº 13 e nº 14 de outubro de 2025) dedicados ao aperfeiçoamento do anteprojeto da Lei Geral de Cibersegurança e à elaboração do Plano Nacional de Cibersegurança.",
+      "en": "Coordination of thematic working groups under Brazil's National Cybersecurity Committee (CNCiber Resolutions 13 and 14 of October 2025) focused on refining the General Cybersecurity Bill draft and formulating the National Cybersecurity Plan."
+    },
+    "status": "completed",
+    "period": {
+      "pt": "2025 – 2026",
+      "en": "2025 – 2026"
+    },
+    "startYear": 2025,
+    "funding": "CNCiber · GSI/PR · SGD/MGI",
+    "coordinator": "Profa. Dra. Patrícia Araújo de Oliveira",
+    "team": ["Patrícia Araújo de Oliveira"],
+    "memberIds": ["patricia-oliveira"],
+    "tags": {
+      "pt": ["Lei Geral de Cibersegurança", "Plano Nacional", "Regulação"],
+      "en": ["Cybersecurity Legislation", "National Plan", "Regulation"]
+    }
+  },
+  {
+    "id": "giga-soc",
+    "acronym": "Giga-SOC",
+    "title": {
+      "pt": "Giga-SOC — Estudo de Viabilidade para Implementação de um Security Operations Center na GigaCandanga",
+      "en": "Giga-SOC — Feasibility Study for Implementing a Security Operations Center at GigaCandanga"
+    },
+    "summary": {
+      "pt": "Estudo de viabilidade, mapeamento de infraestrutura e proposta de modelos de Inteligência Artificial para detecção automática de anomalias de tráfego e identificação de vulnerabilidades nos mais de 550 km de rede óptica acadêmica da Associação GigaCandanga, que interconecta 46 instituições de ensino e pesquisa no Distrito Federal.",
+      "en": "Feasibility study, infrastructure mapping, and design of AI models for automated network traffic anomaly detection and vulnerability identification across GigaCandanga's 550+ km metropolitan academic optical network connecting 46 research and higher-education institutions in Brasília."
+    },
+    "status": "completed",
+    "period": {
+      "pt": "2021 – 2023",
+      "en": "2021 – 2023"
+    },
+    "startYear": 2021,
+    "funding": "Associação GigaCandanga",
+    "coordinator": "Prof. Dr. Marcos Fagundes Caetano",
+    "team": ["Marcos Fagundes Caetano", "Paulo Angelo Alves Resende", "Lucas Rodrigues Costa"],
+    "memberIds": ["marcos-caetano"],
+    "tags": {
+      "pt": ["SOC", "Redes Acadêmicas (MREN)", "Detecção de Anomalias", "GigaCandanga"],
+      "en": ["SOC", "Research Networks (MREN)", "Anomaly Detection", "GigaCandanga"]
+    }
+  },
+  {
+    "id": "enadciber",
+    "acronym": "ENaDCiber",
+    "title": {
+      "pt": "Escola Nacional de Defesa Cibernética (ENaDCiber) e Sistema de Homologação e Certificação (SHCDCiber)",
+      "en": "National School of Cyber Defense (ENaDCiber) & Certification System (SHCDCiber)"
+    },
+    "summary": {
+      "pt": "Projeto integrante do Programa Defesa Cibernética na Defesa Nacional voltado ao estudo de viabilidade, concepção curricular e estruturação da Escola Nacional de Defesa Cibernética (ENaDCiber) e do Sistema de Homologação e Certificação de Produtos e Serviços de Defesa Cibernética (SHCDCiber).",
+      "en": "Project within Brazil's National Cyber Defense Program addressing the feasibility, curriculum design, and architectural conception of the National School of Cyber Defense (ENaDCiber) and the System for Homologation and Certification of Cyber Defense Products and Services (SHCDCiber)."
+    },
+    "status": "completed",
+    "period": {
+      "pt": "2014 – 2015",
+      "en": "2014 – 2015"
+    },
+    "startYear": 2014,
+    "funding": "Programa Defesa Cibernética na Defesa Nacional",
+    "coordinator": "Prof. Dr. Edison Ishikawa",
+    "team": [
+      "Edison Ishikawa",
+      "Paulo Roberto de Lira Gondim",
+      "Ricardo Zelenovsky",
+      "Eduardo Wallier",
+      "Brasilina Passarelli",
+      "Rodrigo Branco Rubira",
+      "Adriano Dias"
+    ],
+    "memberIds": ["edison-ishikawa"],
+    "tags": {
+      "pt": ["Defesa Cibernética", "Certificação", "Capacitação Nacional"],
+      "en": ["Cyber Defense", "Certification", "National Capacity Building"]
+    }
+  }
+]

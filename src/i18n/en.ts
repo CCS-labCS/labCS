@@ -1,0 +1,208 @@
+export const en = {
+  lang: 'en',
+  siteName: 'labCS',
+  siteFullName: 'Cybersecurity Laboratory',
+  department: 'Department of Computer Science (CIC)',
+  institute: 'Institute of Exact Sciences (IE)',
+  university: 'University of Brasília (UnB)',
+  nav: {
+    label: 'Primary',
+    home: 'Home',
+    members: 'Members',
+    projects: 'Projects',
+    publications: 'Publications',
+    menu: 'Menu',
+    skipToContent: 'Skip to main content',
+    switchToDark: 'Switch to dark theme',
+    switchToLight: 'Switch to light theme',
+    languageLabel: 'Select language',
+  },
+  home: {
+    pageTitle: 'Home | labCS — Cybersecurity Laboratory (CIC/UnB)',
+    metaDescription:
+      'Cybersecurity Laboratory (labCS) at the Department of Computer Science, University of Brasília (CIC/UnB): research on intrusion detection, AI in cybersecurity, distributed SOC for O-RAN/6G, privacy, governance, and offensive security.',
+    eyebrow: 'CIC / IE / University of Brasília',
+    heroTitle: 'Cybersecurity Laboratory',
+    heroSubtitle:
+      'Scientific research, technological innovation, and talent development in cyber defense, AI-driven threat detection, 5G/6G and O-RAN security, digital governance, and offensive security.',
+    ctaProjects: 'Explore Projects',
+    ctaPublications: 'Browse Publications',
+    ctaMembers: 'Meet the Team',
+    metrics: {
+      professors: 'Faculty Researchers',
+      students: 'Students & Alumni',
+      projects: 'Cybersecurity Projects',
+      publications: 'Selected Publications',
+    },
+    aboutSectionEyebrow: 'Institutional Identity',
+    aboutSectionTitle: 'Mission, Vision & Strategic Objectives',
+    aboutSectionLead:
+      'Embedded in the CIC/UnB research ecosystem and collaborating with CENIA, GigaCandanga, RNP, and Brazilian public institutions, labCS combines rigorous theory with real-world testbed experimentation.',
+    missionTitle: 'Mission',
+    missionText:
+      'To advance science, open technologies, and cybersecurity solutions grounded in Artificial Intelligence, programmable networks, and human-centered engineering, while training researchers and specialists to protect critical infrastructures and digital services.',
+    visionTitle: 'Vision',
+    visionText:
+      'To stand as a national and international reference in autonomous, distributed Security Operations Centers (SOC) for next-generation networks (5G/6G and O-RAN), AI privacy and governance, and applied cyber defense.',
+    objectivesTitle: 'Strategic Objectives',
+    objectives: [
+      'Design low-complexity, domain-adaptable algorithms for real-time detection of zero-day attacks, botnets, and DDoS threats (such as the Energy-based Flow Classifier — EFC).',
+      'Architect multi-tiered, end-to-end distributed 4th-generation SOC frameworks for O-RAN, SDN/P4 programmable networks, and metropolitan research networks.',
+      'Contribute to national cybersecurity governance, privacy-preserving AI, data protection, and critical infrastructure resilience.',
+      'Investigate human factors, Cognitive Digital Twins, and hands-on offensive security (CTFs and penetration testing), supporting the launch of the Bachelor in Cybersecurity at CIC/UnB.',
+    ],
+    linesEyebrow: 'Scientific Frontiers',
+    linesTitle: 'Research Lines',
+    linesLead:
+      'Our research combines mathematical foundations, experimentation on realistic testbeds, and public-sector cybersecurity policy.',
+    researchLines: [
+      {
+        id: 'ids-ai',
+        icon: 'shield-alert',
+        title: 'Intrusion Detection, Anomalies & AI in Cybersecurity',
+        description:
+          'Inverse-statistics and Potts-model classifiers (EFC), open-set line-rate zero-day detection, unsupervised log anomaly detection, federated-learning botnet detection, and hybrid entropy/ML DDoS detection in SDN.',
+      },
+      {
+        id: 'soc-oran',
+        icon: 'network',
+        title: 'Distributed SOC, 5G/6G, O-RAN & Programmable Networks',
+        description:
+          'End-to-end Security Operations Center architectures (SOC-O-RAN and Giga-SOC) integrating people, process, and technology; multi-tiered defense; secure software engineering for P4/SDN data planes and container-based security testbeds.',
+      },
+      {
+        id: 'governance-privacy',
+        icon: 'scale',
+        title: 'Governance, AI Privacy & Critical Infrastructures',
+        description:
+          'Privacy and cybersecurity technologies for public-sector AI (INSPIRE), Privacy by Design in mobile health systems, identity management (Keycloak/PPSI), and national cybersecurity maturity and legal frameworks with CNCiber.',
+      },
+      {
+        id: 'human-factors',
+        icon: 'brain',
+        title: 'Human Factors, Cyber Defense & Cognitive Digital Twins',
+        description:
+          'Cognitive modeling of individuals, communities, and organizations via Digital Twins and Multi-Agent Systems, graphical semantic authentication, source-code auditing, and national cyber defense ecosystems.',
+      },
+      {
+        id: 'offsec-education',
+        icon: 'terminal',
+        title: 'Offensive Security, Penetration Testing & Practical Training',
+        description:
+          'IoT device penetration testing, attack simulation and vulnerability management, hands-on Capture the Flag (CTF/OFFSEC) competitive training, and diversity-focused cybersecurity education initiatives.',
+      },
+    ],
+    highlightsEyebrow: 'Recent Activity',
+    highlightsTitle: 'Laboratory Highlights',
+    activeProjectsTitle: 'Active Projects',
+    recentPubsTitle: 'Recent Publications',
+    viewAllProjects: 'View all projects',
+    viewAllPubs: 'View all publications',
+    contactEyebrow: 'Find Us',
+    contactTitle: 'Location & Contact',
+    contactLead:
+      'labCS is hosted at the Department of Computer Science (CIC), Institute of Exact Sciences (IE), University of Brasília.',
+    addressLabel: 'Institutional Address',
+    institutionalEmailLabel: 'Institutional Contact',
+    coordinationNote: 'For labCS scientific inquiries and partnerships, you may also contact Prof. Dr. Marcelo Antonio Marotta.',
+    phoneLabel: 'Phone (CIC/EST)',
+    departmentPortalLabel: 'Department Portal',
+    openMapLabel: 'Open in Google Maps',
+  },
+  members: {
+    pageTitle: 'Members | labCS — Cybersecurity Laboratory (CIC/UnB)',
+    metaDescription:
+      'Meet the founding faculty researchers, active Ph.D., M.Sc., and undergraduate students, and alumni of labCS (CIC/UnB).',
+    eyebrow: 'labCS Team',
+    title: 'Members & Researchers',
+    subtitle:
+      'Permanent faculty from the Department of Computer Science (CIC/UnB), active students, and alumni dedicated to cybersecurity research.',
+    facultyTitle: 'Founding Faculty & Researchers',
+    facultySubtitle:
+      'Permanent faculty responsible for scientific coordination, academic advising, and institutional partnerships.',
+    activeStudentsTitle: 'Active Students',
+    activeStudentsSubtitle:
+      'Ph.D., M.Sc., undergraduate research, and outreach students working across active cybersecurity tracks.',
+    alumniTitle: 'Alumni & Graduates',
+    alumniSubtitle:
+      'Completed M.Sc. dissertations, information security specialization monographs, undergraduate theses, and research fellowships.',
+    advisorLabel: 'Advisor',
+    topicLabel: 'Topic / Thesis',
+    yearLabel: 'Completed',
+    sinceLabel: 'Since',
+    links: {
+      lattes: 'Lattes',
+      scholar: 'Scholar',
+      orcid: 'ORCID',
+      homepage: 'Homepage',
+      dblp: 'DBLP',
+      github: 'GitHub',
+      linkedin: 'LinkedIn',
+      email: 'Email',
+    },
+    levels: {
+      phd: 'Ph.D.',
+      msc: 'M.Sc.',
+      specialization: 'Specialization',
+      undergrad: 'Undergraduate Thesis',
+      ic: 'Undergraduate Research',
+      extension: 'Outreach / CTF',
+    },
+  },
+  projects: {
+    pageTitle: 'Projects | labCS — Cybersecurity Laboratory (CIC/UnB)',
+    metaDescription:
+      'Cybersecurity research, development, innovation, and outreach projects led by labCS researchers at CIC/UnB.',
+    eyebrow: 'Research, Development & Innovation',
+    title: 'Cybersecurity Projects',
+    subtitle:
+      'Scientific, technological, and governance initiatives conducted in partnership with funding agencies, academic networks, and public institutions.',
+    filterAll: 'All',
+    filterActive: 'Ongoing',
+    filterCompleted: 'Completed',
+    statusActive: 'Ongoing',
+    statusCompleted: 'Completed',
+    coordinatorLabel: 'Coordinator / Lead',
+    teamLabel: 'Team',
+    fundingLabel: 'Funding / Partners',
+    periodLabel: 'Period',
+    resultsCount: '{count} projects shown',
+  },
+  publications: {
+    pageTitle: 'Publications | labCS — Cybersecurity Laboratory (CIC/UnB)',
+    metaDescription:
+      'Scientific publications by labCS (CIC/UnB) in journals, conferences, and book chapters on cybersecurity, intrusion detection, SDN/O-RAN, and privacy.',
+    eyebrow: 'Scientific Output',
+    title: 'Cybersecurity Publications',
+    subtitle:
+      'Peer-reviewed journal articles, book chapters, and conference papers published by labCS members.',
+    searchLabel: 'Search by title, author, or keyword',
+    searchPlaceholder: 'e.g., Potts, DDoS, O-RAN, botnet, privacy, Keycloak...',
+    yearFilterLabel: 'Year',
+    typeFilterLabel: 'Type',
+    professorFilterLabel: 'Faculty',
+    allYears: 'All years',
+    allTypes: 'All types',
+    allProfessors: 'All faculty',
+    clearFilters: 'Clear filters',
+    types: {
+      journal: 'Journal Article',
+      conference: 'Conference Paper',
+      chapter: 'Book Chapter',
+      workshop: 'Workshop Paper',
+    },
+    copyBibtex: 'Copy BibTeX',
+    copied: 'Copied!',
+    copyFailed: 'Copy failed',
+    viewDoi: 'View DOI',
+    showingCount: 'Showing {shown} of {total} publications',
+    noResults: 'No publications match the selected filters.',
+  },
+  footer: {
+    affiliation: 'Cybersecurity Laboratory (labCS) · CIC / IE / University of Brasília',
+    navigationTitle: 'Navigation',
+    institutionalTitle: 'Institutional Affiliation',
+    contactTitle: 'Contact',
+    rights: 'All rights reserved.',
+  },
+} as const;
