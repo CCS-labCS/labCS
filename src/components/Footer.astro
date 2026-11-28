@@ -24,14 +24,16 @@ const navLinks: { label: string; href: string }[] = [
     <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
       <div class="space-y-4 lg:col-span-1">
         <div class="flex items-center gap-3.5">
-          <img
-            src={withBase('images/logo/labCS_escuro_transparente.svg')}
-            alt={locale === 'pt' ? 'Logotipo labCS — CIC/UnB' : 'labCS logo — CIC/UnB'}
-            width="64"
-            height="87"
-            loading="lazy"
-            class="h-20 w-auto shrink-0 object-contain drop-shadow-xs"
-          />
+          <div class="shrink-0 rounded-xl bg-white/96 p-2 shadow-sm">
+            <img
+              src={withBase('images/logo/labCS_colorido.svg')}
+              alt={locale === 'pt' ? 'Logotipo labCS — CIC/UnB' : 'labCS logo — CIC/UnB'}
+              width="52"
+              height="70"
+              loading="lazy"
+              class="h-16 w-auto object-contain"
+            />
+          </div>
           <div>
             <p class="font-mono text-lg font-bold tracking-tight text-white">
               lab<span class="text-unb-green-soft">CS</span>

@@ -54,6 +54,10 @@ const canonicalUrl = locale === 'pt' ? ptUrl : enUrl;
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:site_name" content="labCS — CIC/UnB" />
+    <meta
+      property="og:image"
+      content={new URL(withBase('images/logo/labCS_colorido_transparente.png'), siteOrigin).toString()}
+    />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
