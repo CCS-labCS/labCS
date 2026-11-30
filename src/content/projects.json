@@ -108,58 +108,6 @@
     }
   },
   {
-    "id": "inspire-ia-privacidade",
-    "acronym": "INSPIRE",
-    "title": {
-      "pt": "INSPIRE — Núcleo de Tecnologias para Privacidade e Cibersegurança no Contexto de IA",
-      "en": "INSPIRE — Center for Privacy and Cybersecurity Technologies in the Context of AI"
-    },
-    "summary": {
-      "pt": "Programa nacional voltado à aplicação responsável e ética de Inteligência Artificial na melhoria dos serviços públicos federais. No âmbito do núcleo de privacidade e cibersegurança, investiga mecanismos técnicos e de governança para proteger dados sensíveis e assegurar a confiabilidade de aplicações de IA no governo digital.",
-      "en": "National program applying responsible and ethical Artificial Intelligence to improve Brazilian digital public services. Within its privacy and cybersecurity core, investigates technical and governance mechanisms to safeguard sensitive data and ensure trustworthy public-sector AI."
-    },
-    "status": "active",
-    "period": {
-      "pt": "2025 – 2026",
-      "en": "2025 – 2026"
-    },
-    "startYear": 2025,
-    "funding": "MGI · CPQD · FNDCT / Finep",
-    "coordinator": "Profa. Dra. Patrícia Araújo de Oliveira (Liderança do Núcleo)",
-    "team": ["Patrícia Araújo de Oliveira"],
-    "memberIds": ["patricia-oliveira"],
-    "tags": {
-      "pt": ["Privacidade em IA", "Governo Digital", "Governança"],
-      "en": ["AI Privacy", "Digital Government", "Governance"]
-    }
-  },
-  {
-    "id": "gtt-infraestruturas-maturidade",
-    "acronym": "CNSIC / CNCiber",
-    "title": {
-      "pt": "Grupos Técnicos de Segurança de Infraestruturas Críticas e Maturidade em Cibersegurança",
-      "en": "Technical Working Groups on Critical Infrastructure Security & Cybersecurity Maturity Models"
-    },
-    "summary": {
-      "pt": "Coordenação e participação em grupos técnicos nacionais instituídos pelas Resoluções CNSIC nº 14/2026 e CNCiber nº 16/2025 para elaboração de diretrizes de proteção de infraestruturas críticas do setor de Governo Digital e formulação de modelos nacionais de maturidade em cibersegurança.",
-      "en": "Coordination and participation in national technical working groups established by CNSIC Resolution 14/2026 and CNCiber Resolution 16/2025 to define security guidelines for Digital Government critical infrastructures and formulate national cybersecurity maturity models."
-    },
-    "status": "active",
-    "period": {
-      "pt": "2025 – Atual",
-      "en": "2025 – Present"
-    },
-    "startYear": 2025,
-    "funding": "Comitê Nacional de Cibersegurança (CNCiber) · SGD/MGI",
-    "coordinator": "Profa. Dra. Patrícia Araújo de Oliveira",
-    "team": ["Patrícia Araújo de Oliveira"],
-    "memberIds": ["patricia-oliveira"],
-    "tags": {
-      "pt": ["Infraestruturas Críticas", "Maturidade em Cibersegurança", "Políticas Públicas"],
-      "en": ["Critical Infrastructures", "Cybersecurity Maturity", "Public Policy"]
-    }
-  },
-  {
     "id": "profissa",
     "acronym": "PROFISSA",
     "title": {
@@ -222,32 +170,6 @@
     "tags": {
       "pt": ["Segurança Ofensiva", "CTF", "Formação Prática"],
       "en": ["Offensive Security", "CTF", "Hands-On Training"]
-    }
-  },
-  {
-    "id": "gtt-lei-geral-plano-cnciber",
-    "acronym": "CNCiber — LGCS & PNCiber",
-    "title": {
-      "pt": "Grupos de Trabalho Temáticos: Lei Geral de Cibersegurança e Plano Nacional de Cibersegurança",
-      "en": "Thematic Working Groups: General Cybersecurity Bill & National Cybersecurity Plan"
-    },
-    "summary": {
-      "pt": "Atuação na coordenação de grupos temáticos do Comitê Nacional de Cibersegurança (Resoluções CNCiber nº 13 e nº 14 de outubro de 2025) dedicados ao aperfeiçoamento do anteprojeto da Lei Geral de Cibersegurança e à elaboração do Plano Nacional de Cibersegurança.",
-      "en": "Coordination of thematic working groups under Brazil's National Cybersecurity Committee (CNCiber Resolutions 13 and 14 of October 2025) focused on refining the General Cybersecurity Bill draft and formulating the National Cybersecurity Plan."
-    },
-    "status": "completed",
-    "period": {
-      "pt": "2025 – 2026",
-      "en": "2025 – 2026"
-    },
-    "startYear": 2025,
-    "funding": "CNCiber · GSI/PR · SGD/MGI",
-    "coordinator": "Profa. Dra. Patrícia Araújo de Oliveira",
-    "team": ["Patrícia Araújo de Oliveira"],
-    "memberIds": ["patricia-oliveira"],
-    "tags": {
-      "pt": ["Lei Geral de Cibersegurança", "Plano Nacional", "Regulação"],
-      "en": ["Cybersecurity Legislation", "National Plan", "Regulation"]
     }
   },
   {

@@ -22,8 +22,9 @@ pnpm-debug.log*
 .idea/
 *.code-workspace
 
-# Local reference & source material (kept local, not published to GitHub)
+# Local reference, source material & institutional SEI docs (kept local, not published to GitHub)
 /lattes/
 /suporte/
 /site_cic/
 /logo/
+/documentos/

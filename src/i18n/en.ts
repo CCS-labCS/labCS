@@ -98,7 +98,7 @@ export const en = {
         icon: 'scale',
         title: 'Privacy, Data Protection & AI Governance',
         description:
-          'Privacy and cybersecurity technologies for public-sector AI (INSPIRE), Privacy by Design, cryptography, identity management (Keycloak/PPSI), maturity frameworks, and public policy.',
+          'Privacy and cybersecurity technologies for AI systems, Privacy by Design, cryptography, identity management (Keycloak/PPSI), maturity frameworks, and public policy.',
       },
       {
         id: 'critical-infra',
@@ -205,7 +205,7 @@ export const en = {
   projects: {
     pageTitle: 'Projects | labCS — Cybersecurity Laboratory (CIC/UnB)',
     metaDescription:
-      'Cybersecurity research, development, innovation, and outreach projects led by labCS researchers at CIC/UnB, including SOC-O-RAN, INSPIRE, and UnBreakable.',
+      'Cybersecurity research, development, innovation, and outreach projects led by labCS researchers at CIC/UnB, including SOC-O-RAN, PROFISSA, and UnBreakable.',
     eyebrow: 'Research, Development, Innovation & Outreach',
     title: 'Cybersecurity Projects',
     subtitle:

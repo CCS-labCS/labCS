@@ -98,7 +98,7 @@ export const pt = {
         icon: 'scale',
         title: 'Privacidade, Proteção de Dados e Governança em IA',
         description:
-          'Tecnologias para privacidade e cibersegurança em IA no setor público (INSPIRE), Privacy by Design, criptografia, gestão de identidade (Keycloak/PPSI), maturidade organizacional e políticas públicas.',
+          'Tecnologias para privacidade e cibersegurança em sistemas de IA, Privacy by Design, criptografia, gestão de identidade (Keycloak/PPSI), maturidade organizacional e políticas públicas.',
       },
       {
         id: 'critical-infra',
@@ -205,7 +205,7 @@ export const pt = {
   projects: {
     pageTitle: 'Projetos | labCS — Laboratório de Cibersegurança (CIC/UnB)',
     metaDescription:
-      'Projetos de pesquisa, desenvolvimento, inovação e extensão em cibersegurança conduzidos pelos pesquisadores do labCS (CIC/UnB), incluindo SOC-O-RAN, INSPIRE e UnBreakable.',
+      'Projetos de pesquisa, desenvolvimento, inovação e extensão em cibersegurança conduzidos pelos pesquisadores do labCS (CIC/UnB), incluindo SOC-O-RAN, PROFISSA e UnBreakable.',
     eyebrow: 'Pesquisa, Desenvolvimento, Inovação & Extensão',
     title: 'Projetos em Cibersegurança',
     subtitle:

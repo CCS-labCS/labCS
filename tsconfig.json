@@ -1,5 +1,5 @@
 {
   "extends": "astro/tsconfigs/strict",
   "include": [".astro/types.d.ts", "**/*"],
-  "exclude": ["dist", "lattes", "site_cic", "suporte"]
+  "exclude": ["dist", "lattes", "site_cic", "suporte", "logo", "documentos"]
 }
