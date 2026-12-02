@@ -102,8 +102,8 @@
     "name": "Pedro Augusto",
     "status": "active",
     "level": "ic",
-    "advisorId": "marcelo-marotta",
-    "advisorName": "Marcelo Antonio Marotta",
+    "advisorId": "marcos-caetano",
+    "advisorName": "Marcos Fagundes Caetano",
     "topic": {
       "pt": "Gestão de Vulnerabilidades e Simulação de Ataques em O-RAN (SOC-O-RAN)",
       "en": "Vulnerability Management and Attack Simulation in O-RAN (SOC-O-RAN)"
